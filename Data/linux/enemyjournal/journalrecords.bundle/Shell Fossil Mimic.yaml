@@ -22,7 +22,7 @@ Base:
   notes: 
     Sheet: Journal
     Key: NOTE_SHELL_FOSSIL_MIMIC
-  killsRequired: 5
+  killsRequired: 3
   isAlwaysUnlocked: 0
   recordType: 0
   isRequiredForCompletion: 0
