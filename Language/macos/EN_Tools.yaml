@@ -26,7 +26,7 @@ FLEA_CHARM_NAME: Egg of Flealia
 LIGHTNING_ROD_NAME: Voltvessels
 WALLCLING_NAME: Ascendant’s Grip
 LONGNEEDLE_NAME: Longclaw
-CONCH_DRILL_DESC: Spiral weapon fashioned from a hardened conchspire.<br><br>Thrown at an angle, it can ricochet and catch prey off-guard.
+CONCH_DRILL_DESC: Spiral weapon fashioned from a hardened conchspire.<br><br>Thrown at an angle, it can ricochet and catch prey off guard.
 ZAP_IMBUEMENT_NAME: Volt Filament
 MAGNETITE_DICE_DESC: Playthings carved from magnetic material.<br><br>Used in simple games and believed to bring luck to the bearer. 
 UI_BUTTON_RELOAD: Reload
@@ -70,7 +70,7 @@ COGWORK_FLIER_NAME: Cogfly
 EQUIP_BENCH_MSG_CREST: Change Crests while resting at a bench.
 COMPASS_NAME: Compass
 STING_SHARD_NAME: Sting Shard
-FLINTSTONE_DESC: Sharpening slate made from cut and polished Flintgem.<br><br>Temporarily super-heats the needle’s blade, imbuing each slash with flame and increasing lethality.
+FLINTSTONE_DESC: Sharpening slate made from cut and polished Flintgem.<br><br>Temporarily super heats the needle’s blade, imbuing each slash with flame and increasing lethality.
 SILKSHOT_DESC_FORGE: Ancient weapon of the Weavers, repaired and modified by Forge Daughter.<br><br>Uses shell canisters and the wielder’s own Silk to fire.
 FRACTURED_MASK_DESC: Old bug’s skull carved for protection. Shields against critical damage but shatters on impact.<br><br>If shattered, the mask will be repaired while resting at a bench.
 MOSSCREEP_TOOL_2_NAME: Druid’s Eyes

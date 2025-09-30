@@ -19,7 +19,7 @@ Base:
     TestGroups: 
       Array: 
   preventTutorialMsg: 0
-  baseStorageAmount: 8
+  baseStorageAmount: 5
   unlockStartAmount: -1
   preventStorageIncrease: 0
   replenishResource: 1

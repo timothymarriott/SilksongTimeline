@@ -20,7 +20,7 @@ SHOPKEEP_PAINT_POST: 刷漆进度不错！再给点时间，保准焕然一新�
 BELLHERMIT_SNARE: 嗤……奴隶来讨东西了？<page>听说了。想挣脱束缚，取得自由？还有我侄儿掺和？他跟你一样蠢。<hpage>不帮忙吗？他那陷阱缺少力量，而你囤了不少吧？<page>帮，当然帮。但不是指望你们成事……哈！八成没戏。就想看你们折腾。<page>囤了世代的灵魂全在浪费，不如放把火烧个痛快。
 DOCTOR_DOOR_INSPECT: 上锁的钟居。<br>要喊门吗？
 DOCTOR_LIFEBLOOD_STATE: <hpage>女士，我的躯壳遭异物侵占，在您这似乎叫生质液。<hpage>此物虽然能疗伤，但我感到意识有被夺舍的风险。<page>滋滋！被占岂不是更好？你这脑子有啥金贵的？<page>本神医只医病患！不医因病得利的。享你的福去，别烦我！
-COURIER_SHORT_MEET: 救星小姐！多亏了您，还有那柄长、长刀！我安全回来了，暴躁虫、虫婆婆也收到货啦！她可高兴呢！<page>我暂、暂时不出远门啦。外面全是发狂的野兽！连朝圣者都变凶了，跟虫婆婆一个德行。<hpage>眼下镇上还算安全，待在这里是明智选择。
+RELIC_DEALER_MEET_ACT3: 干嘛呢？这么闹腾？叮叮咣咣的搞什么？<hpage>女士，若您被外面的响动打扰，那我很抱歉。<page>嘁。外头虫子的死活关我屁事！他们没我这眼力见儿，不懂敬重历史！！<page>但你倒像块料，鬼精的。要是找到老物件，有年头的，就往这儿送。我收！
 COURIER_SHOP_INPROGRESS_1: <page=S>保重啊救星小姐！您和货物都伤不得！
 COURIER_SHOP_INPROGRESS_3: <page=T>救星小姐，别耽搁了！拿着货物赶紧动、动身吧！要快！
 COURIER_SHORT_GOURMAND_HINT: <hpage>蒂普，我答应了圣堡老虫做道大菜，需要送货虫的熏肉。<hpage>你身上有存货吗？若有，我想讨要。<page>熏肉？我才不带！油腻腻的，我肠胃可受不了！<page>您应、应该找皮尔！他块头大，爱死熏肉了！但得先找到他，救、救回来！
@@ -36,7 +36,6 @@ DOCTOR_CURSE_ACCEPT: 滋滋！上道！是个识货的病患！<page>任务很�
 SHOP_ITEM_FURNISHING_DESK_NAME: 桌子
 PINSMITH_QUEST_ACCEPT: <hpage>我会把油取来，针匠。往后旅途愈发凶险，这针刃还多有用处，你的手艺对我大有助益。<page>我这祈愿确实太过危险，希望您别为此送了命。
 BELLHERMIT_CURSED_REPEAT: 非要治这寄生物，就去找被钟心镇放逐的雅纳碧。听说她被赶到灰沼了。
-RELIC_DEALER_GOT: 真不错……这玩意配得上我的珍藏。瞧啊！这才叫宝贝！
 BELLHERMIT_REPEAT: 懒得跟奴隶废话了，滚。
 COURIER_SHOP_BEGIN_FIXER_RETRY: <page=T>再给下面洞穴里那些可怜虫送趟货吧。<page=S>快点送去吧，救星小姐！能帮大忙呢！
 GREETER_TWISTED_BUD_HINT: 旅者小姐，你身上那哭声！是灰色扭曲之物发出的哀鸣。<hpage>你是说那花苞？确实神秘。我在沼泽深处追寻它的哀鸣，发现它就躺在那里……仿佛在等待着什么。<hpage>可你未见过实物却知其形态，莫非你认得此物？……或是曾听过这哭声？<page>啊，没错！以前确实有旅者携带过类似之物，尽是些怪客。他们称这哭嚎之物为祭品，然后向着甲木林深处进发。<page>此后我再未见过那些花苞，也没再遇见过献祭之虫……<page>如果你要去寻找它们的踪迹，愿你平安。但这悲哭声重现，实属不祥之兆。
@@ -80,7 +79,7 @@ COURIER_SHOP_BEGIN_FIXER: <page=S>这、这是新目的地！这批物资要得�
 COURIER_SHOP_BEGIN_GOURMAND: <page=T>给您备好啦！送货虫特制熏肉，仅此一家！<page=T>熏肉香浓肥美但不耐存！得赶紧送！<hpage>既然如此，我即刻动身。不枉你们辛苦。
 FISHER_DLG_03: 甲木林近来愈发凶险，但我生来就是渔夫的命，避不开。
 SHOP_ITEM_MULTIBIND: 这可是少见的好玩意！据说能提升自愈力。我身子一向健康，倒是没感受过。
-RELIC_DEALER_MEET_ACT3: 干嘛呢？这么闹腾？叮叮咣咣的搞什么？<hpage>女士，若您被外面的响动打扰，那我很抱歉。<page>嘁。外头虫子的死活关我屁事！他们没我这眼力见儿，不懂敬重历史！！<page>但你倒像块料，鬼精的。要是找到老物件，有年头的，就往这儿送。我收！
+RELIC_DEALER_GOT: 真不错……这玩意配得上我的珍藏。瞧啊！这才叫宝贝！
 PINSMITH_UPGRADE_DECLINED: 唉。随您，勇士。改主意了随时来找普林尼。
 GREETER_CURSED: 旅者小姐！帕沃察觉到您疾病缠身，但无需担心！您可以待在钟心镇疗养至康复！<hpage>心领了，但此症并非静养可以治愈，甲壳内寄生体难以驱除。<hpage>你可知道哪里能寻得医者？<page>医者？过去镇上曾有一虫……但手段可怕至极！因疗法过于粗暴遭全民驱逐！<page>如今行踪不明，但执意要寻找的话……可以问问在钟道下藏身的老隐士。<page>那老头虽然疯疯癫癫，但知道不少，或许能告知庸医的下落。
 GREETER_HOUSE_FULL_REPEAT: 有您相助真是钟心镇之幸！这里随时欢迎您，以及您的针刃！
@@ -103,6 +102,7 @@ RELIC_DEALER_CYLINDER: 啊！你手里那东西！圣堡秘库的音筒！这可
 COURIER_SHOP_BROKEN_SHORT: <page=T>货全毁、毁了？要再试一次吗？大伙可全指、指望您啦！
 PINSMITH_QUEST_CANCOMPLETE_REOFFER: 旅者！你真的带秘油来了！可以让我用在你的针刃上？
 GREETER_MEET_ALT: 欢迎欢迎，疲惫的朝圣者！钟心镇虽不复往昔，但仍是攀登圣堡前最后一处友善驿站。<page>我，帕沃，专为虔行旅者献上最热忱的欢迎——比如尊驾您！<page>希望您能好好感受圣途前最后的余温！这里有货可购，有乐可享！<page>即便衰微，钟心镇仍是这病土中最温馨的歇脚处！
+GREETER_CURSED_ACT_3: 哎朋友，你脸色不太好啊！帕沃一眼就瞧出来了。难道连你那坚硬的外壳，也被黑色的诅咒侵蚀了吗？<hpage>不，帕沃，这病根源另有其处，我体内寄生着异物，靠蛮力根本无法将它驱除。<hpage>你知道有谁能帮我摆脱异物吗？养疗师，医师都行？<page>有认识的医师吗？嗯……的确有过一个……不过是个恶魔！她行事冷酷，手段粗野。为了钟心镇的安宁，我们众口一辞，驱逐了她！<page>她嗡地飞走了，不知道去了哪儿。但钟声之外的世界，危机四伏。若你执意寻她的医术，我想她应该走得不远……
 PINSMITH_QUEST_DECLINE: 哎呀呀！保命要紧，理解理解。
 COURIER_SHOP_BEGIN_PILGRIMSREST_RETRY: <page=T>远野驿站的补给，我们年轻时也经常送这里的货。
 COURIER_SHORT_REPEAT: 镇子暂时安全，但我担心别处，其他虫不需要货、货物吗？<page>我们送货虫兄弟俩，我和皮尔，可帮过不少虫。尤其现在世道这么凶、凶险。
@@ -121,6 +121,7 @@ DOCTOR_CURSE_FIX_REOFFER: 折磨你的“根须”……虽然不常见，但无
 DOCTOR_CURSE_DECLINE: 想求医却不帮忙？滚！继续遭罪去吧，别来烦我，滋滋！
 SHOPKEEP_GENERIC_ACT3: 好邻居！世道混乱，但只要我这壳不碎，铺子照开！
 PINSMITH_QUEST_COMPLETE_REFUSE: 哎呀呀！你怎么私藏圣油？不让针匠干活？整个纺络只剩我能用此圣物！
+GREETER_CURSED_REPEAT_ACT_3: 老乡啊，要找她得赶快了！她嗡地飞走了，不知道去了哪儿。但钟声之外的世界，危机四伏。<page>若你执意寻她的医术，我想她应该走得不远……
 RELIC_DEALER_REMEET_ACT3: 干嘛呢？这么闹腾？叮叮咣咣的搞什么？<hpage>女士，是我。抱歉打扰到了您。<page>跟我有什么好说抱歉的，你在外头做的事自有后虫评判。<page>眼下我的珍藏最要紧！得保护好了！
 COURIER_SHOP_BEGIN_MASKMAKER: <page=S>急单！但危险！把液状漆送给山上的老工匠。他造福大伙，我们得回报。<page=T>救星小姐，这可是巨、巨大挑战！液状漆晃荡难带，专业送货虫都犯、犯难。<hpage>我敬重这位匠师，乐意相助。
 COURIER_SHOP_BEGIN_PILGRIMSREST: <page=S>给远野驿站的货，那小站还在营业。<page=S>对您不算难吧？您是最合适的人选！
@@ -144,6 +145,7 @@ RELIC_DEALER_POSTWINDOW_FIRST: 继续！多找点老物件！典籍、印玺、�
 COURIER_SHOP_BEGIN_MASKMAKER_RETRY: <page=T>拿好，救星小姐！满满漆水送给山上匠师。货物管够！尽管送！<page=S>攀爬冰峰危险得很！多谢您原意冒险！
 COURIER_SHOP_BEGIN_GOURMAND_RETRY: <page=T>熏肉准备好啦！救星小姐快快出发！放久了会变味！
 DOCTOR_CLOSED_REPEAT: 说了走开！除非带够劲的病患来，壳里长真家伙的！不然别烦本神医！
+COURIER_SHORT_MEET: 救星小姐！多亏了您，还有那柄长、长刀！我安全回来了，暴躁虫、虫婆婆也收到货啦！她可高兴呢！<page>我暂、暂时不出远门啦。外面全是发狂的野兽！连朝圣者都变凶了，跟虫婆婆一个德行。<hpage>眼下镇上还算安全，待在这里是明智选择。
 SHOP_ITEM_FURNISHING_PAINT_DESC: 你的钟屋结实但显旧。刷层护漆加点花纹如何？
 FISHER_DLG_MEET: <hpage>你似乎很忙，也是个猎手？<page>勉强算吧，我是个渔夫。全镇最后一个渔夫！<page>钟心镇的虫个个饥肠辘辘，担子全压我的壳上。<page>好在甲木林池塘鱼肥，像我这样擅使长针的总能带点收获回来。
 BELLHERMIT_SNARE_REPEAT: 东西给了，奴隶。不跟你废话了。<page>去织你的网吧。让这王国里躁动的灵魂烧个痛快。

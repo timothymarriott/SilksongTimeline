@@ -29,4 +29,4 @@ Base:
     TestGroups: 
       Array: 
   collectedByDefault: 0
-  requiredType: 1
+  requiredType: 3
