@@ -66,6 +66,7 @@ UI_MSG_TITLE_EVAHEAL: シルフソング
 ASCEND: 登る
 SLAB_LOCK_B: "異端者"の印のついた鍵穴がある。
 UI_MSG_HCOMBO_1_DESC: 敵を連続して攻撃することでフォーカスが蓄積する。<br>フォーカスが満たされると、針による攻撃の威力が増大する。
+PLAY_GAME: 遊ぶ
 UI_MSG_HCOMBO_1_NAME: 狩猟者
 PROMPT_INTERACT: アクション
 GET_DESC_HEART_HUNTER: その鼓動は確かで、力強い。

@@ -66,6 +66,7 @@ UI_MSG_TITLE_EVAHEAL: Sylphonie
 ASCEND: MONTER
 SLAB_LOCK_B: Un verrou portant la marque de l’Hérétique.
 UI_MSG_HCOMBO_1_DESC: Attaquer plusieurs fois les ennemis pour augmenter ta concentration.<br>Quand la concentration est au maximum, les attaques à l’aiguille deviennent plus puissantes.
+PLAY_GAME: JOUER
 UI_MSG_HCOMBO_1_NAME: Chasse
 PROMPT_INTERACT: Interagir
 GET_DESC_HEART_HUNTER: Ses battements sont réguliers et forts.

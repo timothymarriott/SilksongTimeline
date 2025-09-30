@@ -58,6 +58,7 @@ Base:
     m_FileID: 0
     m_PathID: 0
   rewardCount: 40
+  rewardCountAct3: 0
   rewardIcon: 
     m_FileID: 0
     m_PathID: 0
@@ -139,6 +140,8 @@ Base:
                     StringType: 0
 
 
+  persistentBoolTests: 
+    Array: 
   requiredCompleteQuests: 
     Array: 
       - data: 
