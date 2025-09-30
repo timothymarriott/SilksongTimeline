@@ -37,6 +37,10 @@ Base:
           m_FileID: 3
           m_PathID: -2907051569753159678
 
+      - data: 
+          m_FileID: 3
+          m_PathID: 4913069601934982676
+
   playerDataCondition: 
     TestGroups: 
       Array: 
