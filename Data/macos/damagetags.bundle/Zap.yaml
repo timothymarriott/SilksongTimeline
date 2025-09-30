@@ -11,7 +11,7 @@ Base:
   specialDamageType: 2
   nailElement: 0
   isToolDamage: 0
-  startDelay: 0.3
+  startDelay: 0.4
   delayPerHit: 0.3
   totalHitLimit: 1
   damageCooldownTimer: 
