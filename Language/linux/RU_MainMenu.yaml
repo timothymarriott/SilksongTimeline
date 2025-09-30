@@ -83,7 +83,7 @@ MAIN_ACHIEVEMENTS: Достижения
 UI_MENU_STYLE_CRADLE: Колыбель
 OPEN_CONTROLLER: Рекомендуется подключить контроллер
 OPTIONS_CONTROLLER: контроллер
-VIDEO_DITHERING: 
+VIDEO_DITHERING: Дизеринг
 BUTTON_EMPTY: -
 GAME_BACKER_NAMES: Покровители
 PLAYER_VOICE_OPTION_DESC: Включение голоса героини во время исследования и боя.
@@ -107,7 +107,7 @@ MOH_HIGH: Высоко
 MODAL_CONNECT_CONTROLLER_PROMPT: Подключите контроллер, чтобы продолжить
 MODE_SELECT: Выбор режима
 UI_MENU_STYLE_STEEL: Сталь
-VIDEO_DITHERING_DESC: 
+VIDEO_DITHERING_DESC: Уменьшает цветовую сегментацию, но может замедлить работу игры на менее производительных системах.
 MODAL_PROGRESS: Прохождение будет сохранено
 VIDEO_RESOLUTION: Разрешение
 CTRL_NO_ACTIVE_DESC: Нажмите кнопку на контроллере или подсоедините новый
@@ -163,7 +163,7 @@ DESC_NATIVE_ACHIEVEMENTS: Показывать оповещение при по�
 PROFILE_CORRUPTED: Файл сохранения поврежден
 BUTTON_QCAST: Умение / инструмент
 MOH_REDUCED: Слабо
-VIDEO_ADVANCED: 
+VIDEO_ADVANCED: Дополнительные настройки
 NAV_NO: Нет
 PAUSE_MAIN_EXHIBITION: Заново
 UI_MENU_ACHIEVEMENTS_ALT: Подвиг

@@ -83,7 +83,7 @@ MAIN_ACHIEVEMENTS: 実績
 UI_MENU_STYLE_CRADLE: 揺り籠
 OPEN_CONTROLLER: コントローラー推奨
 OPTIONS_CONTROLLER: コントローラー設定
-VIDEO_DITHERING: 
+VIDEO_DITHERING: ディザリング
 BUTTON_EMPTY: -
 GAME_BACKER_NAMES: 支援者の名前を表示
 PLAYER_VOICE_OPTION_DESC: 探索中と戦闘中に主人公が声を発するかどうかを決めます。
@@ -107,7 +107,7 @@ MOH_HIGH: 高
 MODAL_CONNECT_CONTROLLER_PROMPT: コントローラーを接続してください
 MODE_SELECT: モード選択
 UI_MENU_STYLE_STEEL: スティール
-VIDEO_DITHERING_DESC: 
+VIDEO_DITHERING_DESC: 色の階調変化を滑らかにしますが、スペックの低い環境だとパフォーマンスが低下することもあります。
 MODAL_PROGRESS: 進行状況は保存されます。
 VIDEO_RESOLUTION: 解像度
 CTRL_NO_ACTIVE_DESC: コントローラーのボタンを押すか、新しいコントローラーを接続してください。
@@ -163,7 +163,7 @@ DESC_NATIVE_ACHIEVEMENTS: 実績解除時にメッセージを表示します。
 PROFILE_CORRUPTED: セーブデータを読み込めません
 BUTTON_QCAST: スキル / 道具
 MOH_REDUCED: 弱
-VIDEO_ADVANCED: 
+VIDEO_ADVANCED: 詳細設定
 NAV_NO: いいえ
 PAUSE_MAIN_EXHIBITION: リスタート
 UI_MENU_ACHIEVEMENTS_ALT: チャレンジ

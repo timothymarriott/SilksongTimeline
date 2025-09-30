@@ -50,7 +50,7 @@ NAME_CLOVERSTAG: Cloverstag
 NAME_SONG_GOLEM: Fourth Chorus
 DESC_POND_SKATER: Hard-shelled insect common upon the surface of Shellwood Pond. Once a staple food for passing pilgrims.
 DESC_GARMOND: Old knight consumed by black thread. 
-NOTE_GIANT_FLEA: I would not have guessed so large and marvellous a flea existed. I am pleased it saw sense before I had to strike a killing blow.
+NOTE_GIANT_FLEA: I would not have guessed so large and marvelous a flea existed. I am pleased it saw sense before I had to strike a killing blow.
 NOTE_SONG_GOLEM: A terrifying achievement of Pharloom, to build a construct so large and yet so nimble.
 NAME_PILGRIM_03_SONG: Choir Bellbearer
 NAME_SONG_PILGRIM_MAESTRO: Maestro
@@ -89,7 +89,7 @@ NOTE_POND_SKATER: The way they skate along the water’s surface is so elegant. 
 NOTE_ABYSS_CRAWLER: A creature long familiar to me. I suspect that no matter how far I travel, if I descend deep enough they will always be there.
 NOTE_CORAL_BIG_JELLYFISH: When defeated, it splits into many smaller forms. Yet another remarkable creature of this land before the monarch.
 NAME_PILGRIM_BELLTHROWER_FLY: Winged Pilgrim Bellbearer
-DESC_STICK_INSECT_FLYER: Winged insect with a flakey shell that perfectly mimics its environment.
+DESC_STICK_INSECT_FLYER: Winged insect with a flaky shell that perfectly mimics its environment.
 NAME_MITE: Mite
 DESC_MOSSBONE_CRAWLER_FAT: Unnaturally overgrown Mossgrub, bred within the Citadel’s Memorium.
 NOTE_ROSARY_THIEF: While these bothersome bugs are left free to forage, no loose rosary or trinket is safe.
@@ -108,7 +108,7 @@ NAME_GLOOMFLY: Gloomsac
 NOTE_BONE_HUNTER_CHILD: Despite their youth, they are impressive opponents. It seems likely their tribe were trained for combat from birth.
 NAME_DUSTROACH_POLLYWOG: Slubberlug
 DESC_LIGHTBEARER: Disciple of the Whispering Vaults, tasked to navigate its dim recesses to retrieve old scrolls.
-NOTE_SWAMP_SHAMAN: This one’s strength was much enhanced by stolen soul. They are not the first who tried to horde it, or to mould it towards such violent ends.
+NOTE_SWAMP_SHAMAN: This one’s strength was much enhanced by stolen soul. They are not the first who tried to hoard it, or to mould it towards such violent ends.
 NOTE_UNDERSTORE_SMALL: With all the refuse collapsing throughout their domain, the worker’s stiff shell would be essential if they held any hope to survive.
 NOTE_BONE_FLYER_GIANT: Civilisation encroaches from this kingdom’s crown, but the lowlands are still ruled by great beasts. Its roar stirs something deep within me, some primal instinct.
 NOTE_SPIKE_LAZY_FLYER: The poor creature has lived a life too calm and coddled. It would not fare well in the world beyond its walls.
@@ -116,7 +116,7 @@ DESC_CORAL_FLYER: Lithe, winged scouts frequently paired with their heavier bret
 NAME_SONG_CREEPER: Mortician
 NOTE_ROACHFEEDER_SHORT: Their throwing weapon is well-suited to the wide caverns they inhabit. These sly little bugs must have a keen claw for crafting.
 DESC_SPIKE_SWIMMER: Toughened Kai capable of extending sharp spikes from within its shellsack.
-NOTE_CLOVERSTAG: An impressive act of mimicry. To match so closely with its land their clover caves must have sustained through generations uncounted.
+NOTE_CLOVERSTAG: An impressive act of mimicry. To match so closely with its land, their clover caves must have sustained through generations uncounted.
 NOTE_MOSSBONE_FLY: This bug is soft and clumsy, but to its fortune its home caves seem relatively free of effective predators. I wonder why that is.
 DESC_SONG_GOLEM: Towering iron automaton, driven by rotor and cog. 
 DESC_CORAL_CONCH_DRILLER: Small bug that crafts a shell of sharpened coral. Spins its shell at rapid speed to cut through crust and bone.
@@ -171,7 +171,7 @@ NOTE_SWAMP_GOOMBA: The threat of its exploding rear is an effective deterrent to
 NOTE_WISP: To live only a single, bright moment... What would one feel? Is it glorious, or only despair? Or could it be both, mixed equal?
 NOTE_ROACHKEEPER: Though their mind is largely lost their skill with a chain has not been forgotten. Does the Haunting eternally bind a bug to the task it had in life?
 DESC_BONE_FLYER_GIANT: Angered, adult Beastfly with a weighty body and a thickened hardshell mask. 
-DESC_BONE_ROLLER: Young, boney bug that can curl its body to form a ball.
+DESC_BONE_ROLLER: Young, bony bug that can curl its body to form a ball.
 NAME_WISP_PYRE_EFFIGY: Father of the Flame
 NAME_POKE_SWIMMER: Spinebeak Kai
 NOTE_MOSSBONE_CRAWLER_FAT: So close to a perfect furred form... If only they’d been able to breed out the spines.
@@ -181,8 +181,8 @@ NAME_ZAP_CORE_ENEMY: Voltvyrm
 NAME_SMALL_CRAB: Cragglite
 NOTE_SONG_THREADED_HUSK: There is old anguish bound upon these threads, the result of countless cruel procedures.
 DESC_SKULL_KING: Rare, enormous Skull Scuttler. The Marrow’s largest predator, and the most feared for its ferocious temperament.
-DESC_PILGRIM_02_SONG: Full grown former pilgrim serving the Citadel.
-DESC_CRAWFATHER: Lord and justice of Pharloom’s craws. Delivers death to condemned bugs with his steel plated beak.
+DESC_PILGRIM_02_SONG: Full-grown former pilgrim serving the Citadel.
+DESC_CRAWFATHER: Lord and justice of Pharloom’s craws. Delivers death to condemned bugs with his steel-plated beak.
 NAME_ABYSS_TENDRIL: Void Tendrils
 NAME_DOCK_BOMBER: Flintflame Flyer
 DESC_ROCK_ROLLER: Rarely seen beetle that spends most of its life nestled deep in bone and rock. The Flintgems on its shell excrete an explosive powder.
@@ -204,10 +204,10 @@ NAME_GLOOM_BEAST: Gargant Gloom
 DESC_ZAP_CORE_ENEMY: Coiled nest of charged worms. Assaults intruders with bolts of crackling electricity.
 DESC_SCHOLAR: High caste bug, responsible for delivering sermons and leading prayer for those beyond the walls of the Whispering Vaults.
 NAME_SONG_PILGRIM_02: Surgeon
-NOTE_CRAWFATHER: Did he recognise my part played in this land’s void-strung state? If so, perhaps his judgement was not unfair. To these bugs I have brought much destruction.
+NOTE_CRAWFATHER: Did he recognise my part played in this land’s void-strung state? If so, perhaps his judgment was not unfair. To these bugs I have brought much destruction.
 NOTE_DOCK_FLYER: That incendiary material they carry is a natural wonder, with many potential applications. What a waste to carelessly throw it at me whenever I pass by.
 NAME_ROACHFEEDER_TALL: Roachfeeder
-NOTE_CORAL_FLYER_THROW: Not a frontline force but in my assault upon their tower all emerge to see me stilled.
+NOTE_CORAL_FLYER_THROW: Not a frontline force, but in my assault upon their tower all emerge to see me stilled.
 NAME_PINSTRESS_BOSS: Pinstress
 NAME_CRAWFATHER: Crawfather
 NAME_WISP: Wisp
@@ -291,7 +291,7 @@ NOTE_FARMER_CENTIPEDE: Theirs seems a sad, grueling task, serving their lifetime
 DESC_BONE_GOOMBA_BOUNCE_FLY: Airborne relative of the grounded Skull Scuttler, found only in the Marrow’s deepest, hottest caves.
 NOTE_DOCK_BOMBER: Theirs would be a high risk life, followed by a short, searing end.
 DESC_CLOVERSTAG: Placid native of Verdania. Its hide closely mimics the flora of its territory.
-NOTE_CORAL_JUDGE: They remorsely eliminate any pilgrim or passerby deemed impure to their sight. The countless husks, strewn on paths beside them, tell of their conclusive decisions.
+NOTE_CORAL_JUDGE: They remorselessly eliminate any pilgrim or passerby deemed impure to their sight. The countless husks, strewn on paths beside them, tell of their conclusive decisions.
 NAME_PILGRIM_STAFF_UNDERSTORE: Undersweep
 NOTE_CROWMAN_JUROR_TINY: Weak, afraid, and aware of the imminent end. I understand their desperation, but my death will not prevent the coming fall.
 NOTE_SONG_AUTOMATON_02: An inspired use of steam. I must remember its construction when designing future tools.
@@ -335,7 +335,7 @@ DESC_SONG_AUTOMATON_SHIELD: Cogwork construct forged primarily for the Core’s 
 NOTIFICATION_HALF: New Journal Entry
 NAME_SLAB_FLY_SMALL_FRESH: Freshfly
 NAME_FLOWER_QUEEN: Nyleth
-DESC_BONE_CRAWLER: Small boney bug that favours dark tunnels. Can expand its spiked carapace to ward against attacking predators. 
+DESC_BONE_CRAWLER: Small bony bug that favours dark tunnels. Can expand its spiked carapace to ward against attacking predators. 
 NAME_RHINO: Rhinogrund
 NOTE_PILGRIM_STAFF_UNDERSTORE: Their sharp cleaning implement is as filthy as the rest of the place. They only layer grime on grime.
 DESC_SONG_REED_GRAND: High standing insect of the Choir, bearing a bow. This elite Reed has been trained and fed beyond its smaller fellows. 
@@ -384,7 +384,7 @@ NAME_WHITE_PALACE_FLY: Wingmould
 NOTE_GLOOM_BEAST: Amazingly, the creature carries the void’s black liquid in its stomach, violently spraying it forth if threatened.
 NOTE_POKE_SWIMMER: A critical member of the larger flock. Without them present the Kai would be fast driven to extinction by larger predators.
 DESC_ROSARY_PILGRIM: Strong bug replete with rosaries. If angered they will whip their strings in a ceaseless onslaught.
-NOTE_SWAMP_MOSQUITO_SKINNY: To subsist on the sickly water in this fetid environment it spits out the most toxic elements. Over generations this former survival technique has turned into an effective hunting tool.
+NOTE_SWAMP_MOSQUITO_SKINNY: To subsist on the sickly water in this fetid environment it spits out the most toxic elements. Over generations, this former survival technique has turned into an effective hunting tool.
 NAME_UNDERSTORE_HEAVY: Undercrank
 NAME_UNDERSTORE_MITE_GIANT: Giant Drapemite
 NAME_PILGRIM_04_SONG: Choir Flyer
@@ -417,7 +417,7 @@ NAME_CENTIPEDE_TRAP: Garpid
 DESC_DOCK_BOMBER: Brave worker carrying unstable flintflame and wearing a heavy bell to protect against potential ignition. 
 NOTE_ROCK_ROLLER: Its bright gems could be used to make beautiful, but short-lived jewellery. An amusing idea for a gift... or a trap.
 DESC_BONE_HUNTER_TINY: Small burrowing ant, servant to the larger Skarr.
-DESC_SLAB_FLY_LARGE: Heavy, hairy jailer responsible for capturing sinners, and punishing prisoners.
+DESC_SLAB_FLY_LARGE: Heavy, hairy jailer responsible for capturing sinners and punishing prisoners.
 DESC_MOSSBONE_FLY: Small fluttering creature capable of defending itself with its small stinger. 
 DESC_PILGRIM_01: Agile bug of Pharloom, its higher functions have been lost to the Haunting.
 NAME_SONG_AUTOMATON_02: Cogwork Cleanser
@@ -494,7 +494,7 @@ NOTE_CORAL_JUDGE_CHILD: If allowed the opportunity, these creatures will grow in
 NOTE_SETH: He offered fair warning and challenge, a duel in the purest sense. I admire his honour, and his skill. 
 DESC_STICK_INSECT_CHARGER: Insect formed to imitate a branch, born with sharp, retractable horns atop its head.
 DESC_BONE_GOOMBA: Small, soft bug that uses the hard skulls of the Marrow for protection and disguise.
-NOTE_FIELDS_FLYER: When roosting, it would look convincingly plant like. In flight, its bulbous body quickly ruins the ruse.
+NOTE_FIELDS_FLYER: When roosting, it would look convincingly plant-like. In flight, its bulbous body quickly ruins the ruse.
 NAME_CORAL_FLYER_THROW: Yago
 NAME_FIELDS_FLYER: Flapping Fertid
 DESC_MITE_HEAVY: Cloth-covered crawler with sharpened forelimbs. Lives and breeds in dark places.
@@ -550,7 +550,7 @@ NOTE_SHELLWOOD_WASP: Destroying the hives will limit their presence in the wood.
 NOTE_SONG_AUTOMATON_SHIELD: It has no true mind, and yet fights effectively, adjusting its strategy to my movements. Where exactly are its thoughts written?
 NOTE_LACE: A bug born entirely of thread. Much Silk would have been needed to see her sustained. A fragile form of life, but life nonetheless.
 NAME_SWAMP_SHAMAN: Groal the Great
-NOTE_MITE: Individually they offer little challenge, but their numbers are surely vast and most remain hidden.
+NOTE_MITE: Individually they offer little challenge, but their numbers are surely vast, and most remain hidden.
 NOTE_PILGRIM_05: A lucky bug to be able to grow old. Pharloom’s roads take most much earlier.
 DESC_CRYSTAL_DRIFTER_GIANT: Huge flighted creature formed from coldshard.
 NOTE_SHAKRA: She has lived a mere fraction of my lifetime and yet her rings prove a ferocious match. As gifted a warrior as I have ever encountered, and one I am fortunate to call a friend.
@@ -603,7 +603,7 @@ NAME_CORAL_CONCH_SHOOTER: Driznit
 DESC_FIELDS_GOOMBA: Skittish scrambler of the Far Fields. Its antennae resemble stalks of grass to aid in camouflage.
 DESC_SLAB_FLY_SMALL_FRESH: Infant fly, freshly hatched. At this age the soft, blind fly is little more than a bother. 
 NAME_CITADEL_BAT: Drapefly
-DESC_BONE_HOPPER_GIANT: Tall creature with sharp senses. Defends its herd with powerful legs and a sharp tipped mask. 
+DESC_BONE_HOPPER_GIANT: Tall creature with sharp senses. Defends its herd with powerful legs and a sharp-tipped mask. 
 NAME_BONE_CIRCLER_VICIOUS: Vicious Caranid
 DESC_SONG_PILGRIM_02: Cruel physician of Whiteward, responsible for operations and modifications on the Citadel’s bugs.
 NOTE_LAST_JUDGE: The huge Judge likely stood through countless generations, never defeated, never wavering in their charge.
@@ -619,7 +619,7 @@ NAME_PILGRIM_BELL_THROWER: Pilgrim Bellbearer
 DESC_PILGRIM_02: Sturdy bug lost to the Haunting. Rolls at threats with no care for its own discomfort.
 DESC_GLOOMFLY: Tiny empty creature, barely a bug. Swallows its prey whole and sucks their nutrients until nothing remains.
 NAME_UNDERSTORE_SMALL: Underworker
-NOTE_FLOWER_DRIFTER: Quite a beautiful creature. In my own kingdom’s court it would have been highly favoured as an ornamental pet.
+NOTE_FLOWER_DRIFTER: Quite a beautiful creature. In my own kingdom’s court, it would have been highly favoured as an ornamental pet.
 NOTE_BONE_HOPPER_GIANT: There is surprising strength hidden in their thin, elegant limbs. It would be a pleasure to ride upon it...
 NOTE_SPINE_FLOATER: Whatever admiration I had for its fleecy down is spoilt by its disturbing mask... and its steely spines.
 NAME_FARMER_WISP: Burning Bug
@@ -632,10 +632,10 @@ NOTE_RHINO: Certain tools and skills can pierce its defences. I should adjust my
 NAME_SILK_BOSS: Grand Mother Silk
 NAME_ROACHKEEPER_CHEF: Disgraced Chef Lugoli
 DESC_FARMER_CATCHER: Bug charged to catch dregs of Silk that fall from the Citadel. Will attack with its staff if provoked.
-NOTE_MITEFLY: Similar bugs would gnaw away at unguarded food supplies in my homeland. As a child I would hunt them, eager to make use of myself and test my skills.
+NOTE_MITEFLY: Similar bugs would gnaw away at unguarded food supplies in my homeland. As a child, I would hunt them, eager to make use of myself and test my skills.
 DESC_SONG_AUTOMATON_GOOMBA: Automaton built in the shape of a scuttling bug. Its back contains retractable pins, intended to cut song cylinders free of any obstruction.
 NAME_SPIKE_SWIMMER: Steelspine Kai
-DESC_PILGRIM_STAFF_UNDERSTORE: Uses their steel bristled pin to scrub the soot from vents and pipes.
+DESC_PILGRIM_STAFF_UNDERSTORE: Uses their steel-bristled pin to scrub the soot from vents and pipes.
 DESC_BONE_HUNTER_TRAPPER: Huge, yet stealthy Skarr. An expert trapper and master of the undergrowth. 
 DESC_ABYSS_TENDRIL: Lashing fragments of pure darkness, shaped into sharpened tentacles. 
 NAME_BELL_GOOMBA: Furm

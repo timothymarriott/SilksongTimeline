@@ -1,5 +1,5 @@
 INV_DESC_MOSSBERRY: Fruta doce que cresce em ambientes úmidos. Suas sementes são tóxicas para a maioria das criaturas.
-INV_NAME_DRESS_BROLLY: Manto do Errante
+INV_NAME_DRESS_BROLLY: Manto da Errante
 INV_NAME_SHELL_FLOWER: Coração de Pólipo
 RELIC_SEAL_CHIT_MEMORIUM_DESC: Relatório do Memorium e sua manutenção.<br><br>“O confinamento falhou. Memória perdida. Removam o exterior. Preservem o interior.<br>Estase de Cascomadeira mantida – Lembre-se.<br>Estase de Terras Medulares crítica – Lembre-se.<br>Ambiente Verdaniano excedido – Destinado ao esquecimento.”
 INV_NAME_HEART_BLOOM: Coração de Pólen
@@ -84,7 +84,7 @@ INV_NAME_GOURMAND_CORAL_INGREDIENT: Crostanha
 INV_NAME_HEART_PIECE_NONE: 
 INV_NAME_MEMENTO_GARMOND: Memento Heroico
 INV_NAME_SKILL_EVAHEAL: Silfonia
-INV_NAME_DRESS_REG: Manto do Caçador
+INV_NAME_DRESS_REG: Manto da Caçadora
 RELIC_SEAL_CHIT_CITY_MERCHANT_DESC: Último édito dos Condutores.<br><br>“E eis que a eternidade se sustenta. Pela garra do Arquiteto, saudamos essa forma final, de engrenagem e movimento, e da alma entregue de bom grado.<br><br>A voz perfeita, imutável.”
 ITEM_TAKEN_MSG: Item {0} Pego
 INV_NAME_SKILL_SPRINT: Passo Veloz
@@ -257,7 +257,7 @@ INV_DESC_SNARE_SOUL_BELLHERMIT: Um pesado sino que guarda o brilho da alma do Er
 CTRL_EQUIP: Equipar
 INV_MSG_TOOLKIT: Conjunto de Fabricação
 COMPLETION_RATE_UNLOCKED: Porcentagem de Conclusão visível no Inventário
-INV_NAME_SNARE_SOUL_SWAMP: Alma de Colecionador
+INV_NAME_SNARE_SOUL_SWAMP: Alma do Buscador
 RELIC_BONE_RECORD_BONEEAST_DESC: Pergaminho chamuscado contendo rabiscos de uma peregrina.<br><br>“Meus caros companheiros, todos se foram agora, devorados, queimados, tombados pelo cansaço ou, pior, seduzidos pela Maldição.”
 INV_DESC_MORSEL_SEARED: Carne extraída de uma criatura abatida. Foi salteada de maneira que altera perceptivelmente o sabor.
 MAT_DESC_LIFEBLOOD: Germe de vida líquido, imbuído de incríveis capacidades de regeneração. Uma substância estranha a Fiarlongo, introduzida pelo Alquimista Zylotol.

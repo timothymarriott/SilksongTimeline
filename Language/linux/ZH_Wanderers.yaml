@@ -91,7 +91,7 @@ MAPPER_NOSTOCK_ACT3: 我的存货都卖光了。危机不解除，我也没法�
 GARMOND_AID_READY: 带路吧姐妹！我和扎扎自会跟上！
 SHERMA_BONEGATE_OPENED: 瞧见没？骨门听到歌声，为我们让路了！
 GARMOND_CITADEL_DEFEATED_REPEAT: <hpage>二位还不出发么？<page>马上！这就出发！我就是觉得，扎扎可能要多休息一会……
-MAPPER_MEET_BONE_1A: 啵尚咔！握紧兵刃，保持警惕！<page>在我们部落，战士们都这么打招呼。虽然你看着像个刚破卵的娃娃，但架势、武器、动作都像个战士。<page>我是部落的测绘师，一直在画这里的地图。想要可以拿物资来换。
+MAPPER_MEET_BONE_1A: 啵尚咔！握紧兵刃，保持警惕！
 SNAILS_ACT3_TALK2: <page=M>就算清楚她的动机，君主能撑这么久也是令我们惊讶。本以为生物不可能在虚空中存活。<hpage>她必是缩进了护体茧壳。这样即便外层被黑暗啃噬，也能重织新丝。<hpage>但这样耗力巨大，魂魄都将稀薄，但还有得选吗？<hpage>这是垂死神明的困兽之斗。若不阻止，必会让王国化为废墟。
 SNAILS_ACT3_TALK1: <page=M>这震颤……纺络要全塌了。<hpage>怕不是会被虚空先吞了去。没见那些撕裂大地的黑丝么？黑暗正顺着坠落君王的灵丝涌上来。<hpage>纺络的道途本就不安稳，如今更是绝路，残存的朝圣者只能抱团等死。<hpage>但若还有转机，唯有靠我们能寻得。
 SHERMA_BONEGATE_MEET_2: <hpage>小家伙，为何对着骨门歌唱？这可不是什么知音。
@@ -405,7 +405,7 @@ SHERMA_ENCLAVE_HEALING: 这里虽然是圣地……可看着同袍受苦真难�
 SHERMA_ENCLAVE_REPEAT: 兄弟姐妹别怕！只要我们勤勉且守住信念，圣堡不会亏待我们……肯定不会！
 SNAILS_ACT3_DEEP_MEMORY3: <page=M>我们会把知道的古心位置尽数相告。<page=M>我们需要三颗心来施咒，从您的灵丝中抽出花影。<page=S>把心带来，古老者。通过它们的搏动，见证这片虫族土地被遗忘的伟力，再焚尽这些记忆换取救赎。
 MAPPER_ITEM_MARKER_B_NAME: 环标
-GILLY_CARMELITA_CORPSE_LAST_HEART: 
+GILLY_CARMELITA_CORPSE_LAST_HEART: 这只年迈的巨蚁……她刚死没多久，可她却出现在这里……<page>那是她本人吗？难道真是她？支撑这些洞穴的力量究竟是什么？若真如此，如今会发生什么？<hpage>它们终将枯萎凋零……你也许会含泪明白，是我手中的针了结了她的生命。<page>这位姑娘，你？可为什么？为什么要摧残这般珍贵的东西？<hpage>这事难以三言两语解释……在更大的考验来临前，我必须通过试炼，证明自身的力量。<hpage>终有一日，这些洞穴或许能重新焕发生机，甚至繁盛昌荣。但那重生之路，漫长艰难，超越一生又一生。<hpage>而这份重任，便要靠你这样的小虫播撒下第一颗种子。
 MAPPER_ITEM_MAP_HUNTERSNEST_DESC: 红壳怪的隧道网。到处是他们的仓库和冥想室，方便在野地快速移动。
 LACE_ABYSS_LAKE_DIVE_CURSED_REPEAT: <hpage>要下潜并斩断诅咒，得先除掉体内这玩意。
 GREENPRINCE_SIT_MEET: 我未曾求救，倒也被放出来了。<hpage>不必道谢，钥匙碰巧能用罢了。若想留在这，请自便。<page>不，我这就走。前路已通，纵使逃避，他的遗愿仍会推着我前行。<hpage>那便祝你一路顺利。看得出你有重担在身，我无意深究。

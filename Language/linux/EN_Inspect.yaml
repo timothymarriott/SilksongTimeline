@@ -8,7 +8,7 @@ DOCKS_NOTE_1: At the seventh bell toll, send:<br>Thirty measures, four beats Smo
 HANG_MAP_GET_MSG: High Halls Map
 CLOVER_MAP_GET_MSG: Verdania Map
 UNDERSTORE_MAP_GET_MSG: Underworks Map
-CLOVER_LAKE_PLAQUE: When three fonts weep our sacred shrine shall rise.
+CLOVER_LAKE_PLAQUE: When three fonts weep, our sacred shrine shall rise.
 LIBRARY_THEATRE_LINES_ACT3: Damned are we! The lingered few bound still to suffer. Cursed thrice by Pharloom, to wait, to watch, to cry our anguish.<page>No more! We say! No more! We cry! We all have wailed and wept. Fair Pharloom’s fall has come at last. Its end we now accept.
 GREY_LORE: Litany of the Worker<br>May we catch the dregs and never tire,<br>May we clean the dregs and never hunger,<br>May we spool the dregs and never falter.
 WARD_OATH: Oath of the Whiteward<br>While song must be sung, none may falter.<br>Infirmity. Sickness. Death.<br>All are banished from our Citadel.
@@ -28,7 +28,7 @@ WEB_SHOT_WORKSHOP_PROMPT: Repair the Ruined Tool?
 SONGGATE_MAP_GET_MSG: Grand Gate Map
 TUBE_HUB_NOTICE: Due to unacceptably high injury and unsanctioned deaths, Ventrica travel shall henceforth be denied to all.<br> For Pharloom eternal, a bug who serves must never die.
 WEAVE_MAP_GET_MSG: Weavenest Atla Map
-SHELLGRAVE: Pilgrim<br>Spare a song for those who lay here silent.<br>By strength abandoned they fell before the final ascent.
+SHELLGRAVE: Pilgrim<br>Spare a song for those who lay here silent.<br>By strength abandoned, they fell before the final ascent.
 ABYSS_MAP_GET_MSG: Abyss Map
 STEEL_QUEST_SPOT_3: <hpage>I understand now... The steel child’s servant grew bold...<hpage>I know what the fleeing bug seeks to call, and their etchings here suggest clear clues to where. <hpage>What they attempt is dangerous, stupid. It can only end badly. I must hurry if I’m to stop this. 
 WEB_SHOT_WORKSHOP_MSG: An old rune displaying the design for a Weaver weapon.
@@ -53,7 +53,7 @@ WARD_MAP_GET_MSG: Whiteward Map
 WEAVER_SPIRE: Daughter of a distant land...<br>We who remained have waited long...<br>Bind our strength to yours...<br>Reclaim the future of our haunted kingdom...
 DOCKS_NOTE_2: If the haunted continue their work, leave them be! Only those who frustrate production shall be removed.
 SONG_KNIGHT_TUBE: An inert automaton with an empty chest.
-GREY_ORDERS: On the eighth harvest, send:<br>Fifty measures, nine beats dregthread, spooled,<br>Fourteen measures dregthread, twined,<br>Oath of fealty, all workers.<page>On the twelth harvest, send:<br>Fourty measures dregthread, spooled,<br>Two beats fine thread, twined,<br>Oath of fealty, all workers.<page>
+GREY_ORDERS: On the eighth harvest, send:<br>Fifty measures, nine beats dregthread, spooled,<br>Fourteen measures dregthread, twined,<br>Oath of fealty, all workers.<page>On the twelfth harvest, send:<br>Forty measures dregthread, spooled,<br>Two beats fine thread, twined,<br>Oath of fealty, all workers.<page>
 CURIOUS_PILGRIM_DIARY: In the air. The water. Everywhere.<br>Inside their shells. Twisted inside. Guts.<page>Tightest around heart. Pulsing rhythm.<br>Sick. Alive. Dead?<br>Something worse.<page>Deeper. Must look deeper.
 DOCKS_FLINTSTONE_BUCKET: A bucket overflowing with smouldering Flintstone.
 BELLTOWN_OUTER_SIGN: Pilgrim<br>This settlement welcomes all who step the holy path.<br>May you ease your shell within, that your strength renewed can carry you higher.
@@ -78,7 +78,7 @@ AQUEDUCT_MAP: An old map of the Putrified Ducts.
 WEAVE_ARCHIVE_RIGHT: This low, her gaze escaped.<br>Prepare, sisters. Weave hope anew.<br>That we might break free this accursed web born of our naive foundation.
 BANK_DOOR_INSPECT: An ornate door closed with a simple lock.
 SONG_KNIGHT_TUBE_PROMPT: Insert Cogwork Heart?
-CORAL_JUDGEMENT_SIGN: Pilgrim<br>Accept the judgement of the rise beyond,<br>That all who stand at Pharloom’s holy crest prove pure of will and want.
+CORAL_JUDGEMENT_SIGN: Pilgrim<br>Accept the judgment of the rise beyond,<br>That all who stand at Pharloom’s holy crest prove pure of will and want.
 TAKE_MAP_PROMPT: Take map?
 CLOVER_OATH_PLAQUE: Two children born entwined, apart,<br>Two children marked to rule,<page>They danced, they sang, proved blades beyond,<br>But none forgot their birth,<br>For lovers born on beat exact shall be forever cursed.
 ARBORIUM_MAP_GET_MSG: Memorium Map
