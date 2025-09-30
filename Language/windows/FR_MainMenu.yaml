@@ -84,6 +84,7 @@ MAIN_ACHIEVEMENTS: Succès
 UI_MENU_STYLE_CRADLE: Berceau
 OPEN_CONTROLLER: Une manette de jeu est recommandée
 OPTIONS_CONTROLLER: Manette
+VIDEO_DITHERING: Tramage 
 BUTTON_EMPTY: -
 GAME_BACKER_NAMES: Crédits des contributeurs
 PLAYER_VOICE_OPTION_DESC: Désactiver la voix du héros durant l’exploration et les combats.
@@ -107,6 +108,7 @@ MOH_HIGH: Élevé
 MODAL_CONNECT_CONTROLLER_PROMPT: Connectez un manette pour continuer
 MODE_SELECT: Sélection du mode de jeu
 UI_MENU_STYLE_STEEL: Acier
+VIDEO_DITHERING_DESC: Réduis les bandes de couleur, mais peut diminuer les performances des systèmes moins puissants.
 MODAL_PROGRESS: La progression du jeu sera sauvegardée
 VIDEO_RESOLUTION: Résolution
 CTRL_NO_ACTIVE_DESC: Appuyez sur un boutton de la manette ou connectez une autre manette pour l’activer
@@ -162,6 +164,7 @@ DESC_NATIVE_ACHIEVEMENTS: Afficher les messages en jeu quand un succès a été 
 PROFILE_CORRUPTED: Échec de la lecture de la sauvegarde
 BUTTON_QCAST: Compétence/Outil
 MOH_REDUCED: Réduit
+VIDEO_ADVANCED: Paramètres avancés
 NAV_NO: Non
 PAUSE_MAIN_EXHIBITION: Redémarrer
 UI_MENU_ACHIEVEMENTS_ALT: Exploits

@@ -18,7 +18,7 @@ SPAR_GARMOND: Duelar com Garmond?
 THROW_TOOL_PIN: Arremessar Pino
 ENTER: ENTRAR
 TRADE: COMERCIAR
-UI_MSG_HCOMBO_2_NAME: Caçador
+UI_MSG_HCOMBO_2_NAME: Caçadora
 TRAVEL: VIAJAR
 GET_ITEM_INTRO_GET_RECEIVE: Recebeu
 THROW_EQUIP_GENERIC: Equipar Ferramentas
@@ -48,7 +48,7 @@ REQUEST_AID: Solicitar ajuda na batalha?
 GET_ITEM_INTRO_GET_A: Obteve
 UI_MSG_HCOMBO_PREFIX: Aperfeiçoou o Brasão de
 GET_ITEM_INTRO1: Aprendeu
-GET_HARPOON_2: Seda será expandida. Golpeie inimigos para regenerar Seda.
+GET_HARPOON_2: Seda será usada. Golpeie inimigos para regenerar Seda.
 UI_MSG_HCOMBO_2_DESC: Golpeie os inimigos repetidamente para ganhar foco, tornando ataques de agulha mais letais.<br>Intensifique o foco com golpes adicionais, aumentando ainda mais a letalidade.
 GET_HARPOON_1: Dispare a agulha como um arpão e projete-se com força até ela.
 DIVE: MERGULHAR
@@ -60,14 +60,14 @@ GET_WALLJUMP_1: Agarre-se a superfícies íngremes e salte para escalar alturas 
 PROMPT_SUPERDASH: Super Investida
 GET_SUPERJUMP_1: Dispare a agulha para cima e projete-se a alturas impressionantes.
 GET_ITEM_INTRO_SILKHEART: Consumiu
-GET_SUPERJUMP_2: Seda será expandida. Golpeie inimigos para regenerar Seda.
+GET_SUPERJUMP_2: Seda será usada. Golpeie inimigos para regenerar Seda.
 BUTTON_DESC_HOLD_FOCUS: Segure
 UI_MSG_TITLE_EVAHEAL: Silfonia
 ASCEND: SUBIR
 SLAB_LOCK_B: Uma fechadura com a marca de “Herege”.
 UI_MSG_HCOMBO_1_DESC: Golpeie os inimigos repetidamente para acumular foco.<br>Uma vez acumulado, ataques de agulha se tornarão mais letais.
 PLAY_GAME: JOGAR
-UI_MSG_HCOMBO_1_NAME: Caçador
+UI_MSG_HCOMBO_1_NAME: Caçadora
 PROMPT_INTERACT: Interagir
 GET_DESC_HEART_HUNTER: Seu batimento é firme e forte.
 TAKE_LIVING: PEGAR
@@ -114,7 +114,7 @@ OPEN: ABRIR
 GET_SILK_BOSS_NEEDLE: Gire criando garras letais a partir de fios que perseguem os inimigos.
 WISH_GRANTED: Desejo Concedido
 TASKLIST_INTRO_1: Suba pelas terras de Fiarlongo até a Cidadela no cume do reino.
-GET_NEEDOLIN_2: Seda será expandida. Golpeie inimigos para regenerar Seda.
+GET_NEEDOLIN_2: Seda será usada. Golpeie inimigos para regenerar Seda.
 BELLWAY_UNLOCK_NAME: Besta dos Sinos
 SLAB_LOCK_C_READY: Usar Chave de Apóstata?
 LISTEN: OUVIR
@@ -130,7 +130,7 @@ PROMPT_JUMP: Pular
 TURNIN: ENTREGAR
 GET_ITEM_INTRO_FARSIGHT: Construiu o
 GET_WALLJUMP_2: 
-GET_NEEDLE_THROW_1: Ataque jogando a agulha para frente. Seda será expandida.
+GET_NEEDLE_THROW_1: Ataque jogando a agulha para frente. Seda será usada.
 YES: Sim
 GET_DOUBLEJUMP_2: Plane sobre os inimigos. Alcance novas alturas. Golpeie de cima.
 SPAR_SHAKRA: Duelar com Shakra?

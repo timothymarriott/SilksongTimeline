@@ -135,15 +135,21 @@ Base:
                     StringValue: 
                     StringType: 0
 
+                - data: 
+                    Type: 0
+                    FieldName: SlaveDeliveryQuestCompleted
+                    BoolValue: 1
+                    NumType: 0
+                    IntValue: 0
+                    FloatValue: 0
+                    StringValue: 
+                    StringType: 0
+
 
   persistentBoolTests: 
     Array: 
   requiredCompleteQuests: 
     Array: 
-      - data: 
-          m_FileID: 0
-          m_PathID: 726807196430410965
-
   requiredUnlockedTools: 
     Array: 
   requiredCompleteTotalGroups: 

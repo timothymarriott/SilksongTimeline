@@ -83,6 +83,7 @@ MAIN_ACHIEVEMENTS: Achievements
 UI_MENU_STYLE_CRADLE: Cradle
 OPEN_CONTROLLER: Controller Recommended
 OPTIONS_CONTROLLER: Controller
+VIDEO_DITHERING: Dithering
 BUTTON_EMPTY: -
 GAME_BACKER_NAMES: Backer Credits
 PLAYER_VOICE_OPTION_DESC: Hear the hero’s voice during exploration and combat.
@@ -106,6 +107,7 @@ MOH_HIGH: High
 MODAL_CONNECT_CONTROLLER_PROMPT: Connect a controller to continue
 MODE_SELECT: Mode Select
 UI_MENU_STYLE_STEEL: Steel
+VIDEO_DITHERING_DESC: Reduces colour banding, but may effect performance on lower end systems.
 MODAL_PROGRESS: Progress will be saved
 VIDEO_RESOLUTION: Resolution
 CTRL_NO_ACTIVE_DESC: Press a button on the controller or connect a new controller to activate
@@ -161,6 +163,7 @@ DESC_NATIVE_ACHIEVEMENTS: Show in-game messages when earning an achievement.
 PROFILE_CORRUPTED: Save cannot be read
 BUTTON_QCAST: Skill / Tool
 MOH_REDUCED: Reduced
+VIDEO_ADVANCED: Advanced Settings
 NAV_NO: No
 PAUSE_MAIN_EXHIBITION: Restart
 UI_MENU_ACHIEVEMENTS_ALT: Feats
