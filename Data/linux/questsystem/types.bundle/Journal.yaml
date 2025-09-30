@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 157401304215871946
+  m_Name: Journal
+  displayName: 
+    Sheet: Quests
+    Key: TYPE_JOURNAL_TITLE
+  icon: 
+    m_FileID: 2
+    m_PathID: -3288665540923425022
+  canCompleteIcon: 
+    m_FileID: 0
+    m_PathID: 0
+  textColor: 
+    r: 0.9622642
+    g: 0.59460664
+    b: 0.7597862
+    a: 1
+  largeIcon: 
+    m_FileID: 3
+    m_PathID: 6364778090919563407
+  largeIconGlow: 
+    m_FileID: 3
+    m_PathID: 3465903587394043801
+  isDonateType: 0
+  removeQuestFromListOnComplete: 

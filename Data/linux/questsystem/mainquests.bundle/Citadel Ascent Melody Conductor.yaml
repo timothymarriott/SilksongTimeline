@@ -1,0 +1,42 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 5475444304905604724
+  m_Name: Citadel Ascent Melody Conductor
+  displayName: 
+    Sheet: Quests
+    Key: SQ_MELODY_CONDUCTOR_NAME
+  location: 
+    Sheet: Quests
+    Key: SQ_MELODY_CONDUCTOR_LOC
+  typeDisplayName: 
+    Sheet: Quests
+    Key: SQ_TYPE_MELODY
+  typeIcon: 
+    m_FileID: 2
+    m_PathID: -2847442467503424688
+  typeIconGlow: 
+    m_FileID: 2
+    m_PathID: 4378534283173466155
+  inventoryDescription: 
+    Sheet: Quests
+    Key: SQ_MELODY_CONDUCTOR_DESC
+  inventoryCompletableDescription: 
+    Sheet: Quests
+    Key: SQ_MELODY_CONDUCTOR_DESC_GOT
+  linkedBool: HasMelodyConductor
+  targetCount: 0
+  targetCounter: 
+    m_FileID: 0
+    m_PathID: 0
+  showQuestUpdated: 1
+  seenBool: 
+  queueAutoSaveOnGet: 22
+  queueSaveGame: 1
+  nextSubQuest: 
+    m_FileID: 0
+    m_PathID: 0

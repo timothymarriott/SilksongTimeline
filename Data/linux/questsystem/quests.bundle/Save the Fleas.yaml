@@ -1,0 +1,131 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -1900563213967933156
+  m_Name: Save the Fleas
+  displayName: 
+    Sheet: Quests
+    Key: QUEST_FLEAS_TITLE
+  location: 
+    Sheet: 
+    Key: 
+  targetCount: 0
+  targetCounter: 
+    m_FileID: 0
+    m_PathID: 0
+  targets: 
+    Array: 
+      - data: 
+          Counter: 
+            m_FileID: 13
+            m_PathID: -8213901960135131587
+          Count: 5
+          AltTest: 
+            TestGroups: 
+              Array: 
+          AltSprite: 
+            m_FileID: 0
+            m_PathID: 0
+          ItemName: 
+            Sheet: 
+            Key: 
+          HideInCount: 0
+
+  consumeTargetIfApplicable: 0
+  getTargetCondition: 
+    TestGroups: 
+      Array: 
+  canTurnInAtBoard: 1
+  giveNameOverride: 
+    Sheet: 
+    Key: 
+  invItemAppendDesc: 
+    Sheet: 
+    Key: 
+  customPickupDisplay: 
+    Name: 
+      Sheet: 
+      Key: 
+    Icon: 
+      m_FileID: 0
+      m_PathID: 0
+    IconScale: 0
+  rewardItem: 
+    m_FileID: 2
+    m_PathID: 2632349262287215005
+  rewardCount: 1
+  rewardIcon: 
+    m_FileID: 0
+    m_PathID: 0
+  rewardIconType: 1
+  awardAchievementOnComplete: 
+  inventoryDescription: 
+    Sheet: Quests
+    Key: QUEST_FLEAS_DESC
+  descAppendItemList: 0
+  descAppendBehaviour: 0
+  descAppendFormat: 1
+  inventoryCompletableDescription: 
+    Sheet: Quests
+    Key: QUEST_FLEAS_DESC_READY
+  inventoryCompletedDescription: 
+    Sheet: 
+    Key: 
+  descCounterType: 0
+  customDescPrefab: 
+    m_FileID: 0
+    m_PathID: 0
+  progressBarTint: 
+    r: 0.90196085
+    g: 0.82745105
+    b: 0.77647066
+    a: 1
+  listCounterType: 0
+  hideMax: 0
+  hideCountersWhenCompletable: 0
+  counterIconOverride: 
+    m_FileID: 0
+    m_PathID: 0
+  counterIconScale: 1
+  counterIconPadding: 
+    x: 0
+    y: 0
+  overrideFontSize: 
+    IsEnabled: 0
+    Value: 0
+  overrideParagraphSpacing: 
+    IsEnabled: 0
+    Value: 0
+  overrideParagraphSpacingShort: 
+    IsEnabled: 0
+    Value: 0
+  hideDescCounterForLangs: 
+    Array: 
+  wallDescription: 
+    Sheet: Quests
+    Key: QUEST_FLEAS_DESC
+  playerDataTest: 
+    TestGroups: 
+      Array: 
+  requiredCompleteQuests: 
+    Array: 
+  requiredUnlockedTools: 
+    Array: 
+  requiredCompleteTotalGroups: 
+    Array: 
+  previousQuestStep: 
+    m_FileID: 0
+    m_PathID: -8105636331448673024
+  markCompleted: 
+    Array: 
+  cancelIfIncomplete: 
+    Array: 
+  hideIfComplete: 
+    Array: 
+  questType: 
+    m_FileID: 3
+    m_PathID: -1657120757048031868

@@ -1,0 +1,16 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 551833387599078806
+  m_Name: Rosary Quest Target
+  currencyType: 0
+  givePromptText: 
+    Sheet: UI
+    Key: GIVE_ROSARIES_PROMPT
+  questCounterSprite: 
+    m_FileID: 4
+    m_PathID: 4070699946613169636

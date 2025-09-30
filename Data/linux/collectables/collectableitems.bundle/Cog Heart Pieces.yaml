@@ -1,0 +1,106 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -8562159144205606546
+  m_Name: Cog Heart Pieces
+  popupIconScale: 1
+  useResponses: 
+    Array: 
+  useResponseTextOverride: 
+    Sheet: 
+    Key: 
+  preventUseChaining: 0
+  useSounds: 
+    Clips: 
+      Array: 
+    PitchMin: 0
+    PitchMax: 0
+    Volume: 0
+    vibrations: 
+      Array: 
+  instantUseSounds: 
+    Clips: 
+      Array: 
+    PitchMin: 0
+    PitchMax: 0
+    Volume: 0
+    vibrations: 
+      Array: 
+  alwaysPlayInstantUse: 0
+  skipBenchUseEffect: 0
+  extraUseEffect: 
+    m_FileID: 0
+    m_PathID: 0
+  customInventoryDisplay: 
+    m_FileID: 0
+    m_PathID: 0
+  extraDescriptionSection: 
+    m_FileID: 0
+    m_PathID: 0
+  resetIsSeen: 0
+  isVisibleWithBareInventory: 0
+  isHidden: 0
+  hideInShopCounters: 0
+  useQuestForCap: 
+    m_FileID: 0
+    m_PathID: 0
+  customMaxAmount: 0
+  storyEvent: -1
+  singleDisplayName: 
+    Sheet: UI
+    Key: INV_NAME_COG_HEART_PIECE
+  singleDescription: 
+    Sheet: UI
+    Key: INV_DESC_COG_HEART_PIECE
+  pluralDisplayName: 
+    Sheet: UI
+    Key: INV_NAME_COG_HEART_PIECES
+  pluralDescription: 
+    Sheet: UI
+    Key: INV_DESC_COG_HEART_PIECES
+  allDisplayName: 
+    Sheet: UI
+    Key: INV_NAME_COG_HEART
+  allDescription: 
+    Sheet: UI
+    Key: INV_DESC_COG_HEART
+  singleIcon: 
+    m_FileID: 0
+    m_PathID: 0
+  singleIcons: 
+    Array: 
+      - data: 
+          m_FileID: 4
+          m_PathID: 3685349035188560275
+
+      - data: 
+          m_FileID: 4
+          m_PathID: 6612654029485831749
+
+      - data: 
+          m_FileID: 4
+          m_PathID: 1137753459842255693
+
+  stackVariations: 
+    Array: 
+      - data: 
+          Icon: 
+            m_FileID: 4
+            m_PathID: 3685349035188560275
+
+      - data: 
+          Icon: 
+            m_FileID: 4
+            m_PathID: 5460534182720694035
+
+      - data: 
+          Icon: 
+            m_FileID: 4
+            m_PathID: 4393661112004956141
+
+  isAlwaysUnlocked: 0
+  displayAmount: 0

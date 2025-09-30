@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 157401304215871946
+  m_Name: Grand Hunt
+  displayName: 
+    Sheet: Quests
+    Key: TYPE_HUNT_2_TITLE
+  icon: 
+    m_FileID: 2
+    m_PathID: 7840302890725253710
+  canCompleteIcon: 
+    m_FileID: 2
+    m_PathID: 2752721412801570284
+  textColor: 
+    r: 0.9254902
+    g: 0.5137255
+    b: 0.47843137
+    a: 1
+  largeIcon: 
+    m_FileID: 3
+    m_PathID: -6545117721273372600
+  largeIconGlow: 
+    m_FileID: 3
+    m_PathID: 5481295662078080952
+  isDonateType: 0
+  removeQuestFromListOnComplete: 

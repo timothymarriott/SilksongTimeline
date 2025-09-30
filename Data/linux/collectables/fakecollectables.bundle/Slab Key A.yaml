@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 7071363545568065834
+  m_Name: Slab Key A
+  uiMsgName: 
+    Sheet: UI
+    Key: INV_NAME_SLAB_KEY_A
+  uiMsgNameAlt: 
+    Sheet: 
+    Key: 
+  icon: 
+    m_FileID: 2
+    m_PathID: 1087995152019231067
+  setItemUpdated: 
+    m_FileID: 0
+    m_PathID: 0
+  showItemGetEffects: 1
+  showUpgradeIcon: 0
+  linkedPDBool: HasSlabKeyA
+  linkedPDInt: 
+  setPlayerDataBools: 
+    Array: 
+  setPlayerDataInts: 
+    Array: 
+  isMap: 0
+  isToolPouch: 0

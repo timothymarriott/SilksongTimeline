@@ -1,0 +1,88 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -8502069571559755432
+  m_Name: Song Automaton Death Effect
+  blood: 
+    Array: 
+  spawnEffectPrefabs: 
+    Array: 
+      - data: 
+          m_FileID: 2
+          m_PathID: 4774597769138509091
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -7110218499750868453
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -7571017246538354943
+
+  spawnFlings: 
+    Array: 
+      - data: 
+          Prefab: 
+            m_FileID: 37
+            m_PathID: 1569311235848923331
+          SpeedMin: 5
+          SpeedMax: 10
+          AngleMin: 30
+          AngleMax: 150
+          OriginVariationX: 0.5
+          OriginVariationY: 0.5
+          AmountMin: 0
+          AmountMax: 2
+
+      - data: 
+          Prefab: 
+            m_FileID: 37
+            m_PathID: 7272693442051290008
+          SpeedMin: 5
+          SpeedMax: 10
+          AngleMin: 30
+          AngleMax: 150
+          OriginVariationX: 0.5
+          OriginVariationY: 0.5
+          AmountMin: 0
+          AmountMax: 2
+
+  deathSounds: 
+    Array: 
+      - data: 
+          Clip: 
+            m_FileID: 38
+            m_PathID: 3053848892360687164
+          PitchMin: 0.75
+          PitchMax: 1.25
+          Volume: 1
+          vibrationDataAsset: 
+            m_FileID: 0
+            m_PathID: 0
+
+      - data: 
+          Clip: 
+            m_FileID: 38
+            m_PathID: -7386795921612151276
+          PitchMin: 0.75
+          PitchMax: 1.25
+          Volume: 1
+          vibrationDataAsset: 
+            m_FileID: 0
+            m_PathID: 0
+
+      - data: 
+          Clip: 
+            m_FileID: 38
+            m_PathID: 4757322294697420469
+          PitchMin: 0.75
+          PitchMax: 1.25
+          Volume: 1
+          vibrationDataAsset: 
+            m_FileID: 0
+            m_PathID: 0
+

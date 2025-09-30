@@ -1,0 +1,36 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 7071363545568065834
+  m_Name: Trobbio Quill Red
+  uiMsgName: 
+    Sheet: UI
+    Key: INV_NAME_QUILL
+  uiMsgNameAlt: 
+    Sheet: 
+    Key: 
+  icon: 
+    m_FileID: 13
+    m_PathID: 4108414166424634751
+  setItemUpdated: 
+    m_FileID: 14
+    m_PathID: -7790212691305102989
+  showItemGetEffects: 1
+  showUpgradeIcon: 0
+  linkedPDBool: 
+  linkedPDInt: 
+  setPlayerDataBools: 
+    Array: 
+  setPlayerDataInts: 
+    Array: 
+      - data: 
+          variableName: QuillState
+          operation: 3
+          number: 2
+
+  isMap: 0
+  isToolPouch: 0

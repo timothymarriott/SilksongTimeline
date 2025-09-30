@@ -1,0 +1,42 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 5475444304905604724
+  m_Name: Black Thread Pt5 Heart Coral
+  displayName: 
+    Sheet: Quests
+    Key: SQ_BLACKTHREAD_5_CORAL_NAME
+  location: 
+    Sheet: Quests
+    Key: SQ_BLACKTHREAD_5_CORAL_LOC
+  typeDisplayName: 
+    Sheet: Quests
+    Key: SQ_TYPE_BLACKTHREAD_5
+  typeIcon: 
+    m_FileID: 2
+    m_PathID: 3564172363130935411
+  typeIconGlow: 
+    m_FileID: 2
+    m_PathID: -3288096654714623697
+  inventoryDescription: 
+    Sheet: Quests
+    Key: SQ_BLACKTHREAD_5_CORAL_DESC
+  inventoryCompletableDescription: 
+    Sheet: Quests
+    Key: SQ_BLACKTHREAD_5_CORAL_DESC_END
+  linkedBool: CollectedHeartCoral
+  targetCount: 1
+  targetCounter: 
+    m_FileID: 6
+    m_PathID: -5049154678737067983
+  showQuestUpdated: 1
+  seenBool: 
+  queueAutoSaveOnGet: 0
+  queueSaveGame: 0
+  nextSubQuest: 
+    m_FileID: 0
+    m_PathID: 0

@@ -1,0 +1,71 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -4157305817731198789
+  m_Name: Architect Scuttlebrace
+  displayName: 
+    Sheet: Tools
+    Key: SCUTTLEBRACE_NAME
+  description: 
+    Sheet: Under
+    Key: ARCHITECT_SHOP_DESC_SCUTTLEBRACE
+  descriptionMultiple: 
+    Sheet: 
+    Key: 
+  itemSprite: 
+    m_FileID: 0
+    m_PathID: 0
+  itemSpriteScale: 1
+  purchaseType: 1
+  typeFlags: 0
+  currencyType: 0
+  costReference: 
+    m_FileID: 0
+    m_PathID: 0
+  cost: 140
+  requiredItem: 
+    m_FileID: 4
+    m_PathID: 6670235219019435961
+  requiredItemAmount: 1
+  requiredTools: 0
+  requiredToolsAmount: 0
+  requiredToolsDescription: 
+    Plural: 
+      Sheet: 
+      Key: 
+    Single: 
+      Sheet: 
+      Key: 
+  upgradeFromItem: 
+    m_FileID: 0
+    m_PathID: 0
+  extraAppearConditions: 
+    TestGroups: 
+      Array: 
+  questsAppearConditions: 
+    Array: 
+  playerDataBoolName: 
+  savedItem: 
+    m_FileID: 2
+    m_PathID: 2156458694281504661
+  playerDataIntName: 
+  subItems: 
+    Array: 
+  subItemSelectPrompt: 
+    Sheet: 
+    Key: 
+  onPurchase: 
+    m_PersistentCalls: 
+      m_Calls: 
+        Array: 
+  spawnOnPurchaseConditionals: 
+    Array: 
+  setExtraPlayerDataBools: 
+    Array: 
+  setExtraPlayerDataInts: 
+    Array: 
+  eventAfterPurchased: 

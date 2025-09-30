@@ -1,0 +1,28 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 1473277055282859107
+  m_Name: Seal Chit City Merchant
+  description: 
+    Sheet: UI
+    Key: RELIC_SEAL_CHIT_CITY_MERCHANT_DESC
+  gramaphoneClipRef: 
+    m_AssetGUID: 
+    m_SubObjectName: 
+    m_SubObjectType: 
+  needolinClipRef: 
+    m_AssetGUID: 
+    m_SubObjectName: 
+    m_SubObjectType: 
+  mixerOverride: 
+    m_FileID: 0
+    m_PathID: 0
+  playSyncedAudioSource: 0
+  playEventRegister: 
+  eventConditionItem: 
+    m_FileID: 0
+    m_PathID: 0

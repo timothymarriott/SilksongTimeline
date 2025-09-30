@@ -1,0 +1,13 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: -80253078021060439
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 4181696341126219065
+  m_Name: 
+  fadeDuration: 0.5
+  waitForCall: 0
+  resetOnEnable: 1
+  isRealtime: 0

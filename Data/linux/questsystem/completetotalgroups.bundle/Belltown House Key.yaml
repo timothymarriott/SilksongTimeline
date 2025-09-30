@@ -1,0 +1,50 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 8509253122865523497
+  m_Name: Belltown House Key
+  quests: 
+    Array: 
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: 1461031658681444006
+          Value: 1
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: -886062839200020497
+          Value: 1
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: -355281086746168780
+          Value: 1
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 0
+            m_PathID: 0
+          Value: 1
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: -7439891287564865147
+          Value: 1
+          IsRequired: 0
+
+  target: 2
+  additionalTest: 
+    TestGroups: 
+      Array: 

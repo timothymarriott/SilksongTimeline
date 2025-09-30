@@ -1,0 +1,42 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -8048972145889296827
+  m_Name: Common Spine
+  displayName: 
+    Sheet: UI
+    Key: INV_NAME_SPINE
+  description: 
+    Sheet: UI
+    Key: INV_DESC_SPINE
+  icon: 
+    m_FileID: 2
+    m_PathID: -81216752449035961
+  itemQuest: 
+    m_FileID: 0
+    m_PathID: 0
+  itemQuests: 
+    Array: 
+  playerDataCondition: 
+    TestGroups: 
+      Array: 
+        - data: 
+            Tests: 
+              Array: 
+                - data: 
+                    Type: 0
+                    FieldName: CollectedCommonSpine
+                    BoolValue: 1
+                    NumType: 0
+                    IntValue: 0
+                    FloatValue: 0
+                    StringValue: 
+                    StringType: 0
+
+
+  collectedByDefault: 0
+  requiredType: 1

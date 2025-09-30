@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Slab Prisoner Leaper New
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: -5528632754350934079
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: 6324827112358135741
+  displayName: 
+    Sheet: Journal
+    Key: NAME_SLAB_PRISONER_LEAPER_NEW
+  description: 
+    Sheet: Journal
+    Key: DESC_SLAB_PRISONER_LEAPER_NEW
+  notes: 
+    Sheet: Journal
+    Key: NOTE_SLAB_PRISONER_LEAPER_NEW
+  killsRequired: 8
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 

@@ -1,0 +1,133 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -1900563213967933156
+  m_Name: Save City Merchant Bridge
+  displayName: 
+    Sheet: Quests
+    Key: QUEST_SAVE_CITYMERCHANT_BRIDGE_NAME
+  location: 
+    Sheet: Quests
+    Key: QUEST_SONGCLAVE_LOC
+  targetCount: 0
+  targetCounter: 
+    m_FileID: 0
+    m_PathID: 0
+  targets: 
+    Array: 
+  consumeTargetIfApplicable: 0
+  getTargetCondition: 
+    TestGroups: 
+      Array: 
+  canTurnInAtBoard: 0
+  giveNameOverride: 
+    Sheet: 
+    Key: 
+  invItemAppendDesc: 
+    Sheet: 
+    Key: 
+  customPickupDisplay: 
+    Name: 
+      Sheet: 
+      Key: 
+    Icon: 
+      m_FileID: 0
+      m_PathID: 0
+    IconScale: 0
+  rewardItem: 
+    m_FileID: 0
+    m_PathID: 0
+  rewardCount: 1
+  rewardIcon: 
+    m_FileID: 0
+    m_PathID: 0
+  rewardIconType: 0
+  awardAchievementOnComplete: 
+  inventoryDescription: 
+    Sheet: Quests
+    Key: QUEST_SAVE_CITYMERCHANT_BRIDGE_DESC
+  descAppendItemList: 0
+  descAppendBehaviour: 0
+  descAppendFormat: 1
+  inventoryCompletableDescription: 
+    Sheet: 
+    Key: 
+  inventoryCompletedDescription: 
+    Sheet: 
+    Key: 
+  descCounterType: 0
+  customDescPrefab: 
+    m_FileID: 0
+    m_PathID: 0
+  progressBarTint: 
+    r: 1
+    g: 1
+    b: 1
+    a: 1
+  listCounterType: 0
+  hideMax: 0
+  hideCountersWhenCompletable: 0
+  counterIconOverride: 
+    m_FileID: 0
+    m_PathID: 0
+  counterIconScale: 1
+  counterIconPadding: 
+    x: 0
+    y: 0
+  overrideFontSize: 
+    IsEnabled: 0
+    Value: 0
+  overrideParagraphSpacing: 
+    IsEnabled: 0
+    Value: 0
+  overrideParagraphSpacingShort: 
+    IsEnabled: 0
+    Value: 0
+  hideDescCounterForLangs: 
+    Array: 
+  wallDescription: 
+    Sheet: Quests
+    Key: QUEST_SAVE_CITYMERCHANT_BRIDGE_DESC_WALL
+  playerDataTest: 
+    TestGroups: 
+      Array: 
+        - data: 
+            Tests: 
+              Array: 
+                - data: 
+                    Type: 0
+                    FieldName: cityMerchantCanLeaveForBridge
+                    BoolValue: 1
+                    NumType: 0
+                    IntValue: 0
+                    FloatValue: 0
+                    StringValue: 
+                    StringType: 0
+
+
+  requiredCompleteQuests: 
+    Array: 
+      - data: 
+          m_FileID: 0
+          m_PathID: -7012944710882136500
+
+  requiredUnlockedTools: 
+    Array: 
+  requiredCompleteTotalGroups: 
+    Array: 
+  previousQuestStep: 
+    m_FileID: 0
+    m_PathID: 0
+  markCompleted: 
+    Array: 
+  cancelIfIncomplete: 
+    Array: 
+  hideIfComplete: 
+    Array: 
+  questType: 
+    m_FileID: 3
+    m_PathID: -1657120757048031868

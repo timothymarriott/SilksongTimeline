@@ -1,0 +1,168 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 4306469816846104278
+  m_Name: Song Automaton Tiny Hit Effect
+  FullEffects: 
+    Blood: 
+      Array: 
+    SpawnEffectPrefabs: 
+      Array: 
+        - data: 
+            m_FileID: 0
+            m_PathID: 4672341073436881293
+
+        - data: 
+            m_FileID: 2
+            m_PathID: 6796677959198043118
+
+    SpawnFlings: 
+      Array: 
+    DamageSounds: 
+      Array: 
+        - data: 
+            Clip: 
+              m_FileID: 10
+              m_PathID: -2714042979108441999
+            PitchMin: 1
+            PitchMax: 1.35
+            Volume: 1
+            vibrationDataAsset: 
+              m_FileID: 0
+              m_PathID: 0
+
+        - data: 
+            Clip: 
+              m_FileID: 38
+              m_PathID: -6762777359376323122
+            PitchMin: 1
+            PitchMax: 1.35
+            Volume: 1
+            vibrationDataAsset: 
+              m_FileID: 0
+              m_PathID: 0
+
+        - data: 
+            Clip: 
+              m_FileID: 38
+              m_PathID: -3721488295933931743
+            PitchMin: 1
+            PitchMax: 1.35
+            Volume: 1
+            vibrationDataAsset: 
+              m_FileID: 0
+              m_PathID: 0
+
+    Vibrations: 
+      Array: 
+        - data: 
+            m_FileID: 4
+            m_PathID: 4457840030106720510
+
+        - data: 
+            m_FileID: 4
+            m_PathID: 8758275148274002645
+
+        - data: 
+            m_FileID: 4
+            m_PathID: -6620676708973348452
+
+  MinimalEffects: 
+    Blood: 
+      Array: 
+    SpawnEffectPrefabs: 
+      Array: 
+        - data: 
+            m_FileID: 0
+            m_PathID: -4342219395314242356
+
+    SpawnFlings: 
+      Array: 
+    DamageSounds: 
+      Array: 
+        - data: 
+            Clip: 
+              m_FileID: 10
+              m_PathID: -2714042979108441999
+            PitchMin: 0.75
+            PitchMax: 1.25
+            Volume: 1
+            vibrationDataAsset: 
+              m_FileID: 0
+              m_PathID: 0
+
+        - data: 
+            Clip: 
+              m_FileID: 38
+              m_PathID: -6762777359376323122
+            PitchMin: 0.75
+            PitchMax: 1.25
+            Volume: 1
+            vibrationDataAsset: 
+              m_FileID: 0
+              m_PathID: 0
+
+        - data: 
+            Clip: 
+              m_FileID: 38
+              m_PathID: -3721488295933931743
+            PitchMin: 0.75
+            PitchMax: 1.25
+            Volume: 1
+            vibrationDataAsset: 
+              m_FileID: 0
+              m_PathID: 0
+
+    Vibrations: 
+      Array: 
+        - data: 
+            m_FileID: 4
+            m_PathID: 4457840030106720510
+
+        - data: 
+            m_FileID: 4
+            m_PathID: 8758275148274002645
+
+        - data: 
+            m_FileID: 4
+            m_PathID: -6620676708973348452
+
+  LagHitEffects: 
+    Blood: 
+      Array: 
+    SpawnEffectPrefabs: 
+      Array: 
+    SpawnFlings: 
+      Array: 
+    DamageSounds: 
+      Array: 
+        - data: 
+            Clip: 
+              m_FileID: 5
+              m_PathID: -6407516143982035050
+            PitchMin: 0.75
+            PitchMax: 1.25
+            Volume: 1
+            vibrationDataAsset: 
+              m_FileID: 0
+              m_PathID: 0
+
+    Vibrations: 
+      Array: 
+        - data: 
+            m_FileID: 4
+            m_PathID: 5386907511651289864
+
+  doHitFlash: 1
+  overrideHitFlashColor: 0
+  hitFlashColor: 
+    r: 0
+    g: 0
+    b: 0
+    a: 0
+  conditionalAlts: 
+    Array: 

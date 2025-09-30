@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Pond Skater
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: -190386336176441664
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: 993939302346526562
+  displayName: 
+    Sheet: Journal
+    Key: NAME_POND_SKATER
+  description: 
+    Sheet: Journal
+    Key: DESC_POND_SKATER
+  notes: 
+    Sheet: Journal
+    Key: NOTE_POND_SKATER
+  killsRequired: 15
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 

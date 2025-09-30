@@ -1,0 +1,63 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 5601036679496862171
+  m_Name: Grindle Stock
+  shopItems: 
+    Array: 
+      - data: 
+          m_FileID: 0
+          m_PathID: 6368497117372460583
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -788354151700504428
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -9222138522571821083
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 8744437214433810506
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 5283473937420391354
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -1825201740596495247
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 2187968203398514403
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 5392040028846717246
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 6990824679296143658
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 6051394508159962689
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -662965723743557450
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -7456599815092019187
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -9041650084367147184
+

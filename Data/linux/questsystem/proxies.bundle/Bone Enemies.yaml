@@ -1,0 +1,34 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 2791298952523635509
+  m_Name: Bone Enemies
+  icon: 
+    m_FileID: 0
+    m_PathID: 0
+  enemies: 
+    Array: 
+      - data: 
+          m_FileID: 6
+          m_PathID: 1025670925792790722
+
+      - data: 
+          m_FileID: 6
+          m_PathID: -6815072765429759624
+
+      - data: 
+          m_FileID: 6
+          m_PathID: 4405587648248729581
+
+      - data: 
+          m_FileID: 6
+          m_PathID: 8540402240025767468
+
+      - data: 
+          m_FileID: 6
+          m_PathID: 5429720688375238505
+

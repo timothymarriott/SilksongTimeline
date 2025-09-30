@@ -1,0 +1,265 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -1900563213967933156
+  m_Name: Great Gourmand
+  displayName: 
+    Sheet: Quests
+    Key: QUEST_GOURMAND_TITLE
+  location: 
+    Sheet: Quests
+    Key: QUEST_GOURMAND_LOC
+  targetCount: 0
+  targetCounter: 
+    m_FileID: 0
+    m_PathID: 0
+  targets: 
+    Array: 
+      - data: 
+          Counter: 
+            m_FileID: 6
+            m_PathID: 8167225935707850589
+          Count: 1
+          AltTest: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: GourmandGivenStew
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          AltSprite: 
+            m_FileID: 0
+            m_PathID: 0
+          ItemName: 
+            Sheet: 
+            Key: 
+          HideInCount: 0
+
+      - data: 
+          Counter: 
+            m_FileID: 6
+            m_PathID: -3113586151444226148
+          Count: 1
+          AltTest: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: GourmandGivenNectar
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          AltSprite: 
+            m_FileID: 0
+            m_PathID: 0
+          ItemName: 
+            Sheet: 
+            Key: 
+          HideInCount: 0
+
+      - data: 
+          Counter: 
+            m_FileID: 6
+            m_PathID: -4990472689017746886
+          Count: 1
+          AltTest: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: GourmandGivenMeat
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          AltSprite: 
+            m_FileID: 0
+            m_PathID: 0
+          ItemName: 
+            Sheet: 
+            Key: 
+          HideInCount: 0
+
+      - data: 
+          Counter: 
+            m_FileID: 6
+            m_PathID: -8484102445624149663
+          Count: 1
+          AltTest: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: GourmandGivenCoral
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          AltSprite: 
+            m_FileID: 0
+            m_PathID: 0
+          ItemName: 
+            Sheet: 
+            Key: 
+          HideInCount: 0
+
+      - data: 
+          Counter: 
+            m_FileID: 6
+            m_PathID: -5514354955850646674
+          Count: 1
+          AltTest: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: GourmandGivenEgg
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          AltSprite: 
+            m_FileID: 0
+            m_PathID: 0
+          ItemName: 
+            Sheet: 
+            Key: 
+          HideInCount: 0
+
+  consumeTargetIfApplicable: 1
+  getTargetCondition: 
+    TestGroups: 
+      Array: 
+  canTurnInAtBoard: 1
+  giveNameOverride: 
+    Sheet: 
+    Key: 
+  invItemAppendDesc: 
+    Sheet: 
+    Key: 
+  customPickupDisplay: 
+    Name: 
+      Sheet: 
+      Key: 
+    Icon: 
+      m_FileID: 0
+      m_PathID: 0
+    IconScale: 0
+  rewardItem: 
+    m_FileID: 6
+    m_PathID: -6023752355039335959
+  rewardCount: 1
+  rewardIcon: 
+    m_FileID: 0
+    m_PathID: 0
+  rewardIconType: 0
+  awardAchievementOnComplete: GOURMAND_WISH
+  inventoryDescription: 
+    Sheet: Quests
+    Key: QUEST_GOURMAND_DESC
+  descAppendItemList: 0
+  descAppendBehaviour: 1
+  descAppendFormat: 1
+  inventoryCompletableDescription: 
+    Sheet: Quests
+    Key: QUEST_GOURMAND_DESC_READY
+  inventoryCompletedDescription: 
+    Sheet: 
+    Key: 
+  descCounterType: 4
+  customDescPrefab: 
+    m_FileID: 0
+    m_PathID: -4341378870197823690
+  progressBarTint: 
+    r: 1
+    g: 1
+    b: 1
+    a: 1
+  listCounterType: 0
+  hideMax: 0
+  hideCountersWhenCompletable: 0
+  counterIconOverride: 
+    m_FileID: 0
+    m_PathID: 0
+  counterIconScale: 0.95
+  counterIconPadding: 
+    x: 0
+    y: 0
+  overrideFontSize: 
+    IsEnabled: 0
+    Value: 0
+  overrideParagraphSpacing: 
+    IsEnabled: 0
+    Value: 0
+  overrideParagraphSpacingShort: 
+    IsEnabled: 0
+    Value: 0
+  hideDescCounterForLangs: 
+    Array: 
+  wallDescription: 
+    Sheet: 
+    Key: 
+  playerDataTest: 
+    TestGroups: 
+      Array: 
+  requiredCompleteQuests: 
+    Array: 
+  requiredUnlockedTools: 
+    Array: 
+  requiredCompleteTotalGroups: 
+    Array: 
+  previousQuestStep: 
+    m_FileID: 0
+    m_PathID: 0
+  markCompleted: 
+    Array: 
+  cancelIfIncomplete: 
+    Array: 
+  hideIfComplete: 
+    Array: 
+  questType: 
+    m_FileID: 3
+    m_PathID: -4228645480887968677

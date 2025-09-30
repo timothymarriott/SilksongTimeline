@@ -1,0 +1,39 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Wisp Pyre Effigy
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: 2791314536230343624
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: -7171730162305917535
+  displayName: 
+    Sheet: Journal
+    Key: NAME_WISP_PYRE_EFFIGY
+  description: 
+    Sheet: Journal
+    Key: DESC_WISP_PYRE_EFFIGY
+  notes: 
+    Sheet: Journal
+    Key: NOTE_WISP_PYRE_EFFIGY
+  killsRequired: 1
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 
+      - data: 
+          m_FileID: 0
+          m_PathID: -1037632755965589945
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -1091610470291230584
+

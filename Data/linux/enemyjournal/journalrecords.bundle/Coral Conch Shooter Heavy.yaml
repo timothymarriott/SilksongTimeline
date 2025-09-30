@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Coral Conch Shooter Heavy
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: 7158514314238158915
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: -2057011334374668904
+  displayName: 
+    Sheet: Journal
+    Key: NAME_CORAL_CONCH_SHOOTER_HEAVY
+  description: 
+    Sheet: Journal
+    Key: DESC_CORAL_CONCH_SHOOTER_HEAVY
+  notes: 
+    Sheet: Journal
+    Key: NOTE_CORAL_CONCH_SHOOTER_HEAVY
+  killsRequired: 14
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 

@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Dock Flyer
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: -7984676337597667199
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: -6149505546696245669
+  displayName: 
+    Sheet: Journal
+    Key: NAME_DOCK_FLYER
+  description: 
+    Sheet: Journal
+    Key: DESC_DOCK_FLYER
+  notes: 
+    Sheet: Journal
+    Key: NOTE_DOCK_FLYER
+  killsRequired: 25
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 

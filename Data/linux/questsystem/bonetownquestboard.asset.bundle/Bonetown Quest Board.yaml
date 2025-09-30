@@ -1,0 +1,43 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -4075699902191437313
+  m_Name: Bonetown Quest Board
+  list: 
+    Array: 
+      - data: 
+          m_FileID: 2
+          m_PathID: -5206209079666568512
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 6116151629799742282
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -5926223188223983342
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -5075013263631324659
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -8105636331448673024
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -256059201862765161
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -531707305160200319
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -8356206408856563694
+

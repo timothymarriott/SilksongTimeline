@@ -1,0 +1,91 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 940567060850648477
+  m_Name: R Psalm Cylinder
+  popupIconScale: 1
+  useResponses: 
+    Array: 
+  useResponseTextOverride: 
+    Sheet: 
+    Key: 
+  preventUseChaining: 0
+  useSounds: 
+    Clips: 
+      Array: 
+    PitchMin: 0
+    PitchMax: 0
+    Volume: 0
+    vibrations: 
+      Array: 
+  instantUseSounds: 
+    Clips: 
+      Array: 
+    PitchMin: 0
+    PitchMax: 0
+    Volume: 0
+    vibrations: 
+      Array: 
+  alwaysPlayInstantUse: 0
+  skipBenchUseEffect: 0
+  extraUseEffect: 
+    m_FileID: 0
+    m_PathID: 0
+  customInventoryDisplay: 
+    m_FileID: 0
+    m_PathID: 0
+  extraDescriptionSection: 
+    m_FileID: 0
+    m_PathID: 0
+  resetIsSeen: 0
+  isVisibleWithBareInventory: 0
+  isHidden: 0
+  hideInShopCounters: 0
+  useQuestForCap: 
+    m_FileID: 0
+    m_PathID: 0
+  customMaxAmount: 0
+  storyEvent: -1
+  typeName: 
+    Sheet: UI
+    Key: INV_NAME_R_PSALM_CYL
+  typeDescription: 
+    Sheet: UI
+    Key: INV_DESC_R_PSALM_CYL
+  appendDescription: 
+    Sheet: 
+    Key: 
+  typeIcon: 
+    m_FileID: 4
+    m_PathID: -4367580046661861928
+  iconOverridePrefab: 
+    m_FileID: 0
+    m_PathID: -1376766474791906973
+  relicPlayType: 1
+  rewardAmount: 100
+  relics: 
+    Array: 
+      - data: 
+          m_FileID: 12
+          m_PathID: -1476669367384111500
+
+      - data: 
+          m_FileID: 12
+          m_PathID: -5556079843585558957
+
+      - data: 
+          m_FileID: 12
+          m_PathID: -778546526388583188
+
+      - data: 
+          m_FileID: 12
+          m_PathID: 1488017701469398304
+
+      - data: 
+          m_FileID: 12
+          m_PathID: -8695505232708082115
+

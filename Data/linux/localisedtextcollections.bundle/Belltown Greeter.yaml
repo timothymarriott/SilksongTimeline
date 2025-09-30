@@ -1,0 +1,41 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 854526907520116076
+  m_Name: Belltown Greeter
+  data: 
+    template: 
+      Sheet: Song
+      Key: BELLTOWN_
+    configOverride: 
+      m_FileID: 0
+      m_PathID: 0
+    alternatives: 
+      Array: 
+        - data: 
+            Collection: 
+              m_FileID: 0
+              m_PathID: -3704367269234316930
+            Condition: 
+              TestGroups: 
+                Array: 
+                  - data: 
+                      Tests: 
+                        Array: 
+                          - data: 
+                              Type: 0
+                              FieldName: blackThreadWorld
+                              BoolValue: 1
+                              NumType: 0
+                              IntValue: 0
+                              FloatValue: 0
+                              StringValue: 
+                              StringType: 0
+
+
+
+    doNotPlay: 0

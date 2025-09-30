@@ -1,0 +1,59 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 4306469816846104278
+  m_Name: Fire Inert Hit Effect
+  FullEffects: 
+    Blood: 
+      Array: 
+    SpawnEffectPrefabs: 
+      Array: 
+        - data: 
+            m_FileID: 0
+            m_PathID: 9120928708764564857
+
+    SpawnFlings: 
+      Array: 
+    DamageSounds: 
+      Array: 
+    Vibrations: 
+      Array: 
+  MinimalEffects: 
+    Blood: 
+      Array: 
+    SpawnEffectPrefabs: 
+      Array: 
+        - data: 
+            m_FileID: 0
+            m_PathID: 2483500113988100349
+
+    SpawnFlings: 
+      Array: 
+    DamageSounds: 
+      Array: 
+    Vibrations: 
+      Array: 
+  LagHitEffects: 
+    Blood: 
+      Array: 
+    SpawnEffectPrefabs: 
+      Array: 
+    SpawnFlings: 
+      Array: 
+    DamageSounds: 
+      Array: 
+    Vibrations: 
+      Array: 
+  doHitFlash: 0
+  overrideHitFlashColor: 0
+  hitFlashColor: 
+    r: 0
+    g: 0
+    b: 0
+    a: 0
+  conditionalAlts: 
+    Array: 

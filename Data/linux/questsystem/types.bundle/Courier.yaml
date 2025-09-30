@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 157401304215871946
+  m_Name: Courier
+  displayName: 
+    Sheet: Quests
+    Key: TYPE_COURIER_TITLE
+  icon: 
+    m_FileID: 2
+    m_PathID: -7233312500831595217
+  canCompleteIcon: 
+    m_FileID: 2
+    m_PathID: 7043162344425477134
+  textColor: 
+    r: 0.7830189
+    g: 0.47091973
+    b: 0.32133323
+    a: 1
+  largeIcon: 
+    m_FileID: 3
+    m_PathID: -6631838321876804105
+  largeIconGlow: 
+    m_FileID: 3
+    m_PathID: 6543302297261091868
+  isDonateType: 0
+  removeQuestFromListOnComplete: BelltownCouriersGenericQuests

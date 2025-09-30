@@ -1,0 +1,53 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -7729349732381064292
+  m_Name: Cursed
+  displayName: 
+    Sheet: Tools
+    Key: CREST_CURSE_NAME
+  description: 
+    Sheet: Tools
+    Key: CREST_CURSE_DESC
+  itemNamePrefix: 
+    Sheet: Tools
+    Key: UI_MSG_TITLE_CREST_WITCH
+  getPromptDesc: 
+    Sheet: Tools
+    Key: UI_MSG_GETCREST_CURSED
+  equipText: 
+    Sheet: Tools
+    Key: UI_MSG_EQUIP_CREST_WITCH
+  crestSprite: 
+    m_FileID: 2
+    m_PathID: -3428469410531320841
+  crestSilhouette: 
+    m_FileID: 0
+    m_PathID: 0
+  crestGlow: 
+    m_FileID: 0
+    m_PathID: 0
+  isHidden: 1
+  displayPrefab: 
+    m_FileID: 0
+    m_PathID: 0
+  slots: 
+    Array: 
+  hasCustomAction: 0
+  customButtonCombo: 
+    ActionButton: 0
+    DirectionModifier: 0
+    PromptText: 
+      Sheet: 
+      Key: 
+    ShowHold: 0
+  heroConfig: 
+    m_FileID: 3
+    m_PathID: 1071763168142166968
+  previousVersion: 
+    m_FileID: 0
+    m_PathID: 0

@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 5601036679496862171
+  m_Name: Bonebottom Peddler Stock
+  shopItems: 
+    Array: 
+      - data: 
+          m_FileID: 0
+          m_PathID: 648084941668625054
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 6320754018552357429
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -3919742224976290917
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -6681405608235248447
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -8534389926301909378
+

@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 7071363545568065834
+  m_Name: Silk Heart
+  uiMsgName: 
+    Sheet: 
+    Key: 
+  uiMsgNameAlt: 
+    Sheet: 
+    Key: 
+  icon: 
+    m_FileID: 2
+    m_PathID: -7284640529808349613
+  setItemUpdated: 
+    m_FileID: 0
+    m_PathID: 0
+  showItemGetEffects: 1
+  showUpgradeIcon: 0
+  linkedPDBool: 
+  linkedPDInt: silkRegenMax
+  setPlayerDataBools: 
+    Array: 
+  setPlayerDataInts: 
+    Array: 
+  isMap: 0
+  isToolPouch: 0

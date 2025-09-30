@@ -1,0 +1,170 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 4306469816846104278
+  m_Name: Unthreaded Coral Hit Effect
+  FullEffects: 
+    Blood: 
+      Array: 
+        - data: 
+            MinCount: 10
+            MaxCount: 16
+            MinSpeed: 18
+            MaxSpeed: 29
+            AngleWidth: 50
+
+    SpawnEffectPrefabs: 
+      Array: 
+        - data: 
+            m_FileID: 0
+            m_PathID: 7823574921061216562
+
+    SpawnFlings: 
+      Array: 
+    DamageSounds: 
+      Array: 
+        - data: 
+            Clip: 
+              m_FileID: 5
+              m_PathID: -6407516143982035050
+            PitchMin: 0.75
+            PitchMax: 1.25
+            Volume: 1
+            vibrationDataAsset: 
+              m_FileID: 0
+              m_PathID: 0
+
+        - data: 
+            Clip: 
+              m_FileID: 20
+              m_PathID: 3216112230278186013
+            PitchMin: 0.75
+            PitchMax: 1.25
+            Volume: 1
+            vibrationDataAsset: 
+              m_FileID: 0
+              m_PathID: 0
+
+    Vibrations: 
+      Array: 
+        - data: 
+            m_FileID: 4
+            m_PathID: 5386907511651289864
+
+        - data: 
+            m_FileID: 4
+            m_PathID: -6842488632252033874
+
+  MinimalEffects: 
+    Blood: 
+      Array: 
+        - data: 
+            MinCount: 5
+            MaxCount: 5
+            MinSpeed: 18
+            MaxSpeed: 29
+            AngleWidth: 50
+
+    SpawnEffectPrefabs: 
+      Array: 
+        - data: 
+            m_FileID: 0
+            m_PathID: 7823574921061216562
+
+    SpawnFlings: 
+      Array: 
+    DamageSounds: 
+      Array: 
+        - data: 
+            Clip: 
+              m_FileID: 5
+              m_PathID: -6407516143982035050
+            PitchMin: 1
+            PitchMax: 1.4
+            Volume: 1
+            vibrationDataAsset: 
+              m_FileID: 0
+              m_PathID: 0
+
+        - data: 
+            Clip: 
+              m_FileID: 20
+              m_PathID: 3216112230278186013
+            PitchMin: 1
+            PitchMax: 1.4
+            Volume: 1
+            vibrationDataAsset: 
+              m_FileID: 0
+              m_PathID: 0
+
+    Vibrations: 
+      Array: 
+        - data: 
+            m_FileID: 4
+            m_PathID: 5386907511651289864
+
+        - data: 
+            m_FileID: 4
+            m_PathID: -6842488632252033874
+
+  LagHitEffects: 
+    Blood: 
+      Array: 
+        - data: 
+            MinCount: 5
+            MaxCount: 5
+            MinSpeed: 18
+            MaxSpeed: 29
+            AngleWidth: 50
+
+    SpawnEffectPrefabs: 
+      Array: 
+    SpawnFlings: 
+      Array: 
+    DamageSounds: 
+      Array: 
+        - data: 
+            Clip: 
+              m_FileID: 5
+              m_PathID: -6407516143982035050
+            PitchMin: 1
+            PitchMax: 1.4
+            Volume: 1
+            vibrationDataAsset: 
+              m_FileID: 0
+              m_PathID: 0
+
+        - data: 
+            Clip: 
+              m_FileID: 20
+              m_PathID: 3216112230278186013
+            PitchMin: 1
+            PitchMax: 1.4
+            Volume: 1
+            vibrationDataAsset: 
+              m_FileID: 0
+              m_PathID: 0
+
+    Vibrations: 
+      Array: 
+        - data: 
+            m_FileID: 4
+            m_PathID: 5386907511651289864
+
+        - data: 
+            m_FileID: 4
+            m_PathID: -6842488632252033874
+
+  doHitFlash: 1
+  overrideHitFlashColor: 0
+  hitFlashColor: 
+    r: 0
+    g: 0
+    b: 0
+    a: 0
+  conditionalAlts: 
+    Array: 

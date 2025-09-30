@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 5601036679496862171
+  m_Name: Forgedaughter Stock
+  shopItems: 
+    Array: 
+      - data: 
+          m_FileID: 0
+          m_PathID: -2745821202770687672
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 7631407398021794275
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 6129229403221997536
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 4838765090512091319
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -3169210685559467571
+

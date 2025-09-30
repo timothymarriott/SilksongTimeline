@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Song Threaded Husk Spin
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: 5761302999817048286
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: 5474450812957739627
+  displayName: 
+    Sheet: Journal
+    Key: NAME_SONG_THREADED_HUSK_SPIN
+  description: 
+    Sheet: Journal
+    Key: DESC_SONG_THREADED_HUSK_SPIN
+  notes: 
+    Sheet: Journal
+    Key: NOTE_SONG_THREADED_HUSK_SPIN
+  killsRequired: 8
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 

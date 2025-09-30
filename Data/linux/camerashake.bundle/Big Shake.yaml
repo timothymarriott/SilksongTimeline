@@ -1,0 +1,67 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -2320093304348891472
+  m_Name: Big Shake
+  type: 0
+  decay: 
+    m_Curve: 
+      Array: 
+        - data: 
+            time: 0
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0.33333334
+
+        - data: 
+            time: 1
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0.33333334
+
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 0
+  decayVibrations: 0
+  duration: 1.5
+  endAfterDuration: 0
+  magnitude: 1.5
+  freezeFrames: 0
+  swayX: 
+    m_Curve: 
+      Array: 
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  swayY: 
+    m_Curve: 
+      Array: 
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  useRandomShake: 0
+  worldForceOnStart: 3
+  vibration: 
+    lowFidelityVibration: 0
+    highFidelityVibration: 
+      m_FileID: 2
+      m_PathID: 5741906570984827116
+    gamepadVibration: 
+      m_FileID: 3
+      m_PathID: 3266456505145160536
+    ps5Vibration: 
+      m_FileID: 4
+      m_PathID: 8559974615467295641
+    strength: 
+      IsEnabled: 0
+      Value: 0

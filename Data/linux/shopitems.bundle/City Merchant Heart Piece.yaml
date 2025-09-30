@@ -1,0 +1,71 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -4157305817731198789
+  m_Name: City Merchant Heart Piece
+  displayName: 
+    Sheet: UI
+    Key: SHOP_SHELLFRAG_NAME
+  description: 
+    Sheet: Enclave
+    Key: CITY_MERCHANT_ITEM_SHELL_FRAGMENT
+  descriptionMultiple: 
+    Sheet: 
+    Key: 
+  itemSprite: 
+    m_FileID: 0
+    m_PathID: 0
+  itemSpriteScale: 1
+  purchaseType: 0
+  typeFlags: 0
+  currencyType: 0
+  costReference: 
+    m_FileID: 0
+    m_PathID: 0
+  cost: 750
+  requiredItem: 
+    m_FileID: 0
+    m_PathID: 0
+  requiredItemAmount: 1
+  requiredTools: 0
+  requiredToolsAmount: 0
+  requiredToolsDescription: 
+    Plural: 
+      Sheet: 
+      Key: 
+    Single: 
+      Sheet: 
+      Key: 
+  upgradeFromItem: 
+    m_FileID: 0
+    m_PathID: 0
+  extraAppearConditions: 
+    TestGroups: 
+      Array: 
+  questsAppearConditions: 
+    Array: 
+  playerDataBoolName: MerchantEnclaveShellFragment
+  savedItem: 
+    m_FileID: 7
+    m_PathID: -4857122655383694173
+  playerDataIntName: 
+  subItems: 
+    Array: 
+  subItemSelectPrompt: 
+    Sheet: 
+    Key: 
+  onPurchase: 
+    m_PersistentCalls: 
+      m_Calls: 
+        Array: 
+  spawnOnPurchaseConditionals: 
+    Array: 
+  setExtraPlayerDataBools: 
+    Array: 
+  setExtraPlayerDataInts: 
+    Array: 
+  eventAfterPurchased: 

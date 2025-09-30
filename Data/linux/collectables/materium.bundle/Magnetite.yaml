@@ -1,0 +1,28 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -8048972145889296827
+  m_Name: Magnetite
+  displayName: 
+    Sheet: UI
+    Key: MAT_NAME_MAGNETITE
+  description: 
+    Sheet: UI
+    Key: MAT_DESC_MAGNETITE
+  icon: 
+    m_FileID: 2
+    m_PathID: 3642473959376028669
+  itemQuest: 
+    m_FileID: 0
+    m_PathID: 0
+  itemQuests: 
+    Array: 
+  playerDataCondition: 
+    TestGroups: 
+      Array: 
+  collectedByDefault: 0
+  requiredType: 1

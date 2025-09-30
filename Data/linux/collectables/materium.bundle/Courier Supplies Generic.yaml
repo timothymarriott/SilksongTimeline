@@ -1,0 +1,44 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -8048972145889296827
+  m_Name: Courier Supplies Generic
+  displayName: 
+    Sheet: Quests
+    Key: COURIER_SUPPLIES_ITEM_NAME
+  description: 
+    Sheet: Quests
+    Key: COURIER_SUPPLIES_ITEM_DESC
+  icon: 
+    m_FileID: 2
+    m_PathID: -6216187631065698210
+  itemQuest: 
+    m_FileID: 0
+    m_PathID: 0
+  itemQuests: 
+    Array: 
+      - data: 
+          m_FileID: 3
+          m_PathID: -4157560969651009116
+
+      - data: 
+          m_FileID: 3
+          m_PathID: 8432562844417378780
+
+      - data: 
+          m_FileID: 3
+          m_PathID: -342354791179085089
+
+      - data: 
+          m_FileID: 3
+          m_PathID: -2907051569753159678
+
+  playerDataCondition: 
+    TestGroups: 
+      Array: 
+  collectedByDefault: 0
+  requiredType: 1

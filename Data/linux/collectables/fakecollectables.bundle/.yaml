@@ -1,0 +1,11 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 2562917906675211786
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -3812500786741913634
+  m_Name: 
+  spinFactor: -7.5
+  randomiseOnEnable: 1

@@ -1,0 +1,39 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 5601036679496862171
+  m_Name: Architect Stock
+  shopItems: 
+    Array: 
+      - data: 
+          m_FileID: 0
+          m_PathID: -20109001274369487
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -7719395902207951966
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -3329146770406322056
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 8667077832061001508
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 6411605397249898293
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -3637924267428073108
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 333050108281320285
+

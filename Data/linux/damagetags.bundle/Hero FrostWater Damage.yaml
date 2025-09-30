@@ -1,0 +1,54 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 1817945599826050731
+  m_Name: Hero FrostWater Damage
+  damageAmount: 1
+  specialDamageType: 1
+  nailElement: 0
+  isToolDamage: 0
+  startDelay: 0.3
+  delayPerHit: 0
+  totalHitLimit: 0
+  damageCooldownTimer: 
+    m_FileID: 8
+    m_PathID: -985266780542795558
+  startEffect: 
+    m_FileID: 0
+    m_PathID: 0
+  tagLoopEffect: 
+    m_FileID: 0
+    m_PathID: 0
+  spawnHitEffect: 
+    m_FileID: 0
+    m_PathID: 0
+  hitSound: 
+    Clip: 
+      m_FileID: 0
+      m_PathID: 0
+    PitchMin: 0
+    PitchMax: 0
+    Volume: 0
+    vibrationDataAsset: 
+      m_FileID: 0
+      m_PathID: 0
+  deathBurstEffects: 
+    Array: 
+  doFlash: 0
+  flashConfig: 
+    Colour: 
+      r: 0.8
+      g: 0.8
+      b: 0.8
+      a: 1
+    Amount: 1
+    TimeUp: 0.001
+    StayTime: 0.05
+    TimeDown: 0.001
+  corpseBurnEffect: 
+    m_FileID: 0
+    m_PathID: 0

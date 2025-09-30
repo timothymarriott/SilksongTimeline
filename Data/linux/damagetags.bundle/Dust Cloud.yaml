@@ -1,0 +1,54 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 1817945599826050731
+  m_Name: Dust Cloud
+  damageAmount: 2
+  specialDamageType: 0
+  nailElement: 0
+  isToolDamage: 1
+  startDelay: 0
+  delayPerHit: 0.5
+  totalHitLimit: 0
+  damageCooldownTimer: 
+    m_FileID: 0
+    m_PathID: 0
+  startEffect: 
+    m_FileID: 0
+    m_PathID: 0
+  tagLoopEffect: 
+    m_FileID: 0
+    m_PathID: 0
+  spawnHitEffect: 
+    m_FileID: 0
+    m_PathID: -940787317464784540
+  hitSound: 
+    Clip: 
+      m_FileID: 0
+      m_PathID: -3445867719451061898
+    PitchMin: 0.9
+    PitchMax: 1.1
+    Volume: 1
+    vibrationDataAsset: 
+      m_FileID: 0
+      m_PathID: 0
+  deathBurstEffects: 
+    Array: 
+  doFlash: 1
+  flashConfig: 
+    Colour: 
+      r: 0.8
+      g: 0.8
+      b: 0.8
+      a: 1
+    Amount: 1
+    TimeUp: 0.001
+    StayTime: 0.05
+    TimeDown: 0.001
+  corpseBurnEffect: 
+    m_FileID: 0
+    m_PathID: 0

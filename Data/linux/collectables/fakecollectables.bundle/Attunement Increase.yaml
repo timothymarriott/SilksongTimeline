@@ -1,0 +1,36 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 7071363545568065834
+  m_Name: Attunement Increase
+  uiMsgName: 
+    Sheet: UI
+    Key: ATTUNEMENT_INCREASED
+  uiMsgNameAlt: 
+    Sheet: 
+    Key: 
+  icon: 
+    m_FileID: 0
+    m_PathID: 2246078433193096850
+  setItemUpdated: 
+    m_FileID: 0
+    m_PathID: 0
+  showItemGetEffects: 1
+  showUpgradeIcon: 0
+  linkedPDBool: 
+  linkedPDInt: 
+  setPlayerDataBools: 
+    Array: 
+  setPlayerDataInts: 
+    Array: 
+      - data: 
+          variableName: attunement
+          operation: 0
+          number: 1
+
+  isMap: 0
+  isToolPouch: 0

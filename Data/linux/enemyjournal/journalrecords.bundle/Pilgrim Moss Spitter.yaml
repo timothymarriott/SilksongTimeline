@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Pilgrim Moss Spitter
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: -1966590522824852839
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: -4808722256701430136
+  displayName: 
+    Sheet: Journal
+    Key: NAME_PILGRIM_MOSS_SPITTER
+  description: 
+    Sheet: Journal
+    Key: DESC_PILGRIM_MOSS_SPITTER
+  notes: 
+    Sheet: Journal
+    Key: NOTE_PILGRIM_MOSS_SPITTER
+  killsRequired: 20
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 

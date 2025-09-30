@@ -1,0 +1,71 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -4075699902191437313
+  m_Name: Belltown Quest Board
+  list: 
+    Array: 
+      - data: 
+          m_FileID: 2
+          m_PathID: 6244122124978237853
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -1846686017600070849
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 1461031658681444006
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -886062839200020497
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -355281086746168780
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -1375616046086681005
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -7439891287564865147
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -9049416553921304704
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -4652493864238188491
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 7476322657784163688
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -6660069500925733950
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 3281918158066920257
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 9029628582586109265
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -8461199252870776911
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -7582473443131511370
+

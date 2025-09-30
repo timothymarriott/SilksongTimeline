@@ -1,0 +1,76 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -4157305817731198789
+  m_Name: Mapper Quill
+  displayName: 
+    Sheet: Wanderers
+    Key: MAPPER_ITEM_QUILL_NAME
+  description: 
+    Sheet: Wanderers
+    Key: MAPPER_ITEM_QUILL_DESC
+  descriptionMultiple: 
+    Sheet: 
+    Key: 
+  itemSprite: 
+    m_FileID: 5
+    m_PathID: -4198706766168939663
+  itemSpriteScale: 1
+  purchaseType: 0
+  typeFlags: 5
+  currencyType: 0
+  costReference: 
+    m_FileID: 0
+    m_PathID: 0
+  cost: 50
+  requiredItem: 
+    m_FileID: 0
+    m_PathID: 0
+  requiredItemAmount: 1
+  requiredTools: 0
+  requiredToolsAmount: 0
+  requiredToolsDescription: 
+    Plural: 
+      Sheet: 
+      Key: 
+    Single: 
+      Sheet: 
+      Key: 
+  upgradeFromItem: 
+    m_FileID: 0
+    m_PathID: 0
+  extraAppearConditions: 
+    TestGroups: 
+      Array: 
+  questsAppearConditions: 
+    Array: 
+  playerDataBoolName: hasQuill
+  savedItem: 
+    m_FileID: 0
+    m_PathID: 0
+  playerDataIntName: 
+  subItems: 
+    Array: 
+  subItemSelectPrompt: 
+    Sheet: 
+    Key: 
+  onPurchase: 
+    m_PersistentCalls: 
+      m_Calls: 
+        Array: 
+  spawnOnPurchaseConditionals: 
+    Array: 
+  setExtraPlayerDataBools: 
+    Array: 
+  setExtraPlayerDataInts: 
+    Array: 
+      - data: 
+          variableName: QuillState
+          operation: 3
+          number: 1
+
+  eventAfterPurchased: 

@@ -1,0 +1,32 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 3247922343854625062
+  m_Name: Steel Sentinal Target
+  spotInfos: 
+    Array: 
+      - data: 
+          SceneName: Shellwood_26
+
+      - data: 
+          SceneName: Bone_East_14
+
+      - data: 
+          SceneName: Aspid_01
+
+      - data: 
+          SceneName: Hang_08
+
+      - data: 
+          SceneName: Coral_28
+
+      - data: 
+          SceneName: Aspid_01
+
+  icon: 
+    m_FileID: 3
+    m_PathID: -1431012363870755051

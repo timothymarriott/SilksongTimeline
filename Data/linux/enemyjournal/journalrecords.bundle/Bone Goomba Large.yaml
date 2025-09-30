@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Bone Goomba Large
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: -4674917096700284801
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: 7761449545805967339
+  displayName: 
+    Sheet: Journal
+    Key: NAME_BONE_GOOMBA_LARGE
+  description: 
+    Sheet: Journal
+    Key: DESC_BONE_GOOMBA_LARGE
+  notes: 
+    Sheet: Journal
+    Key: NOTE_BONE_GOOMBA_LARGE
+  killsRequired: 15
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 

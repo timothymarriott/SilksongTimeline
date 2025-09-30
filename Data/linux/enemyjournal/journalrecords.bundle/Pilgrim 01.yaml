@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Pilgrim 01
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: -2641784442712067287
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: -7968799704787902808
+  displayName: 
+    Sheet: Journal
+    Key: NAME_PILGRIM_01
+  description: 
+    Sheet: Journal
+    Key: DESC_PILGRIM_01
+  notes: 
+    Sheet: Journal
+    Key: NOTE_PILGRIM_01
+  killsRequired: 35
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 

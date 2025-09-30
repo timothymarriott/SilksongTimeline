@@ -1,0 +1,32 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -8048972145889296827
+  m_Name: Courier Supplies Mask Maker
+  displayName: 
+    Sheet: Quests
+    Key: COURIER_SUPPLIES_MASK_NAME
+  description: 
+    Sheet: Quests
+    Key: COURIER_SUPPLIES_MASK_DESC
+  icon: 
+    m_FileID: 2
+    m_PathID: -4248916049815464889
+  itemQuest: 
+    m_FileID: 0
+    m_PathID: 0
+  itemQuests: 
+    Array: 
+      - data: 
+          m_FileID: 3
+          m_PathID: -560668068478462862
+
+  playerDataCondition: 
+    TestGroups: 
+      Array: 
+  collectedByDefault: 0
+  requiredType: 1

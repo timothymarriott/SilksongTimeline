@@ -1,0 +1,32 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -8048972145889296827
+  m_Name: Shell Flower
+  displayName: 
+    Sheet: UI
+    Key: INV_NAME_SHELL_FLOWER
+  description: 
+    Sheet: UI
+    Key: INV_DESC_SHELL_FLOWER
+  icon: 
+    m_FileID: 2
+    m_PathID: 1962355035838763588
+  itemQuest: 
+    m_FileID: 0
+    m_PathID: 0
+  itemQuests: 
+    Array: 
+      - data: 
+          m_FileID: 3
+          m_PathID: 5228642555131168666
+
+  playerDataCondition: 
+    TestGroups: 
+      Array: 
+  collectedByDefault: 0
+  requiredType: 1

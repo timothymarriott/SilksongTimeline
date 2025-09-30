@@ -1,0 +1,82 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 1864289815341135173
+  m_Name: Clover Heart
+  popupIconScale: 1
+  useResponses: 
+    Array: 
+  useResponseTextOverride: 
+    Sheet: 
+    Key: 
+  preventUseChaining: 0
+  useSounds: 
+    Clips: 
+      Array: 
+    PitchMin: 0
+    PitchMax: 0
+    Volume: 0
+    vibrations: 
+      Array: 
+  instantUseSounds: 
+    Clips: 
+      Array: 
+    PitchMin: 0
+    PitchMax: 0
+    Volume: 0
+    vibrations: 
+      Array: 
+  alwaysPlayInstantUse: 0
+  skipBenchUseEffect: 0
+  extraUseEffect: 
+    m_FileID: 0
+    m_PathID: 0
+  customInventoryDisplay: 
+    m_FileID: 0
+    m_PathID: 5915672423039898585
+  extraDescriptionSection: 
+    m_FileID: 0
+    m_PathID: 0
+  resetIsSeen: 0
+  isVisibleWithBareInventory: 0
+  isHidden: 0
+  hideInShopCounters: 0
+  useQuestForCap: 
+    m_FileID: 0
+    m_PathID: 0
+  customMaxAmount: 0
+  storyEvent: -1
+  displayName: 
+    Sheet: UI
+    Key: INV_NAME_HEART_CLOVER
+  description: 
+    Sheet: UI
+    Key: INV_DESC_HEART_CLOVER
+  icon: 
+    m_FileID: 4
+    m_PathID: -3756969056350841749
+  tinyIcon: 
+    m_FileID: 0
+    m_PathID: 0
+  isAlwaysUnlocked: 0
+  uniqueCollectBool: CollectedHeartClover
+  setExtraPlayerDataBools: 
+    Array: 
+  setExtraPlayerDataInts: 
+    Array: 
+  displayButtonPrompt: 0
+  buttonPromptData: 
+    Array: 
+  requireCompletedQuest: 
+    m_FileID: 13
+    m_PathID: 4596486817396793933
+  countKey: 
+    m_FileID: 14
+    m_PathID: -9170156436688800467
+  extraDesc: 
+    Sheet: UI
+    Key: INV_DESC_MOMENTO_HEART_EXTRA

@@ -1,0 +1,42 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 5475444304905604724
+  m_Name: Black Thread Pt5 Heart Flower
+  displayName: 
+    Sheet: Quests
+    Key: SQ_BLACKTHREAD_5_FLOWER_NAME
+  location: 
+    Sheet: Quests
+    Key: SQ_BLACKTHREAD_5_FLOWER_LOC
+  typeDisplayName: 
+    Sheet: Quests
+    Key: SQ_TYPE_BLACKTHREAD_5
+  typeIcon: 
+    m_FileID: 2
+    m_PathID: 6693087013214046761
+  typeIconGlow: 
+    m_FileID: 2
+    m_PathID: 1132632446524519278
+  inventoryDescription: 
+    Sheet: Quests
+    Key: SQ_BLACKTHREAD_5_FLOWER_DESC
+  inventoryCompletableDescription: 
+    Sheet: Quests
+    Key: SQ_BLACKTHREAD_5_FLOWER_DESC_END
+  linkedBool: CollectedHeartFlower
+  targetCount: 1
+  targetCounter: 
+    m_FileID: 6
+    m_PathID: -3629655809833671032
+  showQuestUpdated: 1
+  seenBool: 
+  queueAutoSaveOnGet: 0
+  queueSaveGame: 0
+  nextSubQuest: 
+    m_FileID: 0
+    m_PathID: 0
