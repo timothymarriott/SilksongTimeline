@@ -100,7 +100,7 @@ USE_ITEM_MSG_MEMORY: Cannot use items while in a memory.
 QUICK_SLING_DESC: Taut-drawing mechanism built from reed and bone, intended for mounting on the limb of a bug.<br><br>Doubles the number of tools thrown.
 COGWORK_FLIER_DESC: Winged cogwork companion that will seek nearby foes and attack. 
 MULTIBIND_DESC: Elaborate, etched Weaver spindle, usable only by wielders of Silk.<br><br>Extends the act of binding, but increases its healing effect.
-CREST_SPELL_DESC: Cast the blade forward and empower Silk Skills with powerful runes.
+CREST_SPELL_DESC: Cast the blade forward and strengthen Silk Skills with powerful runes.
 UI_MSG_TITLE_EXTRASLOT_PREFIX_2: Expanded the
 UI_MSG_TITLE_EXTRASLOT_PREFIX_1: Gained a
 UI_BUTTON_CHANGE_CREST: Change Crest
