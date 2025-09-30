@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Lilypad Fly
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: -8143936856063821496
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: 3435696818174191239
+  displayName: 
+    Sheet: Journal
+    Key: NAME_LILYPAD_FLY
+  description: 
+    Sheet: Journal
+    Key: DESC_LILYPAD_FLY
+  notes: 
+    Sheet: Journal
+    Key: NOTE_LILYPAD_FLY
+  killsRequired: 12
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 

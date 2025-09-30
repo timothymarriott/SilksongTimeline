@@ -1,0 +1,145 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5902549965469315614
+  m_Name: Growstone
+  popupIconScale: 1
+  useResponses: 
+    Array: 
+  useResponseTextOverride: 
+    Sheet: 
+    Key: 
+  preventUseChaining: 0
+  useSounds: 
+    Clips: 
+      Array: 
+        - data: 
+            m_FileID: 0
+            m_PathID: -3040761742360769165
+
+    PitchMin: 1
+    PitchMax: 1
+    Volume: 1
+    vibrations: 
+      Array: 
+  instantUseSounds: 
+    Clips: 
+      Array: 
+        - data: 
+            m_FileID: 0
+            m_PathID: 3661922648580051570
+
+    PitchMin: 0.9
+    PitchMax: 1.1
+    Volume: 1
+    vibrations: 
+      Array: 
+  alwaysPlayInstantUse: 0
+  skipBenchUseEffect: 0
+  extraUseEffect: 
+    m_FileID: 0
+    m_PathID: 0
+  customInventoryDisplay: 
+    m_FileID: 0
+    m_PathID: 0
+  extraDescriptionSection: 
+    m_FileID: 0
+    m_PathID: 0
+  resetIsSeen: 0
+  isVisibleWithBareInventory: 0
+  isHidden: 0
+  hideInShopCounters: 0
+  useQuestForCap: 
+    m_FileID: 0
+    m_PathID: 0
+  customMaxAmount: 0
+  storyEvent: -1
+  growStatePdInt: GrowstoneState
+  states: 
+    Array: 
+      - data: 
+          DisplayName: 
+            Sheet: UI
+            Key: INV_NAME_GROWSTONE
+          Description: 
+            Sheet: UI
+            Key: INV_DESC_GROWSTONE
+          Icon: 
+            m_FileID: 3
+            m_PathID: -1026186216082782015
+          UseResponses: 
+            Array: 
+
+      - data: 
+          DisplayName: 
+            Sheet: UI
+            Key: INV_NAME_GROWSTONE
+          Description: 
+            Sheet: UI
+            Key: INV_DESC_GROWSTONE
+          Icon: 
+            m_FileID: 3
+            m_PathID: 8660104044361099039
+          UseResponses: 
+            Array: 
+              - data: 
+                  UseType: 2
+                  Amount: 0
+                  AmountRange: 
+                    Start: 30
+                    End: 45
+                  Description: 
+                    Sheet: 
+                    Key: 
+
+
+      - data: 
+          DisplayName: 
+            Sheet: UI
+            Key: INV_NAME_GROWSTONE
+          Description: 
+            Sheet: UI
+            Key: INV_DESC_GROWSTONE
+          Icon: 
+            m_FileID: 3
+            m_PathID: 4487490911259136537
+          UseResponses: 
+            Array: 
+              - data: 
+                  UseType: 2
+                  Amount: 0
+                  AmountRange: 
+                    Start: 75
+                    End: 95
+                  Description: 
+                    Sheet: 
+                    Key: 
+
+
+      - data: 
+          DisplayName: 
+            Sheet: UI
+            Key: INV_NAME_GROWSTONE
+          Description: 
+            Sheet: UI
+            Key: INV_DESC_GROWSTONE
+          Icon: 
+            m_FileID: 3
+            m_PathID: -3802659396158896221
+          UseResponses: 
+            Array: 
+              - data: 
+                  UseType: 2
+                  Amount: 0
+                  AmountRange: 
+                    Start: 120
+                    End: 140
+                  Description: 
+                    Sheet: 
+                    Key: 
+
+

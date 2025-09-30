@@ -1,0 +1,111 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 5601036679496862171
+  m_Name: Mapper Stock
+  shopItems: 
+    Array: 
+      - data: 
+          m_FileID: 2
+          m_PathID: -5209446706023861945
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 6636237209534779875
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 6213359000509102268
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -389863243612791121
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 383982991808358506
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 4021494510924989211
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -7427985870979466659
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -7117856492468218150
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -3676948075114078205
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 4998164378105186352
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 2125493301449325244
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -129976961636467517
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -5830055118144545478
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -1433361987493716872
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 922130239267235104
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 6905716990900568985
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -9037293938405729650
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -5700908374975456722
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -429501805393099486
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -8638803748631351300
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 3706523485817791019
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -6872294450759901780
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 1525750561888956557
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 6927180265552718569
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 6113362360258986526
+

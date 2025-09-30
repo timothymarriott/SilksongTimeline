@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Abyss Mass
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: -3864301755028587573
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: -3462257635548788801
+  displayName: 
+    Sheet: Journal
+    Key: NAME_ABYSS_MASS
+  description: 
+    Sheet: Journal
+    Key: DESC_ABYSS_MASS
+  notes: 
+    Sheet: Journal
+    Key: NOTE_ABYSS_MASS
+  killsRequired: 1
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 2
+  completeOthers: 
+    Array: 

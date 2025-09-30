@@ -1,0 +1,91 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -6777188419419252682
+  m_Name: Courier Supplies
+  popupIconScale: 1
+  useResponses: 
+    Array: 
+  useResponseTextOverride: 
+    Sheet: 
+    Key: 
+  preventUseChaining: 0
+  useSounds: 
+    Clips: 
+      Array: 
+    PitchMin: 0
+    PitchMax: 0
+    Volume: 0
+    vibrations: 
+      Array: 
+  instantUseSounds: 
+    Clips: 
+      Array: 
+    PitchMin: 0
+    PitchMax: 0
+    Volume: 0
+    vibrations: 
+      Array: 
+  alwaysPlayInstantUse: 0
+  skipBenchUseEffect: 0
+  extraUseEffect: 
+    m_FileID: 0
+    m_PathID: 0
+  customInventoryDisplay: 
+    m_FileID: 0
+    m_PathID: 0
+  extraDescriptionSection: 
+    m_FileID: 0
+    m_PathID: 0
+  resetIsSeen: 0
+  isVisibleWithBareInventory: 0
+  isHidden: 0
+  hideInShopCounters: 0
+  useQuestForCap: 
+    m_FileID: 0
+    m_PathID: 0
+  customMaxAmount: 0
+  storyEvent: -1
+  displayName: 
+    Sheet: Quests
+    Key: COURIER_SUPPLIES_ITEM_NAME
+  description: 
+    Sheet: Quests
+    Key: COURIER_SUPPLIES_ITEM_DESC
+  icon: 
+    m_FileID: 4
+    m_PathID: -6216187631065698210
+  tinyIcon: 
+    m_FileID: 4
+    m_PathID: 7212721864669754452
+  barColour: 
+    r: 0.509434
+    g: 0.5084105
+    b: 0.4541652
+    a: 1
+  breakIcon: 
+    m_FileID: 3
+    m_PathID: 8650497042228015678
+  hitHeroEffect: 
+    m_FileID: 0
+    m_PathID: 6771089241202974824
+  hitUIEffect: 
+    m_FileID: 0
+    m_PathID: 0
+  heroLoopEffect: 
+    m_FileID: 0
+    m_PathID: 0
+  uiLoopEffect: 
+    m_FileID: 0
+    m_PathID: 0
+  breakHeroEffect: 
+    m_FileID: 0
+    m_PathID: -9111386301437700623
+  breakUIEffect: 
+    m_FileID: 0
+    m_PathID: -181485084735534032
+  totalTimer: 0

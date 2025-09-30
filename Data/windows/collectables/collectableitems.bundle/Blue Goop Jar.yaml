@@ -1,0 +1,117 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 7632783861167884909
+  m_Name: Blue Goop Jar
+  popupIconScale: 1
+  useResponses: 
+    Array: 
+  useResponseTextOverride: 
+    Sheet: 
+    Key: 
+  preventUseChaining: 0
+  useSounds: 
+    Clips: 
+      Array: 
+    PitchMin: 0
+    PitchMax: 0
+    Volume: 0
+    vibrations: 
+      Array: 
+  instantUseSounds: 
+    Clips: 
+      Array: 
+    PitchMin: 0
+    PitchMax: 0
+    Volume: 0
+    vibrations: 
+      Array: 
+  alwaysPlayInstantUse: 0
+  skipBenchUseEffect: 0
+  extraUseEffect: 
+    m_FileID: 0
+    m_PathID: 0
+  customInventoryDisplay: 
+    m_FileID: 0
+    m_PathID: 0
+  extraDescriptionSection: 
+    m_FileID: 0
+    m_PathID: -8542791837493789716
+  resetIsSeen: 0
+  isVisibleWithBareInventory: 0
+  isHidden: 0
+  hideInShopCounters: 0
+  useQuestForCap: 
+    m_FileID: 0
+    m_PathID: 0
+  customMaxAmount: 0
+  storyEvent: -1
+  quest: 
+    m_FileID: 0
+    m_PathID: 0
+  countMapping: 1
+  pickupDisplayName: 
+    Sheet: UI
+    Key: INV_NAME_BLUE_GOOP_PICKUP
+  states: 
+    Array: 
+      - data: 
+          DisplayName: 
+            Sheet: UI
+            Key: INV_NAME_BLUE_GOOP
+          Description: 
+            Sheet: UI
+            Key: INV_DESC_BLUE_GOOP
+          Icon: 
+            m_FileID: 4
+            m_PathID: -706493695927543870
+
+      - data: 
+          DisplayName: 
+            Sheet: UI
+            Key: INV_NAME_BLUE_GOOP
+          Description: 
+            Sheet: UI
+            Key: INV_DESC_BLUE_GOOP
+          Icon: 
+            m_FileID: 4
+            m_PathID: -7552047410867952821
+
+      - data: 
+          DisplayName: 
+            Sheet: UI
+            Key: INV_NAME_BLUE_GOOP
+          Description: 
+            Sheet: UI
+            Key: INV_DESC_BLUE_GOOP
+          Icon: 
+            m_FileID: 4
+            m_PathID: 7799235189619617661
+
+      - data: 
+          DisplayName: 
+            Sheet: UI
+            Key: INV_NAME_BLUE_GOOP
+          Description: 
+            Sheet: UI
+            Key: INV_DESC_BLUE_GOOP
+          Icon: 
+            m_FileID: 4
+            m_PathID: -2100410240685271884
+
+      - data: 
+          DisplayName: 
+            Sheet: UI
+            Key: INV_NAME_BLUE_GOOP
+          Description: 
+            Sheet: UI
+            Key: INV_DESC_BLUE_GOOP_FULL
+          Icon: 
+            m_FileID: 4
+            m_PathID: -9187810148002221013
+
+  displayCollectedAmount: 0

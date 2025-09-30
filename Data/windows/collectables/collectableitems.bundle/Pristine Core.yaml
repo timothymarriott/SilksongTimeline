@@ -1,0 +1,96 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 3040521673367057301
+  m_Name: Pristine Core
+  popupIconScale: 1
+  useResponses: 
+    Array: 
+      - data: 
+          UseType: 2
+          Amount: 220
+          AmountRange: 
+            Start: 0
+            End: 0
+          Description: 
+            Sheet: UI
+            Key: INV_DESC_GREAT_SHARD_USE
+
+  useResponseTextOverride: 
+    Sheet: 
+    Key: 
+  preventUseChaining: 0
+  useSounds: 
+    Clips: 
+      Array: 
+        - data: 
+            m_FileID: 0
+            m_PathID: -3040761742360769165
+
+    PitchMin: 1
+    PitchMax: 1
+    Volume: 1
+    vibrations: 
+      Array: 
+  instantUseSounds: 
+    Clips: 
+      Array: 
+        - data: 
+            m_FileID: 0
+            m_PathID: 3661922648580051570
+
+    PitchMin: 0.9
+    PitchMax: 1.1
+    Volume: 1
+    vibrations: 
+      Array: 
+  alwaysPlayInstantUse: 0
+  skipBenchUseEffect: 0
+  extraUseEffect: 
+    m_FileID: 0
+    m_PathID: 0
+  customInventoryDisplay: 
+    m_FileID: 0
+    m_PathID: 0
+  extraDescriptionSection: 
+    m_FileID: 0
+    m_PathID: 0
+  resetIsSeen: 0
+  isVisibleWithBareInventory: 0
+  isHidden: 0
+  hideInShopCounters: 0
+  useQuestForCap: 
+    m_FileID: 0
+    m_PathID: 0
+  customMaxAmount: 10
+  storyEvent: -1
+  displayName: 
+    Sheet: UI
+    Key: INV_NAME_PRISTINE_CORE
+  description: 
+    Sheet: UI
+    Key: INV_DESC_PRISTINE_CORE
+  icon: 
+    m_FileID: 4
+    m_PathID: -6231360177662713637
+  tinyIcon: 
+    m_FileID: 0
+    m_PathID: 0
+  isAlwaysUnlocked: 0
+  uniqueCollectBool: 
+  setExtraPlayerDataBools: 
+    Array: 
+      - data: 
+          variableName: HasSeenShellShards
+          operation: 0
+          value: 1
+
+  setExtraPlayerDataInts: 
+    Array: 
+  displayButtonPrompt: 0
+  buttonPromptData: 
+    Array: 

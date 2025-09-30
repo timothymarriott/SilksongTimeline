@@ -1,0 +1,36 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -8502069571559755432
+  m_Name: Wraith Death Effect
+  blood: 
+    Array: 
+  spawnEffectPrefabs: 
+    Array: 
+      - data: 
+          m_FileID: 2
+          m_PathID: 4774597769138509091
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -2896621697429068607
+
+  spawnFlings: 
+    Array: 
+  deathSounds: 
+    Array: 
+      - data: 
+          Clip: 
+            m_FileID: 14
+            m_PathID: -3044223214261629640
+          PitchMin: 0.75
+          PitchMax: 1.25
+          Volume: 1
+          vibrationDataAsset: 
+            m_FileID: 0
+            m_PathID: 0
+

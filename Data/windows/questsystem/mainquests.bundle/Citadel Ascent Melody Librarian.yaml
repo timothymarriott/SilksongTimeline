@@ -1,0 +1,42 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 5475444304905604724
+  m_Name: Citadel Ascent Melody Librarian
+  displayName: 
+    Sheet: Quests
+    Key: SQ_MELODY_LIBRARIAN_NAME
+  location: 
+    Sheet: Quests
+    Key: SQ_MELODY_LIBRARIAN_LOC
+  typeDisplayName: 
+    Sheet: Quests
+    Key: SQ_TYPE_MELODY
+  typeIcon: 
+    m_FileID: 2
+    m_PathID: -2078851084554358503
+  typeIconGlow: 
+    m_FileID: 2
+    m_PathID: -1067812425151258807
+  inventoryDescription: 
+    Sheet: Quests
+    Key: SQ_MELODY_LIBRARIAN_DESC
+  inventoryCompletableDescription: 
+    Sheet: 
+    Key: 
+  linkedBool: 
+  targetCount: 1
+  targetCounter: 
+    m_FileID: 4
+    m_PathID: -7406985377335278191
+  showQuestUpdated: 0
+  seenBool: 
+  queueAutoSaveOnGet: 0
+  queueSaveGame: 0
+  nextSubQuest: 
+    m_FileID: 0
+    m_PathID: 260662776756666591

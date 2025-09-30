@@ -1,0 +1,43 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 8684019176407674654
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -7971285814713390658
+  m_Name: 
+  OnExitRange: 
+    m_PersistentCalls: 
+      m_Calls: 
+        Array: 
+          - data: 
+              m_Target: 
+                m_FileID: 0
+                m_PathID: 3475060145197854494
+              m_TargetAssemblyTypeName: ToolRing, Assembly-CSharp
+              m_MethodName: Break
+              m_Mode: 1
+              m_Arguments: 
+                m_ObjectArgument: 
+                  m_FileID: 0
+                  m_PathID: 0
+                m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+                m_IntArgument: 0
+                m_FloatArgument: 0
+                m_StringArgument: 
+                m_BoolArgument: 0
+              m_CallState: 2
+
+  OnOutsideRange: 
+    m_PersistentCalls: 
+      m_Calls: 
+        Array: 
+  OnEnterRange: 
+    m_PersistentCalls: 
+      m_Calls: 
+        Array: 
+  OnInsideRange: 
+    m_PersistentCalls: 
+      m_Calls: 
+        Array: 

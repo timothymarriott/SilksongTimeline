@@ -1,0 +1,64 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 562662966497447383
+  m_Name: Swamp Mosquito Corpse Effect
+  spawnOnStart: 
+    Array: 
+  stunTime: 0
+  loopingStunEffectPrefab: 
+    m_FileID: 0
+    m_PathID: 0
+  stunEndShake: 
+    camera: 
+      m_FileID: 0
+      m_PathID: 0
+    profile: 
+      m_FileID: 0
+      m_PathID: 0
+    doFreeze: 0
+    vibrate: 1
+  spawnOnStunEnd: 
+    Array: 
+  spawnOnLand: 
+    Array: 
+  explodeBlood: 
+    Position: 
+      x: 0
+      y: 0
+      z: 0
+    MinCount: 20
+    MaxCount: 25
+    MinSpeed: 5
+    MaxSpeed: 20
+    AngleMin: 60
+    AngleMax: 120
+    SizeMultiplier: 0
+  spawnOnExplode: 
+    Array: 
+      - data: 
+          m_FileID: 0
+          m_PathID: 1387659672552225448
+
+  elementalEffects: 
+    Array: 
+      - data: 
+          effects: 
+            Array: 
+
+      - data: 
+          effects: 
+            Array: 
+
+      - data: 
+          effects: 
+            Array: 
+
+      - data: 
+          effects: 
+            Array: 
+

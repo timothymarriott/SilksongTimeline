@@ -1,0 +1,58 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 1817945599826050731
+  m_Name: Poison
+  damageAmount: 1
+  specialDamageType: 0
+  nailElement: 2
+  isToolDamage: 1
+  startDelay: 1
+  delayPerHit: 1
+  totalHitLimit: 1
+  damageCooldownTimer: 
+    m_FileID: 0
+    m_PathID: 0
+  startEffect: 
+    m_FileID: 5
+    m_PathID: 1994913099450279199
+  tagLoopEffect: 
+    m_FileID: 5
+    m_PathID: -1693484163905907436
+  spawnHitEffect: 
+    m_FileID: 5
+    m_PathID: -1452509405710767599
+  hitSound: 
+    Clip: 
+      m_FileID: 6
+      m_PathID: -8860231529129806717
+    PitchMin: 0.9
+    PitchMax: 1.1
+    Volume: 1
+    vibrationDataAsset: 
+      m_FileID: 0
+      m_PathID: 0
+  deathBurstEffects: 
+    Array: 
+      - data: 
+          m_FileID: 5
+          m_PathID: 6804212394625442185
+
+  doFlash: 1
+  flashConfig: 
+    Colour: 
+      r: 0.59017897
+      g: 0.46569064
+      b: 0.6132076
+      a: 1
+    Amount: 1
+    TimeUp: 0.001
+    StayTime: 0.05
+    TimeDown: 0.001
+  corpseBurnEffect: 
+    m_FileID: 5
+    m_PathID: 640618347898705172

@@ -1,0 +1,198 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 4306469816846104278
+  m_Name: Dummy Hit Effect
+  FullEffects: 
+    Blood: 
+      Array: 
+    SpawnEffectPrefabs: 
+      Array: 
+        - data: 
+            m_FileID: 43
+            m_PathID: 2910053309070052051
+
+        - data: 
+            m_FileID: 0
+            m_PathID: 2300159558206088263
+
+    SpawnFlings: 
+      Array: 
+    DamageSounds: 
+      Array: 
+        - data: 
+            Clip: 
+              m_FileID: 0
+              m_PathID: -6967461798749147877
+            PitchMin: 0.85
+            PitchMax: 1.1
+            Volume: 1
+            vibrationDataAsset: 
+              m_FileID: 0
+              m_PathID: 0
+
+        - data: 
+            Clip: 
+              m_FileID: 0
+              m_PathID: -4299658915939587641
+            PitchMin: 0.85
+            PitchMax: 1.1
+            Volume: 1
+            vibrationDataAsset: 
+              m_FileID: 0
+              m_PathID: 0
+
+        - data: 
+            Clip: 
+              m_FileID: 0
+              m_PathID: 2779154468474986675
+            PitchMin: 0.85
+            PitchMax: 1.1
+            Volume: 1
+            vibrationDataAsset: 
+              m_FileID: 0
+              m_PathID: 0
+
+        - data: 
+            Clip: 
+              m_FileID: 0
+              m_PathID: 5953621931023473596
+            PitchMin: 0.85
+            PitchMax: 1.1
+            Volume: 1
+            vibrationDataAsset: 
+              m_FileID: 0
+              m_PathID: 0
+
+    Vibrations: 
+      Array: 
+        - data: 
+            m_FileID: 4
+            m_PathID: 7252478982615712327
+
+        - data: 
+            m_FileID: 4
+            m_PathID: -4131136018116677375
+
+        - data: 
+            m_FileID: 4
+            m_PathID: -6212562865058674780
+
+        - data: 
+            m_FileID: 4
+            m_PathID: -2679587876135422985
+
+  MinimalEffects: 
+    Blood: 
+      Array: 
+    SpawnEffectPrefabs: 
+      Array: 
+        - data: 
+            m_FileID: 43
+            m_PathID: 2910053309070052051
+
+    SpawnFlings: 
+      Array: 
+    DamageSounds: 
+      Array: 
+        - data: 
+            Clip: 
+              m_FileID: 0
+              m_PathID: -6967461798749147877
+            PitchMin: 0.85
+            PitchMax: 1.1
+            Volume: 1
+            vibrationDataAsset: 
+              m_FileID: 0
+              m_PathID: 0
+
+        - data: 
+            Clip: 
+              m_FileID: 0
+              m_PathID: -4299658915939587641
+            PitchMin: 0.85
+            PitchMax: 1.1
+            Volume: 1
+            vibrationDataAsset: 
+              m_FileID: 0
+              m_PathID: 0
+
+        - data: 
+            Clip: 
+              m_FileID: 0
+              m_PathID: 2779154468474986675
+            PitchMin: 0.85
+            PitchMax: 1.1
+            Volume: 1
+            vibrationDataAsset: 
+              m_FileID: 0
+              m_PathID: 0
+
+        - data: 
+            Clip: 
+              m_FileID: 0
+              m_PathID: 5953621931023473596
+            PitchMin: 0.85
+            PitchMax: 1.1
+            Volume: 1
+            vibrationDataAsset: 
+              m_FileID: 0
+              m_PathID: 0
+
+    Vibrations: 
+      Array: 
+        - data: 
+            m_FileID: 4
+            m_PathID: 7252478982615712327
+
+        - data: 
+            m_FileID: 4
+            m_PathID: -4131136018116677375
+
+        - data: 
+            m_FileID: 4
+            m_PathID: -6212562865058674780
+
+        - data: 
+            m_FileID: 4
+            m_PathID: -2679587876135422985
+
+  LagHitEffects: 
+    Blood: 
+      Array: 
+    SpawnEffectPrefabs: 
+      Array: 
+    SpawnFlings: 
+      Array: 
+    DamageSounds: 
+      Array: 
+        - data: 
+            Clip: 
+              m_FileID: 5
+              m_PathID: -6407516143982035050
+            PitchMin: 0.75
+            PitchMax: 1.25
+            Volume: 1
+            vibrationDataAsset: 
+              m_FileID: 0
+              m_PathID: 0
+
+    Vibrations: 
+      Array: 
+        - data: 
+            m_FileID: 4
+            m_PathID: 5386907511651289864
+
+  doHitFlash: 1
+  overrideHitFlashColor: 0
+  hitFlashColor: 
+    r: 0
+    g: 0
+    b: 0
+    a: 0
+  conditionalAlts: 
+    Array: 

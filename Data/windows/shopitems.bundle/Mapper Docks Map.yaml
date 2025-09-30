@@ -1,0 +1,110 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -4157305817731198789
+  m_Name: Mapper Docks Map
+  displayName: 
+    Sheet: Wanderers
+    Key: MAPPER_ITEM_MAP_DOCKS_NAME
+  description: 
+    Sheet: Wanderers
+    Key: MAPPER_ITEM_MAP_DOCKS_DESC
+  descriptionMultiple: 
+    Sheet: 
+    Key: 
+  itemSprite: 
+    m_FileID: 5
+    m_PathID: 4804084521559251943
+  itemSpriteScale: 1
+  purchaseType: 0
+  typeFlags: 2
+  currencyType: 0
+  costReference: 
+    m_FileID: 0
+    m_PathID: 0
+  cost: 50
+  requiredItem: 
+    m_FileID: 0
+    m_PathID: 0
+  requiredItemAmount: 1
+  requiredTools: 0
+  requiredToolsAmount: 0
+  requiredToolsDescription: 
+    Plural: 
+      Sheet: 
+      Key: 
+    Single: 
+      Sheet: 
+      Key: 
+  upgradeFromItem: 
+    m_FileID: 0
+    m_PathID: 0
+  extraAppearConditions: 
+    TestGroups: 
+      Array: 
+        - data: 
+            Tests: 
+              Array: 
+                - data: 
+                    Type: 0
+                    FieldName: SeenMapperDocks
+                    BoolValue: 1
+                    NumType: 0
+                    IntValue: 0
+                    FloatValue: 0
+                    StringValue: 
+                    StringType: 0
+
+
+  questsAppearConditions: 
+    Array: 
+  playerDataBoolName: HasDocksMap
+  savedItem: 
+    m_FileID: 0
+    m_PathID: 0
+  playerDataIntName: 
+  subItems: 
+    Array: 
+  subItemSelectPrompt: 
+    Sheet: 
+    Key: 
+  onPurchase: 
+    m_PersistentCalls: 
+      m_Calls: 
+        Array: 
+  spawnOnPurchaseConditionals: 
+    Array: 
+      - data: 
+          Condition: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: HasAnyMap
+                            BoolValue: 0
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          GameObjectsToSpawn: 
+            Array: 
+              - data: 
+                  m_FileID: 8
+                  m_PathID: -7442077216892942235
+
+
+  setExtraPlayerDataBools: 
+    Array: 
+  setExtraPlayerDataInts: 
+    Array: 
+  eventAfterPurchased: 

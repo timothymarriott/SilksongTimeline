@@ -1,0 +1,95 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -4157305817731198789
+  m_Name: Bellhart Furnishing Desk
+  displayName: 
+    Sheet: Belltown
+    Key: SHOP_ITEM_FURNISHING_DESK_NAME
+  description: 
+    Sheet: Belltown
+    Key: SHOP_ITEM_FURNISHING_DESK_DESC
+  descriptionMultiple: 
+    Sheet: 
+    Key: 
+  itemSprite: 
+    m_FileID: 6
+    m_PathID: -1184134105487480882
+  itemSpriteScale: 1
+  purchaseType: 0
+  typeFlags: 8
+  currencyType: 0
+  costReference: 
+    m_FileID: 0
+    m_PathID: 0
+  cost: 380
+  requiredItem: 
+    m_FileID: 0
+    m_PathID: 0
+  requiredItemAmount: 1
+  requiredTools: 0
+  requiredToolsAmount: 0
+  requiredToolsDescription: 
+    Plural: 
+      Sheet: 
+      Key: 
+    Single: 
+      Sheet: 
+      Key: 
+  upgradeFromItem: 
+    m_FileID: 0
+    m_PathID: 0
+  extraAppearConditions: 
+    TestGroups: 
+      Array: 
+        - data: 
+            Tests: 
+              Array: 
+                - data: 
+                    Type: 0
+                    FieldName: BelltownHouseVisited
+                    BoolValue: 1
+                    NumType: 0
+                    IntValue: 2
+                    FloatValue: 0
+                    StringValue: 
+                    StringType: 0
+
+                - data: 
+                    Type: 0
+                    FieldName: IsAnyRelicsDeposited
+                    BoolValue: 1
+                    NumType: 0
+                    IntValue: 2
+                    FloatValue: 0
+                    StringValue: 
+                    StringType: 0
+
+
+  questsAppearConditions: 
+    Array: 
+  playerDataBoolName: BelltownFurnishingDesk
+  savedItem: 
+    m_FileID: 0
+    m_PathID: 0
+  playerDataIntName: 
+  subItems: 
+    Array: 
+  subItemSelectPrompt: 
+    Sheet: 
+    Key: 
+  onPurchase: 
+    m_PersistentCalls: 
+      m_Calls: 
+        Array: 
+  spawnOnPurchaseConditionals: 
+    Array: 
+  setExtraPlayerDataBools: 
+    Array: 
+  setExtraPlayerDataInts: 
+    Array: 
+  eventAfterPurchased: PURCHASED FURNISHING

@@ -1,0 +1,58 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: -1097779112485985939
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 6502950882736158726
+  m_Name: 
+  spriteRenderer: 
+    m_FileID: 0
+    m_PathID: -5903385355532705427
+  setFlashColour: 1
+  activeState: 
+    Color: 
+      r: 1
+      g: 1
+      b: 1
+      a: 1
+    Sprite: 
+      m_FileID: 0
+      m_PathID: 811418559305157761
+    Material: 
+      m_FileID: 5
+      m_PathID: -5876526978016477274
+  inactiveState: 
+    Color: 
+      r: 0.2205882
+      g: 0.2205882
+      b: 0.2205882
+      a: 1
+    Sprite: 
+      m_FileID: 0
+      m_PathID: 811418559305157761
+    Material: 
+      m_FileID: 3
+      m_PathID: 5908125726416562990
+  inactiveDisable: 0
+  customCondition: 
+    TestGroups: 
+      Array: 
+        - data: 
+            Tests: 
+              Array: 
+                - data: 
+                    Type: 0
+                    FieldName: bellShrineGreymoor
+                    BoolValue: 1
+                    NumType: 0
+                    IntValue: 0
+                    FloatValue: 0
+                    StringValue: 
+                    StringType: 0
+
+
+  orItemCondition: 
+    m_FileID: 0
+    m_PathID: 0

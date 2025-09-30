@@ -1,0 +1,43 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Crawfather
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: 6546420514164162775
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: 2319280412711608879
+  displayName: 
+    Sheet: Journal
+    Key: NAME_CRAWFATHER
+  description: 
+    Sheet: Journal
+    Key: DESC_CRAWFATHER
+  notes: 
+    Sheet: Journal
+    Key: NOTE_CRAWFATHER
+  killsRequired: 1
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 
+      - data: 
+          m_FileID: 0
+          m_PathID: 8200494334227171484
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 6192927049690731599
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 1253284599103913639
+

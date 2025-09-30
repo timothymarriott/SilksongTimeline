@@ -1,0 +1,51 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -4075699902191437313
+  m_Name: Enclave Quest Board
+  list: 
+    Array: 
+      - data: 
+          m_FileID: 2
+          m_PathID: -1124098517750044196
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -3305281104199706438
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 5436271482369343428
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -7012944710882136500
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 9168377533372277863
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -6277561054314665564
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -4360759855998426961
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 7785989671102948205
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 1871824708774495456
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 1702736276445452099
+

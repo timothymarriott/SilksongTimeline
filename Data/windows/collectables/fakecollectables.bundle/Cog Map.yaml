@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 7071363545568065834
+  m_Name: Cog Map
+  uiMsgName: 
+    Sheet: Inspect
+    Key: COG_MAP_GET_MSG
+  uiMsgNameAlt: 
+    Sheet: 
+    Key: 
+  icon: 
+    m_FileID: 2
+    m_PathID: -3321278855913773664
+  setItemUpdated: 
+    m_FileID: 0
+    m_PathID: 0
+  showItemGetEffects: 1
+  showUpgradeIcon: 0
+  linkedPDBool: HasCogMap
+  linkedPDInt: 
+  setPlayerDataBools: 
+    Array: 
+  setPlayerDataInts: 
+    Array: 
+  isMap: 1
+  isToolPouch: 0

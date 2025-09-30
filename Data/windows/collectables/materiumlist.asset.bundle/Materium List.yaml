@@ -1,0 +1,183 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 953617745127523404
+  m_Name: Materium List
+  list: 
+    Array: 
+      - data: 
+          m_FileID: 2
+          m_PathID: -7258593303403277636
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 12415901438864309
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 1994241093204168934
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -7067992579513217167
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 6578706435898709387
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 1249401324454263581
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -5794876752195256855
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -1144375099607417126
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -446865104043074063
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -4614497492578498061
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -1271412566518407210
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -3314518881967053794
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -9095747509002295576
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 631007289999821102
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -1606763419095745873
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 5178598689904528818
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -7252480761072035098
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 4233688762563216758
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -2906299807001139818
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -6007188736963222292
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -354840907419736337
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -7433929693650652945
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 3237434656894729867
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -5242717379046973085
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -894299187491023792
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 8545693142440900348
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 1564041798173621968
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -7298878746367383382
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -1635311779569068279
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 1995920875361733936
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 3714969851908173207
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 7593126430130693187
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -8264824388179506749
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -1756821899214198717
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -4255364159692318824
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -2075224420342781631
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -6000207414419260072
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -3444061964335921212
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 6751863678826698001
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 810707006985379869
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -5818074637603071769
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -852041759604489548
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -1050591593306235397
+

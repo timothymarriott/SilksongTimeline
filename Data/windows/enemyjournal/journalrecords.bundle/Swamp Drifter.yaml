@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Swamp Drifter
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: 9068888441199296556
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: -6222037803937662405
+  displayName: 
+    Sheet: Journal
+    Key: NAME_SWAMP_DRIFTER
+  description: 
+    Sheet: Journal
+    Key: DESC_SWAMP_DRIFTER
+  notes: 
+    Sheet: Journal
+    Key: NOTE_SWAMP_DRIFTER
+  killsRequired: 25
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 

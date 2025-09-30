@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Mite Heavy
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: -5346801542500306815
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: -3782967203049322584
+  displayName: 
+    Sheet: Journal
+    Key: NAME_MITE_HEAVY
+  description: 
+    Sheet: Journal
+    Key: DESC_MITE_HEAVY
+  notes: 
+    Sheet: Journal
+    Key: NOTE_MITE_HEAVY
+  killsRequired: 20
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 

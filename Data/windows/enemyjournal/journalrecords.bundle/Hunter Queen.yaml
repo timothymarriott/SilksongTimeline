@@ -1,0 +1,47 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Hunter Queen
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: -1030893663469751242
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: 2865057888643910143
+  displayName: 
+    Sheet: Journal
+    Key: NAME_HUNTER_QUEEN
+  description: 
+    Sheet: Journal
+    Key: DESC_HUNTER_QUEEN
+  notes: 
+    Sheet: Journal
+    Key: NOTE_HUNTER_QUEEN
+  killsRequired: 1
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 
+      - data: 
+          m_FileID: 0
+          m_PathID: -3479284705591818731
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -1839934992990187313
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 2742117080763607036
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 8105427011132757851
+

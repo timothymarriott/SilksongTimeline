@@ -1,0 +1,22 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 1949497246793604509
+  m_Name: Witch Poison
+  Options: 
+    UseNailDamage: 1
+    NailDamageMultiplier: 0.4
+    HitDamage: 0
+    DamageType: 1
+    StartDelay: 0
+    HitCount: 3
+    HitDelay: 0.7
+    MagnitudeMult: 0
+    HitsGiveSilk: 0
+    SlashEffectOverrides: 
+      Array: 
+    IgnoreBlock: 0

@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Song Automaton Fly Spike
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: -7837890132176903546
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: -1478185339448566839
+  displayName: 
+    Sheet: Journal
+    Key: NAME_SONG_AUTOMATON_FLY_SPIKE
+  description: 
+    Sheet: Journal
+    Key: DESC_SONG_AUTOMATON_FLY_SPIKE
+  notes: 
+    Sheet: Journal
+    Key: NOTE_SONG_AUTOMATON_FLY_SPIKE
+  killsRequired: 10
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 

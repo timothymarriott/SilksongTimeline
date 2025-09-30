@@ -1,0 +1,60 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -8502069571559755432
+  m_Name: Unthreaded Coral Death Effect Grey
+  blood: 
+    Array: 
+      - data: 
+          Position: 
+            x: 0
+            y: 0
+            z: 0
+          MinCount: 8
+          MaxCount: 12
+          MinSpeed: 5
+          MaxSpeed: 10
+          AngleMin: 0
+          AngleMax: 360
+          SizeMultiplier: 0
+
+  spawnEffectPrefabs: 
+    Array: 
+      - data: 
+          m_FileID: 0
+          m_PathID: -5781894653606762302
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -3375459217391398860
+
+  spawnFlings: 
+    Array: 
+  deathSounds: 
+    Array: 
+      - data: 
+          Clip: 
+            m_FileID: 10
+            m_PathID: -2261244871164210497
+          PitchMin: 0.75
+          PitchMax: 1.25
+          Volume: 1
+          vibrationDataAsset: 
+            m_FileID: 0
+            m_PathID: 0
+
+      - data: 
+          Clip: 
+            m_FileID: 5
+            m_PathID: -6407516143982035050
+          PitchMin: 0.75
+          PitchMax: 1.25
+          Volume: 1
+          vibrationDataAsset: 
+            m_FileID: 0
+            m_PathID: 0
+

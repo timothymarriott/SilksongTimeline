@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 5601036679496862171
+  m_Name: Pilgrims Rest Stock
+  shopItems: 
+    Array: 
+      - data: 
+          m_FileID: 0
+          m_PathID: -1670512531263358149
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -7740859120532571946
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 1636531835520807009
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 1582934022419885537
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -3144613057449697382
+

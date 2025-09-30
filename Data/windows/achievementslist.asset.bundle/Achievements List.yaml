@@ -1,0 +1,375 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -8248243478115558945
+  m_Name: Achievements List
+  achievements: 
+    Array: 
+      - data: 
+          PlatformKey: FIRST_TOOL
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: 7558284626785997544
+
+      - data: 
+          PlatformKey: ALL_TOOLS
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: -3396554797015810310
+
+      - data: 
+          PlatformKey: FIRST_SILK_SKILL
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: -2975006344133162502
+
+      - data: 
+          PlatformKey: ALL_SILK_SKILLS
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: -1912713873116087607
+
+      - data: 
+          PlatformKey: FIRST_CREST
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: 937108027292397735
+
+      - data: 
+          PlatformKey: ALL_CRESTS
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: 7798542936912985790
+
+      - data: 
+          PlatformKey: FIRST_MASK
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: -4062509476935745314
+
+      - data: 
+          PlatformKey: ALL_MASKS
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: -1635806416447895828
+
+      - data: 
+          PlatformKey: FIRST_SILK_SPOOL
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: 7137003636749488354
+
+      - data: 
+          PlatformKey: ALL_SILK_SPOOLS
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: -2040810742505292002
+
+      - data: 
+          PlatformKey: ALL_SILK_HEARTS
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: -7306475950622537077
+
+      - data: 
+          PlatformKey: ALL_MAPS
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: 4170619560104195637
+
+      - data: 
+          PlatformKey: BELLWAYS_FULL
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: -6613892325324466418
+
+      - data: 
+          PlatformKey: BELLWAY_MELODY
+          Type: 1
+          Icon: 
+            m_FileID: 2
+            m_PathID: -3561070108665091803
+
+      - data: 
+          PlatformKey: TUBES_FULL
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: -7277640611729858664
+
+      - data: 
+          PlatformKey: JOURNAL_HALF
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: 443156625826531087
+
+      - data: 
+          PlatformKey: JOURNAL_FULL
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: 8868964490552073702
+
+      - data: 
+          PlatformKey: FLEAS_HALF
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: -2129720509319733180
+
+      - data: 
+          PlatformKey: FLEAS_ALL
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: -3161187849748819878
+
+      - data: 
+          PlatformKey: DEFEATED_BELLBEAST
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: -4303354392862772908
+
+      - data: 
+          PlatformKey: DEFEATED_LACE_1
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: 2139589325904764606
+
+      - data: 
+          PlatformKey: DEFEATED_SONG_GOLEM
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: -1422993239527291464
+
+      - data: 
+          PlatformKey: DEFEATED_WIDOW
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: 2593525280221714878
+
+      - data: 
+          PlatformKey: DEFEATED_LAST_JUDGE_1
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: 982336962799074516
+
+      - data: 
+          PlatformKey: DEFEATED_COGWORK_DANCERS
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: -1669853516759889284
+
+      - data: 
+          PlatformKey: DEFEATED_TROBBIO
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: 8631466832943049150
+
+      - data: 
+          PlatformKey: DEFEATED_LACE_2
+          Type: 1
+          Icon: 
+            m_FileID: 2
+            m_PathID: -7803352321907961165
+
+      - data: 
+          PlatformKey: DEFEATED_PHANTOM_1
+          Type: 1
+          Icon: 
+            m_FileID: 2
+            m_PathID: 2054350769737046690
+
+      - data: 
+          PlatformKey: DEFEATED_FIRST_SINNER
+          Type: 1
+          Icon: 
+            m_FileID: 2
+            m_PathID: 3424852233864398656
+
+      - data: 
+          PlatformKey: DEFEATED_CORAL_KING
+          Type: 1
+          Icon: 
+            m_FileID: 2
+            m_PathID: -5888733272501288513
+
+      - data: 
+          PlatformKey: DEFEATED_FLOWER_QUEEN
+          Type: 1
+          Icon: 
+            m_FileID: 2
+            m_PathID: -2888577387227230801
+
+      - data: 
+          PlatformKey: DEFEATED_HUNTER_QUEEN
+          Type: 1
+          Icon: 
+            m_FileID: 2
+            m_PathID: -5714702756623847841
+
+      - data: 
+          PlatformKey: DEFEATED_GREEN_PRINCE
+          Type: 1
+          Icon: 
+            m_FileID: 2
+            m_PathID: -4512751377067883252
+
+      - data: 
+          PlatformKey: FIRST_WISH
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: 765201098796957435
+
+      - data: 
+          PlatformKey: GOURMAND_WISH
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: 4987253991660309269
+
+      - data: 
+          PlatformKey: SHAKRA_FINAL_QUEST
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: -8526950829914872746
+
+      - data: 
+          PlatformKey: GARMOND_FINAL_QUEST
+          Type: 1
+          Icon: 
+            m_FileID: 2
+            m_PathID: 5148973363808094615
+
+      - data: 
+          PlatformKey: PINSTRESS_WISH
+          Type: 1
+          Icon: 
+            m_FileID: 2
+            m_PathID: 7071768115979798860
+
+      - data: 
+          PlatformKey: EVA_FINAL_QUEST
+          Type: 1
+          Icon: 
+            m_FileID: 2
+            m_PathID: -8216412425827709412
+
+      - data: 
+          PlatformKey: BELLHOME
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: 6429205259452131980
+
+      - data: 
+          PlatformKey: CITADEL_SONG
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: -598331240177833666
+
+      - data: 
+          PlatformKey: WHITE_FLOWER_GAINED
+          Type: 1
+          Icon: 
+            m_FileID: 2
+            m_PathID: -3711988505011816912
+
+      - data: 
+          PlatformKey: ENDING_A
+          Type: 1
+          Icon: 
+            m_FileID: 2
+            m_PathID: 7585611150659161255
+
+      - data: 
+          PlatformKey: ENDING_C
+          Type: 1
+          Icon: 
+            m_FileID: 2
+            m_PathID: -6034425645157509657
+
+      - data: 
+          PlatformKey: ENDING_D
+          Type: 1
+          Icon: 
+            m_FileID: 2
+            m_PathID: -5963098593138138150
+
+      - data: 
+          PlatformKey: ENDING_E
+          Type: 1
+          Icon: 
+            m_FileID: 2
+            m_PathID: 3357074637474465141
+
+      - data: 
+          PlatformKey: HERALD_WISH
+          Type: 1
+          Icon: 
+            m_FileID: 2
+            m_PathID: 4511204958101766991
+
+      - data: 
+          PlatformKey: COMPLETION
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: 7403056343987927759
+
+      - data: 
+          PlatformKey: SPEEDRUN_1
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: 2090524583056596769
+
+      - data: 
+          PlatformKey: SPEED_COMPLETION
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: 4109906909454435435
+
+      - data: 
+          PlatformKey: STEEL_SOUL
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: -4217996904329905587
+
+      - data: 
+          PlatformKey: STEEL_SOUL_FULL
+          Type: 0
+          Icon: 
+            m_FileID: 2
+            m_PathID: -2340054821884666827
+

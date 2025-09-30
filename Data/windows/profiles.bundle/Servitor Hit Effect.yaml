@@ -1,0 +1,145 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 4306469816846104278
+  m_Name: Servitor Hit Effect
+  FullEffects: 
+    Blood: 
+      Array: 
+    SpawnEffectPrefabs: 
+      Array: 
+        - data: 
+            m_FileID: 0
+            m_PathID: 7621607663489132735
+
+        - data: 
+            m_FileID: 0
+            m_PathID: 5978760130144942489
+
+    SpawnFlings: 
+      Array: 
+    DamageSounds: 
+      Array: 
+        - data: 
+            Clip: 
+              m_FileID: 20
+              m_PathID: -7069243680353244198
+            PitchMin: 0.75
+            PitchMax: 1.25
+            Volume: 1
+            vibrationDataAsset: 
+              m_FileID: 0
+              m_PathID: 0
+
+        - data: 
+            Clip: 
+              m_FileID: 20
+              m_PathID: 3450991718080844778
+            PitchMin: 0.75
+            PitchMax: 1.25
+            Volume: 1
+            vibrationDataAsset: 
+              m_FileID: 0
+              m_PathID: 0
+
+        - data: 
+            Clip: 
+              m_FileID: 20
+              m_PathID: -6798202026236777566
+            PitchMin: 0.75
+            PitchMax: 1.25
+            Volume: 1
+            vibrationDataAsset: 
+              m_FileID: 0
+              m_PathID: 0
+
+        - data: 
+            Clip: 
+              m_FileID: 20
+              m_PathID: -4203970381017693899
+            PitchMin: 0.75
+            PitchMax: 1.25
+            Volume: 1
+            vibrationDataAsset: 
+              m_FileID: 0
+              m_PathID: 0
+
+    Vibrations: 
+      Array: 
+        - data: 
+            m_FileID: 4
+            m_PathID: 5386907511651289864
+
+  MinimalEffects: 
+    Blood: 
+      Array: 
+    SpawnEffectPrefabs: 
+      Array: 
+        - data: 
+            m_FileID: 0
+            m_PathID: 7621607663489132735
+
+        - data: 
+            m_FileID: 0
+            m_PathID: 5978760130144942489
+
+    SpawnFlings: 
+      Array: 
+    DamageSounds: 
+      Array: 
+        - data: 
+            Clip: 
+              m_FileID: 5
+              m_PathID: -6407516143982035050
+            PitchMin: 0.75
+            PitchMax: 1.25
+            Volume: 1
+            vibrationDataAsset: 
+              m_FileID: 0
+              m_PathID: 0
+
+    Vibrations: 
+      Array: 
+        - data: 
+            m_FileID: 4
+            m_PathID: 5386907511651289864
+
+  LagHitEffects: 
+    Blood: 
+      Array: 
+    SpawnEffectPrefabs: 
+      Array: 
+    SpawnFlings: 
+      Array: 
+    DamageSounds: 
+      Array: 
+        - data: 
+            Clip: 
+              m_FileID: 5
+              m_PathID: -6407516143982035050
+            PitchMin: 0.75
+            PitchMax: 1.25
+            Volume: 1
+            vibrationDataAsset: 
+              m_FileID: 0
+              m_PathID: 0
+
+    Vibrations: 
+      Array: 
+        - data: 
+            m_FileID: 4
+            m_PathID: 5386907511651289864
+
+  doHitFlash: 1
+  overrideHitFlashColor: 0
+  hitFlashColor: 
+    r: 0
+    g: 0
+    b: 0
+    a: 0
+  conditionalAlts: 
+    Array: 

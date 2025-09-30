@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 157401304215871946
+  m_Name: Steel Sentinel
+  displayName: 
+    Sheet: Quests
+    Key: TYPE_STEELSENTINEL_TITLE
+  icon: 
+    m_FileID: 2
+    m_PathID: 1834939116970745951
+  canCompleteIcon: 
+    m_FileID: 0
+    m_PathID: 0
+  textColor: 
+    r: 0.75
+    g: 0.75
+    b: 0.75
+    a: 1
+  largeIcon: 
+    m_FileID: 3
+    m_PathID: 8272737619402632006
+  largeIconGlow: 
+    m_FileID: 3
+    m_PathID: 7305217519338695612
+  isDonateType: 0
+  removeQuestFromListOnComplete: 

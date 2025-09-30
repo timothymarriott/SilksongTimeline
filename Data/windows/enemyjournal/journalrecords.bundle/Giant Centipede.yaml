@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Giant Centipede
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: 8728249229323333762
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: -684385782534326949
+  displayName: 
+    Sheet: Journal
+    Key: NAME_GIANT_CENTIPEDE
+  description: 
+    Sheet: Journal
+    Key: DESC_GIANT_CENTIPEDE
+  notes: 
+    Sheet: Journal
+    Key: NOTE_GIANT_CENTIPEDE
+  killsRequired: 1
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 

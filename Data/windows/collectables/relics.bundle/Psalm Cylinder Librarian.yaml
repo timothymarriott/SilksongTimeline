@@ -1,0 +1,28 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 1473277055282859107
+  m_Name: Psalm Cylinder Librarian
+  description: 
+    Sheet: UI
+    Key: RELIC_PSALM_CYLINDER_LIBRARY_DESC
+  gramaphoneClipRef: 
+    m_AssetGUID: 40671f5f2a5f02149b2e982acb9361ff
+    m_SubObjectName: 
+    m_SubObjectType: 
+  needolinClipRef: 
+    m_AssetGUID: 
+    m_SubObjectName: 
+    m_SubObjectType: 
+  mixerOverride: 
+    m_FileID: 0
+    m_PathID: 0
+  playSyncedAudioSource: 0
+  playEventRegister: 
+  eventConditionItem: 
+    m_FileID: 0
+    m_PathID: 0

@@ -1,0 +1,36 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -8048972145889296827
+  m_Name: Enemy Morsel Seared
+  displayName: 
+    Sheet: UI
+    Key: INV_NAME_MORSEL_SEARED
+  description: 
+    Sheet: UI
+    Key: INV_DESC_MORSEL_SEARED
+  icon: 
+    m_FileID: 4
+    m_PathID: -6834578630681301423
+  itemQuest: 
+    m_FileID: 0
+    m_PathID: 0
+  itemQuests: 
+    Array: 
+      - data: 
+          m_FileID: 3
+          m_PathID: -262641460891286645
+
+      - data: 
+          m_FileID: 3
+          m_PathID: -6599941173196582075
+
+  playerDataCondition: 
+    TestGroups: 
+      Array: 
+  collectedByDefault: 0
+  requiredType: 1

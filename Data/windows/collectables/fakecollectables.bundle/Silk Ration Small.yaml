@@ -1,0 +1,28 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 6418453904804836318
+  m_Name: Silk Ration Small
+  uiMsgName: 
+    Sheet: 
+    Key: 
+  uiMsgNameAlt: 
+    Sheet: 
+    Key: 
+  icon: 
+    m_FileID: 2
+    m_PathID: 4398191103755561814
+  setItemUpdated: 
+    m_FileID: 0
+    m_PathID: 0
+  showItemGetEffects: 1
+  showUpgradeIcon: 0
+  prefab: 
+    m_FileID: 0
+    m_PathID: 2562917906675211786
+  spawnPrefab: 1
+  canPreSpawn: 1

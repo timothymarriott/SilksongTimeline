@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Coral Flyer Throw
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: 3279204164689952846
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: 2410769041544309260
+  displayName: 
+    Sheet: Journal
+    Key: NAME_CORAL_FLYER_THROW
+  description: 
+    Sheet: Journal
+    Key: DESC_CORAL_FLYER_THROW
+  notes: 
+    Sheet: Journal
+    Key: NOTE_CORAL_FLYER_THROW
+  killsRequired: 12
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 

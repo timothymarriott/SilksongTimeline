@@ -1,0 +1,464 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 5437228864197494751
+  m_Name: Quill
+  popupIconScale: 1
+  useResponses: 
+    Array: 
+  useResponseTextOverride: 
+    Sheet: 
+    Key: 
+  preventUseChaining: 0
+  useSounds: 
+    Clips: 
+      Array: 
+    PitchMin: 0
+    PitchMax: 0
+    Volume: 0
+    vibrations: 
+      Array: 
+  instantUseSounds: 
+    Clips: 
+      Array: 
+    PitchMin: 0
+    PitchMax: 0
+    Volume: 0
+    vibrations: 
+      Array: 
+  alwaysPlayInstantUse: 0
+  skipBenchUseEffect: 0
+  extraUseEffect: 
+    m_FileID: 0
+    m_PathID: 0
+  customInventoryDisplay: 
+    m_FileID: 0
+    m_PathID: 0
+  extraDescriptionSection: 
+    m_FileID: 0
+    m_PathID: 0
+  resetIsSeen: 0
+  isVisibleWithBareInventory: 0
+  isHidden: 0
+  hideInShopCounters: 0
+  useQuestForCap: 
+    m_FileID: 0
+    m_PathID: 0
+  customMaxAmount: 0
+  storyEvent: -1
+  overridesCollected: 1
+  states: 
+    Array: 
+      - data: 
+          DisplayName: 
+            Sheet: UI
+            Key: INV_NAME_QUILL
+          Description: 
+            Sheet: UI
+            Key: INV_DESC_QUILL
+          DescriptionExtra: 
+            Sheet: 
+            Key: 
+          Icon: 
+            m_FileID: 4
+            m_PathID: -4198706766168939663
+          Test: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: hasQuill
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+                        - data: 
+                            Type: 0
+                            FieldName: HasAnyMap
+                            BoolValue: 0
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          HideAppends: 0
+          DisplayButtonPrompt: 0
+          ButtonPromptData: 
+            Array: 
+
+      - data: 
+          DisplayName: 
+            Sheet: UI
+            Key: INV_NAME_QUILL
+          Description: 
+            Sheet: UI
+            Key: INV_DESC_QUILL
+          DescriptionExtra: 
+            Sheet: 
+            Key: 
+          Icon: 
+            m_FileID: 3
+            m_PathID: 4108414166424634751
+          Test: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: hasQuill
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+                        - data: 
+                            Type: 0
+                            FieldName: HasAnyMap
+                            BoolValue: 0
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+                        - data: 
+                            Type: 1
+                            FieldName: QuillState
+                            BoolValue: 0
+                            NumType: 0
+                            IntValue: 2
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          HideAppends: 0
+          DisplayButtonPrompt: 0
+          ButtonPromptData: 
+            Array: 
+
+      - data: 
+          DisplayName: 
+            Sheet: UI
+            Key: INV_NAME_QUILL
+          Description: 
+            Sheet: UI
+            Key: INV_DESC_QUILL
+          DescriptionExtra: 
+            Sheet: 
+            Key: 
+          Icon: 
+            m_FileID: 3
+            m_PathID: 8880199673931997888
+          Test: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: hasQuill
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+                        - data: 
+                            Type: 0
+                            FieldName: HasAnyMap
+                            BoolValue: 0
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+                        - data: 
+                            Type: 1
+                            FieldName: QuillState
+                            BoolValue: 0
+                            NumType: 0
+                            IntValue: 3
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          HideAppends: 0
+          DisplayButtonPrompt: 0
+          ButtonPromptData: 
+            Array: 
+
+      - data: 
+          DisplayName: 
+            Sheet: UI
+            Key: INV_NAME_MAP
+          Description: 
+            Sheet: UI
+            Key: INV_DESC_MAP
+          DescriptionExtra: 
+            Sheet: 
+            Key: 
+          Icon: 
+            m_FileID: 4
+            m_PathID: 4169971578133355642
+          Test: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: hasQuill
+                            BoolValue: 0
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+                        - data: 
+                            Type: 0
+                            FieldName: HasAnyMap
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          HideAppends: 0
+          DisplayButtonPrompt: 1
+          ButtonPromptData: 
+            Array: 
+              - data: 
+                  Action: 6
+                  IsMenuButton: 0
+                  UseText: 
+                    Sheet: Prompts
+                    Key: BUTTON_DESC_HOLD
+                  ResponseText: 
+                    Sheet: Prompts
+                    Key: PROMPT_QUICKMAP
+                  ConditionText: 
+                    Sheet: 
+                    Key: 
+
+
+      - data: 
+          DisplayName: 
+            Sheet: UI
+            Key: INV_NAME_MAPANDQUILL
+          Description: 
+            Sheet: UI
+            Key: INV_DESC_MAPANDQUILL
+          DescriptionExtra: 
+            Sheet: 
+            Key: 
+          Icon: 
+            m_FileID: 4
+            m_PathID: 6909953214973031103
+          Test: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: hasQuill
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+                        - data: 
+                            Type: 0
+                            FieldName: HasAnyMap
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          HideAppends: 0
+          DisplayButtonPrompt: 1
+          ButtonPromptData: 
+            Array: 
+              - data: 
+                  Action: 6
+                  IsMenuButton: 0
+                  UseText: 
+                    Sheet: Prompts
+                    Key: BUTTON_DESC_HOLD
+                  ResponseText: 
+                    Sheet: Prompts
+                    Key: PROMPT_QUICKMAP
+                  ConditionText: 
+                    Sheet: 
+                    Key: 
+
+
+      - data: 
+          DisplayName: 
+            Sheet: UI
+            Key: INV_NAME_MAPANDQUILL
+          Description: 
+            Sheet: UI
+            Key: INV_DESC_MAPANDQUILL
+          DescriptionExtra: 
+            Sheet: 
+            Key: 
+          Icon: 
+            m_FileID: 3
+            m_PathID: 4571738279123936064
+          Test: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: hasQuill
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+                        - data: 
+                            Type: 0
+                            FieldName: HasAnyMap
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+                        - data: 
+                            Type: 1
+                            FieldName: QuillState
+                            BoolValue: 0
+                            NumType: 0
+                            IntValue: 2
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          HideAppends: 0
+          DisplayButtonPrompt: 1
+          ButtonPromptData: 
+            Array: 
+              - data: 
+                  Action: 6
+                  IsMenuButton: 0
+                  UseText: 
+                    Sheet: Prompts
+                    Key: BUTTON_DESC_HOLD
+                  ResponseText: 
+                    Sheet: Prompts
+                    Key: PROMPT_QUICKMAP
+                  ConditionText: 
+                    Sheet: 
+                    Key: 
+
+
+      - data: 
+          DisplayName: 
+            Sheet: UI
+            Key: INV_NAME_MAPANDQUILL
+          Description: 
+            Sheet: UI
+            Key: INV_DESC_MAPANDQUILL
+          DescriptionExtra: 
+            Sheet: 
+            Key: 
+          Icon: 
+            m_FileID: 3
+            m_PathID: 7587001148210200948
+          Test: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: hasQuill
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+                        - data: 
+                            Type: 0
+                            FieldName: HasAnyMap
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+                        - data: 
+                            Type: 1
+                            FieldName: QuillState
+                            BoolValue: 0
+                            NumType: 0
+                            IntValue: 3
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          HideAppends: 0
+          DisplayButtonPrompt: 1
+          ButtonPromptData: 
+            Array: 
+              - data: 
+                  Action: 6
+                  IsMenuButton: 0
+                  UseText: 
+                    Sheet: Prompts
+                    Key: BUTTON_DESC_HOLD
+                  ResponseText: 
+                    Sheet: Prompts
+                    Key: PROMPT_QUICKMAP
+                  ConditionText: 
+                    Sheet: 
+                    Key: 
+
+
+  appends: 
+    Array: 

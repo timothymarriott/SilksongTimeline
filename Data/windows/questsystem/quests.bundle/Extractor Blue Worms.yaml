@@ -1,0 +1,147 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -1900563213967933156
+  m_Name: Extractor Blue Worms
+  displayName: 
+    Sheet: Quests
+    Key: QUEST_EXTRACTOR_B2_NAME
+  location: 
+    Sheet: Quests
+    Key: QUEST_EXTRACTOR_LOC
+  targetCount: 0
+  targetCounter: 
+    m_FileID: 0
+    m_PathID: 0
+  targets: 
+    Array: 
+      - data: 
+          Counter: 
+            m_FileID: 6
+            m_PathID: -6276358324762089440
+          Count: 10
+          AltTest: 
+            TestGroups: 
+              Array: 
+          AltSprite: 
+            m_FileID: 0
+            m_PathID: 0
+          ItemName: 
+            Sheet: 
+            Key: 
+          HideInCount: 0
+
+      - data: 
+          Counter: 
+            m_FileID: 2
+            m_PathID: 4955867761579597376
+          Count: 1
+          AltTest: 
+            TestGroups: 
+              Array: 
+          AltSprite: 
+            m_FileID: 0
+            m_PathID: 0
+          ItemName: 
+            Sheet: 
+            Key: 
+          HideInCount: 1
+
+  consumeTargetIfApplicable: 1
+  getTargetCondition: 
+    TestGroups: 
+      Array: 
+  canTurnInAtBoard: 0
+  giveNameOverride: 
+    Sheet: 
+    Key: 
+  invItemAppendDesc: 
+    Sheet: 
+    Key: 
+  customPickupDisplay: 
+    Name: 
+      Sheet: Tools
+      Key: EXTRACTOR_NAME_PICKUP_BLUEBLOOD
+    Icon: 
+      m_FileID: 10
+      m_PathID: 3297604502792742073
+    IconScale: 1
+  rewardItem: 
+    m_FileID: 6
+    m_PathID: -8102018762237706162
+  rewardCount: 1
+  rewardIcon: 
+    m_FileID: 0
+    m_PathID: 0
+  rewardIconType: 0
+  awardAchievementOnComplete: 
+  inventoryDescription: 
+    Sheet: Quests
+    Key: QUEST_EXTRACTOR_B2_DESC_INV
+  descAppendItemList: 0
+  descAppendBehaviour: 0
+  descAppendFormat: 1
+  inventoryCompletableDescription: 
+    Sheet: Quests
+    Key: QUEST_EXTRACTOR_B2_DESC_READY
+  inventoryCompletedDescription: 
+    Sheet: 
+    Key: 
+  descCounterType: 2
+  customDescPrefab: 
+    m_FileID: 0
+    m_PathID: 0
+  progressBarTint: 
+    r: 0.3254902
+    g: 0.6117647
+    b: 0.9450981
+    a: 1
+  listCounterType: 1
+  hideMax: 0
+  hideCountersWhenCompletable: 0
+  counterIconOverride: 
+    m_FileID: 0
+    m_PathID: 0
+  counterIconScale: 1
+  counterIconPadding: 
+    x: 0
+    y: 0
+  overrideFontSize: 
+    IsEnabled: 0
+    Value: 0
+  overrideParagraphSpacing: 
+    IsEnabled: 0
+    Value: 0
+  overrideParagraphSpacingShort: 
+    IsEnabled: 0
+    Value: 0
+  hideDescCounterForLangs: 
+    Array: 
+  wallDescription: 
+    Sheet: 
+    Key: 
+  playerDataTest: 
+    TestGroups: 
+      Array: 
+  requiredCompleteQuests: 
+    Array: 
+  requiredUnlockedTools: 
+    Array: 
+  requiredCompleteTotalGroups: 
+    Array: 
+  previousQuestStep: 
+    m_FileID: 0
+    m_PathID: 0
+  markCompleted: 
+    Array: 
+  cancelIfIncomplete: 
+    Array: 
+  hideIfComplete: 
+    Array: 
+  questType: 
+    m_FileID: 3
+    m_PathID: -4228645480887968677

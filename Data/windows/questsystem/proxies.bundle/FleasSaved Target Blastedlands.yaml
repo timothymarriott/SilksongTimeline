@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -8897747246068161543
+  m_Name: FleasSaved Target Blastedlands
+  questCounterSprite: 
+    m_FileID: 0
+    m_PathID: 0
+  pdBools: 
+    Array: 
+      - data: 
+          BoolName: SavedFlea_Bone_East_09b
+          AltSprite: 
+            m_FileID: 0
+            m_PathID: 0
+
+      - data: 
+          BoolName: SavedFlea_Bone_East_14
+          AltSprite: 
+            m_FileID: 0
+            m_PathID: 0
+
+  orderListPd: 
+  pdFieldTemplate: 
+  getAppendsSceneName: 0
+  linkedAchievementHalf: 
+  linkedAchievementFull: 

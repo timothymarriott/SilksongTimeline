@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Pilgrim Staff Understore
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: -1419096010453420281
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: 1743933723407218635
+  displayName: 
+    Sheet: Journal
+    Key: NAME_PILGRIM_STAFF_UNDERSTORE
+  description: 
+    Sheet: Journal
+    Key: DESC_PILGRIM_STAFF_UNDERSTORE
+  notes: 
+    Sheet: Journal
+    Key: NOTE_PILGRIM_STAFF_UNDERSTORE
+  killsRequired: 10
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 

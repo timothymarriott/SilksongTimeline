@@ -1,0 +1,12 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 4262344806841685141
+  m_Name: Wanderer
+  jumpSteps: 8
+  jumpedSteps: -20
+  hideSlashOnBounceCancel: 0

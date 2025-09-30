@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Crypt Worm
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: -3369771171128617481
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: 6907041216785974063
+  displayName: 
+    Sheet: Journal
+    Key: NAME_CRYPT_WORM
+  description: 
+    Sheet: Journal
+    Key: DESC_CRYPT_WORM
+  notes: 
+    Sheet: Journal
+    Key: NOTE_CRYPT_WORM
+  killsRequired: 25
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 

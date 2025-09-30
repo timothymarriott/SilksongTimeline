@@ -1,0 +1,67 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Clover Dancer
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: -3950709000605728983
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: -8956091380472281744
+  displayName: 
+    Sheet: Journal
+    Key: NAME_CLOVER_DANCER
+  description: 
+    Sheet: Journal
+    Key: DESC_CLOVER_DANCER
+  notes: 
+    Sheet: Journal
+    Key: NOTE_CLOVER_DANCER
+  killsRequired: 1
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 
+      - data: 
+          m_FileID: 0
+          m_PathID: 6060345279116905690
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 1102699071550009913
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -1089690828756161248
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -4312486724301789540
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 8576374405141120052
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 8805510467357903329
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -4986951436569757754
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -4994935138990332720
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 1544891913910796039
+

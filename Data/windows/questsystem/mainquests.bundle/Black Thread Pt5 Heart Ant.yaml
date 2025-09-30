@@ -1,0 +1,42 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 5475444304905604724
+  m_Name: Black Thread Pt5 Heart Ant
+  displayName: 
+    Sheet: Quests
+    Key: SQ_BLACKTHREAD_5_ANT_NAME
+  location: 
+    Sheet: Quests
+    Key: SQ_BLACKTHREAD_5_ANT_LOC
+  typeDisplayName: 
+    Sheet: Quests
+    Key: SQ_TYPE_BLACKTHREAD_5
+  typeIcon: 
+    m_FileID: 2
+    m_PathID: 5759443346212589651
+  typeIconGlow: 
+    m_FileID: 2
+    m_PathID: -4733622394551767936
+  inventoryDescription: 
+    Sheet: Quests
+    Key: SQ_BLACKTHREAD_5_ANT_DESC
+  inventoryCompletableDescription: 
+    Sheet: Quests
+    Key: SQ_BLACKTHREAD_5_ANT_DESC_END
+  linkedBool: CollectedHeartHunter
+  targetCount: 1
+  targetCounter: 
+    m_FileID: 6
+    m_PathID: -1389618288951871116
+  showQuestUpdated: 1
+  seenBool: 
+  queueAutoSaveOnGet: 0
+  queueSaveGame: 0
+  nextSubQuest: 
+    m_FileID: 0
+    m_PathID: 0

@@ -1,0 +1,28 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -8048972145889296827
+  m_Name: Silk
+  displayName: 
+    Sheet: UI
+    Key: MAT_NAME_SILK
+  description: 
+    Sheet: UI
+    Key: MAT_DESC_SILK
+  icon: 
+    m_FileID: 2
+    m_PathID: -6719346752348862068
+  itemQuest: 
+    m_FileID: 0
+    m_PathID: 0
+  itemQuests: 
+    Array: 
+  playerDataCondition: 
+    TestGroups: 
+      Array: 
+  collectedByDefault: 1
+  requiredType: 1

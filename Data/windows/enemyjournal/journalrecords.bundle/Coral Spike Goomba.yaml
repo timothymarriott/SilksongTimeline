@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Coral Spike Goomba
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: 676112018950244587
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: 1035228810390794756
+  displayName: 
+    Sheet: Journal
+    Key: NAME_CORAL_SPIKE_GOOMBA
+  description: 
+    Sheet: Journal
+    Key: DESC_CORAL_SPIKE_GOOMBA
+  notes: 
+    Sheet: Journal
+    Key: NOTE_CORAL_SPIKE_GOOMBA
+  killsRequired: 15
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 

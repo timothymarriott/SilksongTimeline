@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 8587356690080402380
+  m_Name: Relic Dealer List
+  list: 
+    Array: 
+      - data: 
+          m_FileID: 2
+          m_PathID: 33095629612533023
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -3926435766717947035
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -2426196647049311456
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -7564639911180487477
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 2444511911621093949
+

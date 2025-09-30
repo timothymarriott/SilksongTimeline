@@ -1,0 +1,101 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 3040521673367057301
+  m_Name: Rosary_Set_Large
+  popupIconScale: 1
+  useResponses: 
+    Array: 
+      - data: 
+          UseType: 1
+          Amount: 220
+          AmountRange: 
+            Start: 0
+            End: 0
+          Description: 
+            Sheet: UI
+            Key: INV_DESC_COIN_SET_USE
+
+  useResponseTextOverride: 
+    Sheet: 
+    Key: 
+  preventUseChaining: 0
+  useSounds: 
+    Clips: 
+      Array: 
+        - data: 
+            m_FileID: 0
+            m_PathID: -731610121537638403
+
+    PitchMin: 1
+    PitchMax: 1
+    Volume: 1
+    vibrations: 
+      Array: 
+  instantUseSounds: 
+    Clips: 
+      Array: 
+        - data: 
+            m_FileID: 0
+            m_PathID: 7399178426845275799
+
+    PitchMin: 0.9
+    PitchMax: 1.1
+    Volume: 1
+    vibrations: 
+      Array: 
+  alwaysPlayInstantUse: 1
+  skipBenchUseEffect: 0
+  extraUseEffect: 
+    m_FileID: 0
+    m_PathID: 0
+  customInventoryDisplay: 
+    m_FileID: 0
+    m_PathID: 0
+  extraDescriptionSection: 
+    m_FileID: 0
+    m_PathID: 0
+  resetIsSeen: 0
+  isVisibleWithBareInventory: 0
+  isHidden: 0
+  hideInShopCounters: 0
+  useQuestForCap: 
+    m_FileID: 0
+    m_PathID: 0
+  customMaxAmount: 0
+  storyEvent: -1
+  displayName: 
+    Sheet: UI
+    Key: INV_NAME_COIN_SET_M2
+  description: 
+    Sheet: UI
+    Key: INV_DESC_COIN_SET_M2
+  icon: 
+    m_FileID: 4
+    m_PathID: 1661289670361259013
+  tinyIcon: 
+    m_FileID: 0
+    m_PathID: 0
+  isAlwaysUnlocked: 0
+  uniqueCollectBool: 
+  setExtraPlayerDataBools: 
+    Array: 
+      - data: 
+          variableName: HasSeenGeo
+          operation: 0
+          value: 1
+
+      - data: 
+          variableName: HasSeenGeoMid
+          operation: 0
+          value: 1
+
+  setExtraPlayerDataInts: 
+    Array: 
+  displayButtonPrompt: 0
+  buttonPromptData: 
+    Array: 

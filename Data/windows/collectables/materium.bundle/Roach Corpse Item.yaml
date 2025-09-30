@@ -1,0 +1,32 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -8048972145889296827
+  m_Name: Roach Corpse Item
+  displayName: 
+    Sheet: UI
+    Key: INV_NAME_ROACH_CORPSE_ITEM
+  description: 
+    Sheet: UI
+    Key: INV_DESC_ROACH_CORPSE_ITEM
+  icon: 
+    m_FileID: 2
+    m_PathID: -5238482207104575415
+  itemQuest: 
+    m_FileID: 0
+    m_PathID: 0
+  itemQuests: 
+    Array: 
+      - data: 
+          m_FileID: 3
+          m_PathID: 808428641016664228
+
+  playerDataCondition: 
+    TestGroups: 
+      Array: 
+  collectedByDefault: 0
+  requiredType: 0

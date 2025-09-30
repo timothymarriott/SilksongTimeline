@@ -1,0 +1,169 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 2087206896070641067
+  m_Name: Black Thread Pt5 Heart
+  displayName: 
+    Sheet: Quests
+    Key: MQ_BLACKTHREAD_5_NAME
+  location: 
+    Sheet: Quests
+    Key: MQ_BLACKTHREAD_5_LOC
+  targetCount: 0
+  targetCounter: 
+    m_FileID: 0
+    m_PathID: 0
+  targets: 
+    Array: 
+  consumeTargetIfApplicable: 1
+  getTargetCondition: 
+    TestGroups: 
+      Array: 
+  canTurnInAtBoard: 1
+  giveNameOverride: 
+    Sheet: 
+    Key: 
+  invItemAppendDesc: 
+    Sheet: 
+    Key: 
+  customPickupDisplay: 
+    Name: 
+      Sheet: 
+      Key: 
+    Icon: 
+      m_FileID: 0
+      m_PathID: 0
+    IconScale: 0
+  rewardItem: 
+    m_FileID: 0
+    m_PathID: 0
+  rewardCount: 1
+  rewardIcon: 
+    m_FileID: 0
+    m_PathID: 0
+  rewardIconType: 0
+  awardAchievementOnComplete: 
+  inventoryDescription: 
+    Sheet: Quests
+    Key: MQ_BLACKTHREAD_5_DESC
+  descAppendItemList: 0
+  descAppendBehaviour: 0
+  descAppendFormat: 1
+  inventoryCompletableDescription: 
+    Sheet: Quests
+    Key: MQ_BLACKTHREAD_5_DESC_END
+  inventoryCompletedDescription: 
+    Sheet: 
+    Key: 
+  descCounterType: 0
+  customDescPrefab: 
+    m_FileID: 0
+    m_PathID: 0
+  progressBarTint: 
+    r: 1
+    g: 1
+    b: 1
+    a: 1
+  listCounterType: 0
+  hideMax: 0
+  hideCountersWhenCompletable: 0
+  counterIconOverride: 
+    m_FileID: 0
+    m_PathID: 0
+  counterIconScale: 1
+  counterIconPadding: 
+    x: 0
+    y: 0
+  overrideFontSize: 
+    IsEnabled: 0
+    Value: 0
+  overrideParagraphSpacing: 
+    IsEnabled: 0
+    Value: 0
+  overrideParagraphSpacingShort: 
+    IsEnabled: 0
+    Value: 0
+  hideDescCounterForLangs: 
+    Array: 
+  wallDescription: 
+    Sheet: 
+    Key: 
+  playerDataTest: 
+    TestGroups: 
+      Array: 
+  requiredCompleteQuests: 
+    Array: 
+  requiredUnlockedTools: 
+    Array: 
+  requiredCompleteTotalGroups: 
+    Array: 
+  previousQuestStep: 
+    m_FileID: 0
+    m_PathID: -2509225542628667135
+  markCompleted: 
+    Array: 
+  cancelIfIncomplete: 
+    Array: 
+  hideIfComplete: 
+    Array: 
+  typeDisplayName: 
+    Sheet: Quests
+    Key: MQ_TYPE_SEEK
+  typeColor: 
+    r: 0.5960785
+    g: 0.5960785
+    b: 0.5960785
+    a: 1
+  typeIcon: 
+    m_FileID: 0
+    m_PathID: -2208279833525012719
+  typeLargeIcon: 
+    m_FileID: 0
+    m_PathID: 0
+  typeLargeIconGlow: 
+    m_FileID: 0
+    m_PathID: 0
+  subQuests: 
+    Array: 
+      - data: 
+          m_FileID: 0
+          m_PathID: 7529172079185316096
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -2836766934901771915
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 4943017636976426401
+
+  altTargets: 
+    Array: 
+      - data: 
+          Counter: 
+            m_FileID: 6
+            m_PathID: -7224240919695295490
+          Count: 1
+          AltTest: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: CollectedHeartClover
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+
+  subQuestsRequired: 0

@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Wisp
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: -7596467334695339840
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: -6185439845977300751
+  displayName: 
+    Sheet: Journal
+    Key: NAME_WISP
+  description: 
+    Sheet: Journal
+    Key: DESC_WISP
+  notes: 
+    Sheet: Journal
+    Key: NOTE_WISP
+  killsRequired: 15
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 

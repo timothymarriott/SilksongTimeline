@@ -1,0 +1,23 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 2186179908726277909
+  m_Name: Basic Jitter
+  config: 
+    Frequency: 30
+    AmountMin: 
+      x: 0.1
+      y: 0.1
+      z: 0
+    AmountMax: 
+      x: 0.1
+      y: 0.1
+      z: 0
+    UseCameraRenderHooks: 1
+    Delay: 
+      Start: 0
+      End: 0

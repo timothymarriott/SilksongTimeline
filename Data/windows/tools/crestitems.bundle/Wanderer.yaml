@@ -1,0 +1,165 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -7729349732381064292
+  m_Name: Wanderer
+  displayName: 
+    Sheet: Tools
+    Key: CREST_PILGRIM_NAME
+  description: 
+    Sheet: Tools
+    Key: CREST_PILGRIM_DESC
+  itemNamePrefix: 
+    Sheet: Tools
+    Key: UI_MSG_TITLE_CREST
+  getPromptDesc: 
+    Sheet: Tools
+    Key: CREST_PILGRIM_DESC
+  equipText: 
+    Sheet: Tools
+    Key: UI_MSG_EQUIP_CREST
+  crestSprite: 
+    m_FileID: 2
+    m_PathID: 6624368731853741840
+  crestSilhouette: 
+    m_FileID: 2
+    m_PathID: 7007322315844778157
+  crestGlow: 
+    m_FileID: 2
+    m_PathID: 4296909438825233344
+  isHidden: 0
+  displayPrefab: 
+    m_FileID: 0
+    m_PathID: 0
+  slots: 
+    Array: 
+      - data: 
+          Position: 
+            x: 0
+            y: 0.72
+          Type: 3
+          AttackBinding: 0
+          NavUpIndex: 1
+          NavDownIndex: 4
+          NavLeftIndex: 5
+          NavRightIndex: 6
+          NavUpFallbackIndex: -1
+          NavDownFallbackIndex: -1
+          NavLeftFallbackIndex: -1
+          NavRightFallbackIndex: -1
+          IsLocked: 0
+
+      - data: 
+          Position: 
+            x: 0
+            y: 2.67
+          Type: 0
+          AttackBinding: 1
+          NavUpIndex: -1
+          NavDownIndex: 0
+          NavLeftIndex: 2
+          NavRightIndex: 3
+          NavUpFallbackIndex: -1
+          NavDownFallbackIndex: -1
+          NavLeftFallbackIndex: -1
+          NavRightFallbackIndex: -1
+          IsLocked: 0
+
+      - data: 
+          Position: 
+            x: -2.1
+            y: 1.9
+          Type: 1
+          AttackBinding: 2
+          NavUpIndex: -1
+          NavDownIndex: 5
+          NavLeftIndex: -1
+          NavRightIndex: 1
+          NavUpFallbackIndex: -1
+          NavDownFallbackIndex: -1
+          NavLeftFallbackIndex: -1
+          NavRightFallbackIndex: -1
+          IsLocked: 1
+
+      - data: 
+          Position: 
+            x: 2.1
+            y: 1.9
+          Type: 1
+          AttackBinding: 2
+          NavUpIndex: -1
+          NavDownIndex: 6
+          NavLeftIndex: 1
+          NavRightIndex: -1
+          NavUpFallbackIndex: -1
+          NavDownFallbackIndex: -1
+          NavLeftFallbackIndex: -1
+          NavRightFallbackIndex: -1
+          IsLocked: 1
+
+      - data: 
+          Position: 
+            x: 0
+            y: -2.07
+          Type: 2
+          AttackBinding: 2
+          NavUpIndex: 0
+          NavDownIndex: -1
+          NavLeftIndex: 5
+          NavRightIndex: 6
+          NavUpFallbackIndex: -1
+          NavDownFallbackIndex: -1
+          NavLeftFallbackIndex: -1
+          NavRightFallbackIndex: -1
+          IsLocked: 1
+
+      - data: 
+          Position: 
+            x: -2.35
+            y: -0.7
+          Type: 2
+          AttackBinding: 2
+          NavUpIndex: 2
+          NavDownIndex: 4
+          NavLeftIndex: -1
+          NavRightIndex: 0
+          NavUpFallbackIndex: -1
+          NavDownFallbackIndex: -1
+          NavLeftFallbackIndex: -1
+          NavRightFallbackIndex: -1
+          IsLocked: 0
+
+      - data: 
+          Position: 
+            x: 2.35
+            y: -0.7
+          Type: 2
+          AttackBinding: 2
+          NavUpIndex: 3
+          NavDownIndex: 4
+          NavLeftIndex: 0
+          NavRightIndex: -1
+          NavUpFallbackIndex: -1
+          NavDownFallbackIndex: -1
+          NavLeftFallbackIndex: -1
+          NavRightFallbackIndex: -1
+          IsLocked: 0
+
+  hasCustomAction: 0
+  customButtonCombo: 
+    ActionButton: 0
+    DirectionModifier: 0
+    PromptText: 
+      Sheet: 
+      Key: 
+    ShowHold: 0
+  heroConfig: 
+    m_FileID: 3
+    m_PathID: -3356637267878047523
+  previousVersion: 
+    m_FileID: 0
+    m_PathID: 0

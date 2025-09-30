@@ -1,0 +1,15 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 4504871709295917119
+  m_Name: Default
+  holdDuration: 1
+  speedMultiplier: 1
+  emptyStartGap: 0
+  emptyGap: 
+    Start: 0
+    End: 0

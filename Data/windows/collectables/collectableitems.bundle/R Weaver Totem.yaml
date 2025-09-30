@@ -1,0 +1,83 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 940567060850648477
+  m_Name: R Weaver Totem
+  popupIconScale: 1
+  useResponses: 
+    Array: 
+  useResponseTextOverride: 
+    Sheet: 
+    Key: 
+  preventUseChaining: 0
+  useSounds: 
+    Clips: 
+      Array: 
+    PitchMin: 0
+    PitchMax: 0
+    Volume: 0
+    vibrations: 
+      Array: 
+  instantUseSounds: 
+    Clips: 
+      Array: 
+    PitchMin: 0
+    PitchMax: 0
+    Volume: 0
+    vibrations: 
+      Array: 
+  alwaysPlayInstantUse: 0
+  skipBenchUseEffect: 0
+  extraUseEffect: 
+    m_FileID: 0
+    m_PathID: 0
+  customInventoryDisplay: 
+    m_FileID: 0
+    m_PathID: 0
+  extraDescriptionSection: 
+    m_FileID: 0
+    m_PathID: 0
+  resetIsSeen: 0
+  isVisibleWithBareInventory: 0
+  isHidden: 0
+  hideInShopCounters: 0
+  useQuestForCap: 
+    m_FileID: 0
+    m_PathID: 0
+  customMaxAmount: 0
+  storyEvent: -1
+  typeName: 
+    Sheet: UI
+    Key: INV_NAME_R_WEAVER_TOTEM
+  typeDescription: 
+    Sheet: UI
+    Key: INV_DESC_R_WEAVER_TOTEM
+  appendDescription: 
+    Sheet: UI
+    Key: INV_DESC_RELIC
+  typeIcon: 
+    m_FileID: 4
+    m_PathID: -5962721863225710567
+  iconOverridePrefab: 
+    m_FileID: 0
+    m_PathID: 0
+  relicPlayType: 0
+  rewardAmount: 75
+  relics: 
+    Array: 
+      - data: 
+          m_FileID: 12
+          m_PathID: -8137492190916966713
+
+      - data: 
+          m_FileID: 12
+          m_PathID: -9137465152131639912
+
+      - data: 
+          m_FileID: 12
+          m_PathID: 5640916092685710961
+

@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: MossBone Crawler Fat
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: -7943106474066931153
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: -3757060133466865987
+  displayName: 
+    Sheet: Journal
+    Key: NAME_MOSSBONE_CRAWLER_FAT
+  description: 
+    Sheet: Journal
+    Key: DESC_MOSSBONE_CRAWLER_FAT
+  notes: 
+    Sheet: Journal
+    Key: NOTE_MOSSBONE_CRAWLER_FAT
+  killsRequired: 3
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 

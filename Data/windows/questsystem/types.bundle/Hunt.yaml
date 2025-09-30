@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 157401304215871946
+  m_Name: Hunt
+  displayName: 
+    Sheet: Quests
+    Key: TYPE_HUNT_1_TITLE
+  icon: 
+    m_FileID: 2
+    m_PathID: 749909897605631662
+  canCompleteIcon: 
+    m_FileID: 2
+    m_PathID: -3692289303945730014
+  textColor: 
+    r: 0.9254902
+    g: 0.5137255
+    b: 0.47843137
+    a: 1
+  largeIcon: 
+    m_FileID: 3
+    m_PathID: 8065666682676460773
+  largeIconGlow: 
+    m_FileID: 3
+    m_PathID: -8797955091077660327
+  isDonateType: 0
+  removeQuestFromListOnComplete: 

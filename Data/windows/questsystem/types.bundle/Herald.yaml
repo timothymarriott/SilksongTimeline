@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 157401304215871946
+  m_Name: Herald
+  displayName: 
+    Sheet: Quests
+    Key: TYPE_HERALD_TITLE
+  icon: 
+    m_FileID: 0
+    m_PathID: 5880833054969894481
+  canCompleteIcon: 
+    m_FileID: 0
+    m_PathID: 0
+  textColor: 
+    r: 1
+    g: 0.5996106
+    b: 0.2783019
+    a: 1
+  largeIcon: 
+    m_FileID: 3
+    m_PathID: -6029826600135746078
+  largeIconGlow: 
+    m_FileID: 3
+    m_PathID: -6508354479550517840
+  isDonateType: 0
+  removeQuestFromListOnComplete: 

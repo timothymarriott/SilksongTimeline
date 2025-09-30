@@ -1,0 +1,71 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -4157305817731198789
+  m_Name: Grindle Rosary String
+  displayName: 
+    Sheet: UI
+    Key: INV_NAME_COIN_SET_S
+  description: 
+    Sheet: Wanderers
+    Key: GRINDLE_ITEM_ROSARY_STRING
+  descriptionMultiple: 
+    Sheet: 
+    Key: 
+  itemSprite: 
+    m_FileID: 0
+    m_PathID: 0
+  itemSpriteScale: 1
+  purchaseType: 0
+  typeFlags: 0
+  currencyType: 0
+  costReference: 
+    m_FileID: 3
+    m_PathID: 3956645188358011473
+  cost: 50
+  requiredItem: 
+    m_FileID: 0
+    m_PathID: 0
+  requiredItemAmount: 1
+  requiredTools: 0
+  requiredToolsAmount: 0
+  requiredToolsDescription: 
+    Plural: 
+      Sheet: 
+      Key: 
+    Single: 
+      Sheet: 
+      Key: 
+  upgradeFromItem: 
+    m_FileID: 0
+    m_PathID: 0
+  extraAppearConditions: 
+    TestGroups: 
+      Array: 
+  questsAppearConditions: 
+    Array: 
+  playerDataBoolName: 
+  savedItem: 
+    m_FileID: 4
+    m_PathID: -8571318743687985213
+  playerDataIntName: 
+  subItems: 
+    Array: 
+  subItemSelectPrompt: 
+    Sheet: 
+    Key: 
+  onPurchase: 
+    m_PersistentCalls: 
+      m_Calls: 
+        Array: 
+  spawnOnPurchaseConditionals: 
+    Array: 
+  setExtraPlayerDataBools: 
+    Array: 
+  setExtraPlayerDataInts: 
+    Array: 
+  eventAfterPurchased: 

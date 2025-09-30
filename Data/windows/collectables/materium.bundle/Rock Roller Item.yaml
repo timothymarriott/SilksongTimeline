@@ -1,0 +1,32 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -8048972145889296827
+  m_Name: Rock Roller Item
+  displayName: 
+    Sheet: UI
+    Key: INV_NAME_ROCK_ROLLER_ITEM
+  description: 
+    Sheet: UI
+    Key: INV_DESC_ROCK_ROLLER_ITEM
+  icon: 
+    m_FileID: 2
+    m_PathID: 7801682295929530420
+  itemQuest: 
+    m_FileID: 0
+    m_PathID: 0
+  itemQuests: 
+    Array: 
+      - data: 
+          m_FileID: 3
+          m_PathID: -531707305160200319
+
+  playerDataCondition: 
+    TestGroups: 
+      Array: 
+  collectedByDefault: 0
+  requiredType: 0

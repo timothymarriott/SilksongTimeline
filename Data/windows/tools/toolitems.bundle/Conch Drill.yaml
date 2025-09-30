@@ -1,0 +1,115 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 8218635073734570889
+  m_Name: Conch Drill
+  isCounted: 1
+  countKey: 
+    m_FileID: 0
+    m_PathID: 0
+  getReplaces: 
+    m_FileID: 0
+    m_PathID: 0
+  type: 0
+  alternateUnlockedTest: 
+    TestGroups: 
+      Array: 
+  preventTutorialMsg: 0
+  baseStorageAmount: 8
+  unlockStartAmount: -1
+  preventStorageIncrease: 0
+  replenishResource: 1
+  replenishUsage: 0
+  replenishUsageMultiplier: 1
+  isCustomUsage: 0
+  reloadAudioLoop: 
+    m_FileID: 0
+    m_PathID: 0
+  reloadEndAudio: 
+    Clip: 
+      m_FileID: 0
+      m_PathID: 0
+    PitchMin: 0
+    PitchMax: 0
+    Volume: 0
+    vibrationDataAsset: 
+      m_FileID: 0
+      m_PathID: 0
+  togglePromptText: 
+    Sheet: 
+    Key: 
+  damageFlags: 1
+  poisonDamageTicks: 2
+  usePoisonTintRecolour: 0
+  poisonHueShift: -0.2
+  zapDamageTicks: 0
+  hasCustomAction: 0
+  customButtonCombo: 
+    ActionButton: 0
+    DirectionModifier: 0
+    PromptText: 
+      Sheet: 
+      Key: 
+    ShowHold: 0
+  showPromptHold: 0
+  refillMsg: 
+    Sheet: 
+    Key: 
+  extraDescriptionSection: 
+    m_FileID: 0
+    m_PathID: 0
+  displayName: 
+    Sheet: Tools
+    Key: CONCH_DRILL_NAME
+  description: 
+    Sheet: Tools
+    Key: CONCH_DRILL_DESC
+  inventorySprite: 
+    m_FileID: 3
+    m_PathID: -8608078084384246577
+  inventorySpritePoison: 
+    m_FileID: 0
+    m_PathID: 0
+  hudSprite: 
+    m_FileID: 3
+    m_PathID: -1291454870236792524
+  hudSpritePoison: 
+    m_FileID: 0
+    m_PathID: 0
+  popupNameOverride: 
+    Sheet: 
+    Key: 
+  popupIconOverride: 
+    m_FileID: 0
+    m_PathID: 0
+  usageOptions: 
+    ThrowPrefab: 
+      m_FileID: 13
+      m_PathID: 5820051095422345636
+    UseAltForQuickSling: 0
+    ThrowCooldown: 0.4
+    ThrowAnim: 2
+    ThrowVelocity: 
+      x: 0
+      y: 0
+    ThrowVelocityAlt: 
+      x: 0
+      y: 0
+    ThrowOffset: 
+      x: 0
+      y: 0.7
+    ThrowOffsetAlt: 
+      x: 0
+      y: 0
+    ScaleToHero: 1
+    FlipScale: 1
+    SetDamageDirection: 0
+    FsmEventName: 
+    IsNonBlockingEvent: 0
+    SilkRequired: 0
+    MaxActive: 0
+    MaxActiveAlt: 0
