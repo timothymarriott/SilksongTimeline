@@ -1,0 +1,32 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -8048972145889296827
+  m_Name: Skull King Fragment
+  displayName: 
+    Sheet: UI
+    Key: INV_NAME_SK_FRAGMENT
+  description: 
+    Sheet: UI
+    Key: INV_DESC_SK_FRAGMENT
+  icon: 
+    m_FileID: 2
+    m_PathID: 1899858977005287371
+  itemQuest: 
+    m_FileID: 0
+    m_PathID: 0
+  itemQuests: 
+    Array: 
+      - data: 
+          m_FileID: 3
+          m_PathID: -8356206408856563694
+
+  playerDataCondition: 
+    TestGroups: 
+      Array: 
+  collectedByDefault: 0
+  requiredType: 0

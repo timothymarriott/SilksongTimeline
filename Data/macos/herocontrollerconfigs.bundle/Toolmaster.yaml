@@ -1,0 +1,43 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -3075727534696169717
+  m_Name: Toolmaster
+  heroAnimOverrideLib: 
+    m_FileID: 2
+    m_PathID: -465487783709042141
+  canPlayNeedolin: 1
+  canBrolly: 1
+  canDoubleJump: 1
+  canNailCharge: 1
+  canBind: 1
+  canHarpoonDash: 1
+  forceBareInventory: 0
+  downSlashType: 2
+  downSlashEvent: TOOLMASTER DOWNSLASH
+  downspikeAnticTime: 0.07
+  downspikeTime: 0.16
+  downspikeSpeed: 5
+  downspikeRecoveryTime: 0.25
+  downspikeBurstEffect: 0
+  downspikeThrusts: 0
+  dashStabSpeed: -50
+  dashStabTime: 0.25
+  forceShortDashStabBounce: 0
+  dashStabBounceJumpSpeed: 12
+  dashStabSteps: 1
+  attackDuration: 0.35
+  quickAttackSpeedMult: 1.5
+  attackRecoveryTime: 0.2
+  attackCooldownTime: 0.45
+  quickAttackCooldownTime: 0.225
+  canTurnWhileSlashing: 0
+  chargeSlashRecoils: 0
+  chargeSlashLungeSpeed: -40
+  chargeSlashLungeDeceleration: 0.9
+  chargeSlashChain: 0
+  wallSlashSlowdown: 1

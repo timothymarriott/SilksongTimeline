@@ -1,0 +1,337 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -1900563213967933156
+  m_Name: Mr Mushroom
+  displayName: 
+    Sheet: Quests
+    Key: QUEST_MRMUSHROOM_TITLE
+  location: 
+    Sheet: Quests
+    Key: QUEST_MRMUSHROOM_LOC
+  targetCount: 0
+  targetCounter: 
+    m_FileID: 0
+    m_PathID: 0
+  targets: 
+    Array: 
+      - data: 
+          Counter: 
+            m_FileID: 0
+            m_PathID: 0
+          Count: 1
+          AltTest: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: MushroomQuestFound1
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          AltSprite: 
+            m_FileID: 0
+            m_PathID: 0
+          ItemName: 
+            Sheet: Quests
+            Key: QUEST_MRMUSHROOM_DESC_1
+          HideInCount: 0
+
+      - data: 
+          Counter: 
+            m_FileID: 0
+            m_PathID: 0
+          Count: 1
+          AltTest: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: MushroomQuestFound2
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          AltSprite: 
+            m_FileID: 0
+            m_PathID: 0
+          ItemName: 
+            Sheet: Quests
+            Key: QUEST_MRMUSHROOM_DESC_2
+          HideInCount: 0
+
+      - data: 
+          Counter: 
+            m_FileID: 0
+            m_PathID: 0
+          Count: 1
+          AltTest: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: MushroomQuestFound3
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          AltSprite: 
+            m_FileID: 0
+            m_PathID: 0
+          ItemName: 
+            Sheet: Quests
+            Key: QUEST_MRMUSHROOM_DESC_3
+          HideInCount: 0
+
+      - data: 
+          Counter: 
+            m_FileID: 0
+            m_PathID: 0
+          Count: 1
+          AltTest: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: MushroomQuestFound4
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          AltSprite: 
+            m_FileID: 0
+            m_PathID: 0
+          ItemName: 
+            Sheet: Quests
+            Key: QUEST_MRMUSHROOM_DESC_4
+          HideInCount: 0
+
+      - data: 
+          Counter: 
+            m_FileID: 0
+            m_PathID: 0
+          Count: 1
+          AltTest: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: MushroomQuestFound5
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          AltSprite: 
+            m_FileID: 0
+            m_PathID: 0
+          ItemName: 
+            Sheet: Quests
+            Key: QUEST_MRMUSHROOM_DESC_5
+          HideInCount: 0
+
+      - data: 
+          Counter: 
+            m_FileID: 0
+            m_PathID: 0
+          Count: 1
+          AltTest: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: MushroomQuestFound6
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          AltSprite: 
+            m_FileID: 0
+            m_PathID: 0
+          ItemName: 
+            Sheet: Quests
+            Key: QUEST_MRMUSHROOM_DESC_6
+          HideInCount: 0
+
+      - data: 
+          Counter: 
+            m_FileID: 0
+            m_PathID: 0
+          Count: 1
+          AltTest: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: MushroomQuestFound7
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          AltSprite: 
+            m_FileID: 0
+            m_PathID: 0
+          ItemName: 
+            Sheet: Quests
+            Key: QUEST_MRMUSHROOM_DESC_7
+          HideInCount: 0
+
+  consumeTargetIfApplicable: 0
+  getTargetCondition: 
+    TestGroups: 
+      Array: 
+  canTurnInAtBoard: 1
+  giveNameOverride: 
+    Sheet: 
+    Key: 
+  invItemAppendDesc: 
+    Sheet: 
+    Key: 
+  customPickupDisplay: 
+    Name: 
+      Sheet: 
+      Key: 
+    Icon: 
+      m_FileID: 0
+      m_PathID: 0
+    IconScale: 0
+  rewardItem: 
+    m_FileID: 0
+    m_PathID: 0
+  rewardCount: 1
+  rewardIcon: 
+    m_FileID: 0
+    m_PathID: 0
+  rewardIconType: 0
+  awardAchievementOnComplete: 
+  inventoryDescription: 
+    Sheet: Quests
+    Key: QUEST_MRMUSHROOM_DESC_END
+  descAppendItemList: 0
+  descAppendBehaviour: 2
+  descAppendFormat: 0
+  inventoryCompletableDescription: 
+    Sheet: 
+    Key: 
+  inventoryCompletedDescription: 
+    Sheet: 
+    Key: 
+  descCounterType: 4
+  customDescPrefab: 
+    m_FileID: 0
+    m_PathID: 6418583037998883794
+  progressBarTint: 
+    r: 0.8313726
+    g: 0.68235296
+    b: 0.49411768
+    a: 1
+  listCounterType: 0
+  hideMax: 1
+  hideCountersWhenCompletable: 0
+  counterIconOverride: 
+    m_FileID: 0
+    m_PathID: 0
+  counterIconScale: 1
+  counterIconPadding: 
+    x: 0
+    y: 0
+  overrideFontSize: 
+    IsEnabled: 1
+    Value: 4.9
+  overrideParagraphSpacing: 
+    IsEnabled: 1
+    Value: 63
+  overrideParagraphSpacingShort: 
+    IsEnabled: 1
+    Value: 40
+  hideDescCounterForLangs: 
+    Array: 
+      - data: 57
+
+      - data: 82
+
+      - data: 105
+
+      - data: 109
+
+      - data: 147
+
+      - data: 37
+
+  wallDescription: 
+    Sheet: 
+    Key: 
+  playerDataTest: 
+    TestGroups: 
+      Array: 
+  requiredCompleteQuests: 
+    Array: 
+  requiredUnlockedTools: 
+    Array: 
+  requiredCompleteTotalGroups: 
+    Array: 
+  previousQuestStep: 
+    m_FileID: 0
+    m_PathID: 0
+  markCompleted: 
+    Array: 
+  cancelIfIncomplete: 
+    Array: 
+  hideIfComplete: 
+    Array: 
+  questType: 
+    m_FileID: 3
+    m_PathID: 3144973385845756268

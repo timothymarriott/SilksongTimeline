@@ -1,0 +1,73 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 3040521673367057301
+  m_Name: Architect Key
+  popupIconScale: 1
+  useResponses: 
+    Array: 
+  useResponseTextOverride: 
+    Sheet: 
+    Key: 
+  preventUseChaining: 0
+  useSounds: 
+    Clips: 
+      Array: 
+    PitchMin: 0
+    PitchMax: 0
+    Volume: 0
+    vibrations: 
+      Array: 
+  instantUseSounds: 
+    Clips: 
+      Array: 
+    PitchMin: 0
+    PitchMax: 0
+    Volume: 0
+    vibrations: 
+      Array: 
+  alwaysPlayInstantUse: 0
+  skipBenchUseEffect: 0
+  extraUseEffect: 
+    m_FileID: 0
+    m_PathID: 0
+  customInventoryDisplay: 
+    m_FileID: 0
+    m_PathID: 0
+  extraDescriptionSection: 
+    m_FileID: 0
+    m_PathID: 0
+  resetIsSeen: 0
+  isVisibleWithBareInventory: 0
+  isHidden: 0
+  hideInShopCounters: 0
+  useQuestForCap: 
+    m_FileID: 0
+    m_PathID: 0
+  customMaxAmount: 0
+  storyEvent: -1
+  displayName: 
+    Sheet: UI
+    Key: INV_NAME_ARCHITECT_KEY
+  description: 
+    Sheet: UI
+    Key: INV_DESC_ARCHITECT_KEY
+  icon: 
+    m_FileID: 4
+    m_PathID: -4140216528397169727
+  tinyIcon: 
+    m_FileID: 0
+    m_PathID: 0
+  isAlwaysUnlocked: 0
+  uniqueCollectBool: 
+  setExtraPlayerDataBools: 
+    Array: 
+  setExtraPlayerDataInts: 
+    Array: 
+  displayButtonPrompt: 0
+  buttonPromptData: 
+    Array: 

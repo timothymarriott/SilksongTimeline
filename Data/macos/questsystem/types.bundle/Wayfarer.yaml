@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 157401304215871946
+  m_Name: Wayfarer
+  displayName: 
+    Sheet: Quests
+    Key: TYPE_WAYFARER_1_TITLE
+  icon: 
+    m_FileID: 2
+    m_PathID: -3241175918055500002
+  canCompleteIcon: 
+    m_FileID: 2
+    m_PathID: 1575251411939928640
+  textColor: 
+    r: 0.9254902
+    g: 0.7921569
+    b: 0.47843137
+    a: 1
+  largeIcon: 
+    m_FileID: 3
+    m_PathID: 2981092367571468351
+  largeIconGlow: 
+    m_FileID: 3
+    m_PathID: 5548566793693575425
+  isDonateType: 0
+  removeQuestFromListOnComplete: 

@@ -1,0 +1,32 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -8048972145889296827
+  m_Name: Crustnut
+  displayName: 
+    Sheet: UI
+    Key: INV_NAME_GOURMAND_CORAL_INGREDIENT
+  description: 
+    Sheet: UI
+    Key: INV_DESC_GOURMAND_CORAL_INGREDIENT
+  icon: 
+    m_FileID: 2
+    m_PathID: -3997136309864673660
+  itemQuest: 
+    m_FileID: 0
+    m_PathID: 0
+  itemQuests: 
+    Array: 
+      - data: 
+          m_FileID: 3
+          m_PathID: 4152972119857279184
+
+  playerDataCondition: 
+    TestGroups: 
+      Array: 
+  collectedByDefault: 0
+  requiredType: 1

@@ -1,0 +1,51 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 5601036679496862171
+  m_Name: Bellhart Stock
+  shopItems: 
+    Array: 
+      - data: 
+          m_FileID: 0
+          m_PathID: -1176572531311654319
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -5048909185818003467
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -8975822948331910718
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -7895034143634019398
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -4279561524121645289
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 1152079868237288443
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 8600171998161659503
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 2287528145826598565
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -1500492953656948046
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -6618751159989941747
+

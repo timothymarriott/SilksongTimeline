@@ -1,0 +1,32 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -8048972145889296827
+  m_Name: Plasmium Blood
+  displayName: 
+    Sheet: UI
+    Key: INV_NAME_PLASMIUM_BLOOD
+  description: 
+    Sheet: UI
+    Key: INV_DESC_PLASMIUM_BLOOD
+  icon: 
+    m_FileID: 4
+    m_PathID: 4323303822292642812
+  itemQuest: 
+    m_FileID: 0
+    m_PathID: 0
+  itemQuests: 
+    Array: 
+      - data: 
+          m_FileID: 3
+          m_PathID: 2874821593693148887
+
+  playerDataCondition: 
+    TestGroups: 
+      Array: 
+  collectedByDefault: 0
+  requiredType: 1

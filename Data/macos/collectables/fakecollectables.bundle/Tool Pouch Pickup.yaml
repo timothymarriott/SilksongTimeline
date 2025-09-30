@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 7071363545568065834
+  m_Name: Tool Pouch Pickup
+  uiMsgName: 
+    Sheet: UI
+    Key: INV_MSG_TOOLPOUCH_UPGRADE
+  uiMsgNameAlt: 
+    Sheet: 
+    Key: 
+  icon: 
+    m_FileID: 2
+    m_PathID: 973941476282999177
+  setItemUpdated: 
+    m_FileID: 14
+    m_PathID: 4103158308109890920
+  showItemGetEffects: 1
+  showUpgradeIcon: 1
+  linkedPDBool: 
+  linkedPDInt: ToolPouchUpgrades
+  setPlayerDataBools: 
+    Array: 
+  setPlayerDataInts: 
+    Array: 
+  isMap: 0
+  isToolPouch: 1

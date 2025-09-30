@@ -1,0 +1,106 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 6445751393858318809
+  m_Name: Fire Nail
+  NailTintColor: 
+    r: 1
+    g: 0.8117648
+    b: 0.6117647
+    a: 1
+  Duration: 8
+  HeroFlashing: 
+    Colour: 
+      r: 0.6886792
+      g: 0.36334452
+      b: 0.16567281
+      a: 1
+    Amount: 0.7
+    TimeUp: 0.2
+    StayTime: 0.01
+    TimeDown: 0.22
+  ExtraHeroLightColor: 
+    r: 1
+    g: 0.7725491
+    b: 0.5294118
+    a: 1
+  HeroParticles: 
+    m_FileID: 0
+    m_PathID: 8048087597867131759
+  InertHitEffect: 
+    m_FileID: 0
+    m_PathID: 8878565772442891758
+  StartHitEffect: 
+    m_FileID: 0
+    m_PathID: 7368595856407644013
+  SlashEffect: 
+    m_FileID: 0
+    m_PathID: 2690066174321578807
+  ExtraSlashAudio: 
+    Clip: 
+      m_FileID: 0
+      m_PathID: 8084506906614200324
+    PitchMin: 0.95
+    PitchMax: 1.05
+    Volume: 1
+    vibrationDataAsset: 
+      m_FileID: 0
+      m_PathID: 0
+  NailDamageMultiplier: 1.5
+  ToolSource: 
+    m_FileID: 45
+    m_PathID: 2905150315491939613
+  DamageTag: 
+    m_FileID: 0
+    m_PathID: 0
+  DamageTagTicksOverride: 0
+  HitsToTag: 
+    Start: 3
+    End: 4
+  LuckyHitChance: 0.2
+  LuckyHitsToTag: 
+    Start: 2
+    End: 5
+  LagHits: 
+    UseNailDamage: 1
+    NailDamageMultiplier: 0.2
+    HitDamage: 1
+    DamageType: 3
+    StartDelay: 0.3
+    HitCount: 3
+    HitDelay: 0.4
+    MagnitudeMult: 0
+    HitsGiveSilk: 0
+    SlashEffectOverrides: 
+      Array: 
+    IgnoreBlock: 1
+    HitMarkedEffect: 
+      m_FileID: 2
+      m_PathID: -411260541301447571
+    LagHitEffect: 
+      m_FileID: 0
+      m_PathID: 0
+    EnemyHitFlash: 
+      Colour: 
+        r: 1
+        g: 0.6627451
+        b: 0.3019608
+        a: 1
+      Amount: 0.7
+      TimeUp: 0.05
+      StayTime: 0.01
+      TimeDown: 0.2
+    HitSound: 
+      Clip: 
+        m_FileID: 0
+        m_PathID: -2574103544610828283
+      PitchMin: 0.9
+      PitchMax: 1.1
+      Volume: 1
+      vibrationDataAsset: 
+        m_FileID: 0
+        m_PathID: 0

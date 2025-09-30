@@ -1,0 +1,55 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 7427670241542556315
+  m_Name: Memento List
+  list: 
+    Array: 
+      - data: 
+          m_FileID: 2
+          m_PathID: 5321087211305692148
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 4666718151693249895
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 4356737885406621344
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 551938358834960682
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 6774171290660008170
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -4449027701839896070
+
+      - data: 
+          m_FileID: 2
+          m_PathID: 6444563949728512625
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -7224240919695295490
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -5049154678737067983
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -3629655809833671032
+
+      - data: 
+          m_FileID: 2
+          m_PathID: -1389618288951871116
+

@@ -1,0 +1,75 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 940567060850648477
+  m_Name: R Ancient Egg
+  popupIconScale: 1
+  useResponses: 
+    Array: 
+  useResponseTextOverride: 
+    Sheet: 
+    Key: 
+  preventUseChaining: 0
+  useSounds: 
+    Clips: 
+      Array: 
+    PitchMin: 0
+    PitchMax: 0
+    Volume: 0
+    vibrations: 
+      Array: 
+  instantUseSounds: 
+    Clips: 
+      Array: 
+    PitchMin: 0
+    PitchMax: 0
+    Volume: 0
+    vibrations: 
+      Array: 
+  alwaysPlayInstantUse: 0
+  skipBenchUseEffect: 0
+  extraUseEffect: 
+    m_FileID: 0
+    m_PathID: 0
+  customInventoryDisplay: 
+    m_FileID: 0
+    m_PathID: 0
+  extraDescriptionSection: 
+    m_FileID: 0
+    m_PathID: 0
+  resetIsSeen: 0
+  isVisibleWithBareInventory: 0
+  isHidden: 0
+  hideInShopCounters: 0
+  useQuestForCap: 
+    m_FileID: 0
+    m_PathID: 0
+  customMaxAmount: 0
+  storyEvent: -1
+  typeName: 
+    Sheet: UI
+    Key: INV_NAME_R_ANCIENT_EGG
+  typeDescription: 
+    Sheet: UI
+    Key: INV_DESC_R_ANCIENT_EGG
+  appendDescription: 
+    Sheet: 
+    Key: 
+  typeIcon: 
+    m_FileID: 4
+    m_PathID: -5365744149328595497
+  iconOverridePrefab: 
+    m_FileID: 0
+    m_PathID: 0
+  relicPlayType: 0
+  rewardAmount: 250
+  relics: 
+    Array: 
+      - data: 
+          m_FileID: 12
+          m_PathID: 8433824115856326798
+

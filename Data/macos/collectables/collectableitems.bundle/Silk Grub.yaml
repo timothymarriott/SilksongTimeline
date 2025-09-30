@@ -1,0 +1,123 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 5437228864197494751
+  m_Name: Silk Grub
+  popupIconScale: 1
+  useResponses: 
+    Array: 
+      - data: 
+          UseType: 3
+          Amount: 10
+          AmountRange: 
+            Start: 0
+            End: 0
+          Description: 
+            Sheet: 
+            Key: 
+
+  useResponseTextOverride: 
+    Sheet: Prompts
+    Key: PROMPT_USE_CONSUMABLE_GRUB
+  preventUseChaining: 1
+  useSounds: 
+    Clips: 
+      Array: 
+    PitchMin: 0
+    PitchMax: 0
+    Volume: 0
+    vibrations: 
+      Array: 
+  instantUseSounds: 
+    Clips: 
+      Array: 
+    PitchMin: 0
+    PitchMax: 0
+    Volume: 0
+    vibrations: 
+      Array: 
+  alwaysPlayInstantUse: 0
+  skipBenchUseEffect: 1
+  extraUseEffect: 
+    m_FileID: 0
+    m_PathID: -4983872173863785641
+  customInventoryDisplay: 
+    m_FileID: 0
+    m_PathID: 6163036269131187264
+  extraDescriptionSection: 
+    m_FileID: 0
+    m_PathID: 0
+  resetIsSeen: 0
+  isVisibleWithBareInventory: 0
+  isHidden: 0
+  hideInShopCounters: 0
+  useQuestForCap: 
+    m_FileID: 0
+    m_PathID: 0
+  customMaxAmount: 10
+  storyEvent: -1
+  overridesCollected: 0
+  states: 
+    Array: 
+      - data: 
+          DisplayName: 
+            Sheet: UI
+            Key: INV_NAME_SILK_GRUB
+          Description: 
+            Sheet: UI
+            Key: INV_DESC_SILK_GRUB
+          DescriptionExtra: 
+            Sheet: UI
+            Key: INV_DESC_SILK_GRUB_FUNCTION
+          Icon: 
+            m_FileID: 4
+            m_PathID: 7155713980914603160
+          Test: 
+            TestGroups: 
+              Array: 
+          HideAppends: 0
+          DisplayButtonPrompt: 0
+          ButtonPromptData: 
+            Array: 
+
+      - data: 
+          DisplayName: 
+            Sheet: UI
+            Key: INV_NAME_SILK_GRUB
+          Description: 
+            Sheet: UI
+            Key: INV_DESC_SILK_GRUB
+          DescriptionExtra: 
+            Sheet: 
+            Key: 
+          Icon: 
+            m_FileID: 4
+            m_PathID: 7155713980914603160
+          Test: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 3
+                            FieldName: permadeathMode
+                            BoolValue: 0
+                            NumType: 1
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          HideAppends: 0
+          DisplayButtonPrompt: 0
+          ButtonPromptData: 
+            Array: 
+
+  appends: 
+    Array: 

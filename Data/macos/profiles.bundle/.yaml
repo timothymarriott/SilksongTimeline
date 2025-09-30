@@ -1,0 +1,25 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: -6581379320863956268
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 5779950338506951970
+  m_Name: 
+  source: 
+    m_FileID: 0
+    m_PathID: 8712188100934853332
+  clips: 
+    Array: 
+      - data: 
+          m_FileID: 0
+          m_PathID: -2827170661687067253
+
+  pitchRange: 
+    Start: 0.9
+    End: 1.4
+  volumeRange: 
+    Start: 1
+    End: 1
+  onEnable: 1

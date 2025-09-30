@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Coral Conch Stabber
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: 5800463254080418227
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: -7497224389012665568
+  displayName: 
+    Sheet: Journal
+    Key: NAME_CORAL_CONCH_STABBER
+  description: 
+    Sheet: Journal
+    Key: DESC_CORAL_CONCH_STABBER
+  notes: 
+    Sheet: Journal
+    Key: NOTE_CORAL_CONCH_STABBER
+  killsRequired: 16
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 

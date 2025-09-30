@@ -1,0 +1,19 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -8897747246068161543
+  m_Name: FleasSaved Target Marrowlands
+  questCounterSprite: 
+    m_FileID: 0
+    m_PathID: 0
+  pdBools: 
+    Array: 
+  orderListPd: 
+  pdFieldTemplate: 
+  getAppendsSceneName: 0
+  linkedAchievementHalf: 
+  linkedAchievementFull: 

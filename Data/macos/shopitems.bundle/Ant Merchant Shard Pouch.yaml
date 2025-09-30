@@ -1,0 +1,71 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -4157305817731198789
+  m_Name: Ant Merchant Shard Pouch
+  displayName: 
+    Sheet: UI
+    Key: INV_NAME_SHARD_POUCH
+  description: 
+    Sheet: Wilds
+    Key: ANT_MERCHANT_SHARD_POUCH_DESC
+  descriptionMultiple: 
+    Sheet: 
+    Key: 
+  itemSprite: 
+    m_FileID: 0
+    m_PathID: 0
+  itemSpriteScale: 1
+  purchaseType: 0
+  typeFlags: 0
+  currencyType: 0
+  costReference: 
+    m_FileID: 3
+    m_PathID: 3402872743233535955
+  cost: 100
+  requiredItem: 
+    m_FileID: 0
+    m_PathID: 0
+  requiredItemAmount: 1
+  requiredTools: 0
+  requiredToolsAmount: 0
+  requiredToolsDescription: 
+    Plural: 
+      Sheet: 
+      Key: 
+    Single: 
+      Sheet: 
+      Key: 
+  upgradeFromItem: 
+    m_FileID: 0
+    m_PathID: 0
+  extraAppearConditions: 
+    TestGroups: 
+      Array: 
+  questsAppearConditions: 
+    Array: 
+  playerDataBoolName: 
+  savedItem: 
+    m_FileID: 4
+    m_PathID: 8933285164263492267
+  playerDataIntName: 
+  subItems: 
+    Array: 
+  subItemSelectPrompt: 
+    Sheet: 
+    Key: 
+  onPurchase: 
+    m_PersistentCalls: 
+      m_Calls: 
+        Array: 
+  spawnOnPurchaseConditionals: 
+    Array: 
+  setExtraPlayerDataBools: 
+    Array: 
+  setExtraPlayerDataInts: 
+    Array: 
+  eventAfterPurchased: 

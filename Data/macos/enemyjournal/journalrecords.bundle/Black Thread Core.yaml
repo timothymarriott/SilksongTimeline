@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Black Thread Core
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: 388420215981039284
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: -4059863697483153110
+  displayName: 
+    Sheet: Journal
+    Key: NAME_BLACK_THREAD_CORE
+  description: 
+    Sheet: Journal
+    Key: DESC_BLACK_THREAD_CORE
+  notes: 
+    Sheet: Journal
+    Key: NOTE_BLACK_THREAD_CORE
+  killsRequired: 8
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 

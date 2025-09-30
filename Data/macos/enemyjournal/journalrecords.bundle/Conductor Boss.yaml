@@ -1,0 +1,39 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Conductor Boss
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: -5882415889974235422
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: -2612295604983603805
+  displayName: 
+    Sheet: Journal
+    Key: NAME_CONDUCTOR_BOSS
+  description: 
+    Sheet: Journal
+    Key: DESC_CONDUCTOR_BOSS
+  notes: 
+    Sheet: Journal
+    Key: NOTE_CONDUCTOR_BOSS
+  killsRequired: 1
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 
+      - data: 
+          m_FileID: 0
+          m_PathID: -1261816347490363264
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -8828031795312759771
+

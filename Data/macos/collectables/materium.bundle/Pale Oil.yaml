@@ -1,0 +1,42 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -8048972145889296827
+  m_Name: Pale Oil
+  displayName: 
+    Sheet: UI
+    Key: INV_NAME_PLINNEY_TOOLS
+  description: 
+    Sheet: UI
+    Key: INV_DESC_PLINNEY_TOOLS
+  icon: 
+    m_FileID: 2
+    m_PathID: 1713770634748271082
+  itemQuest: 
+    m_FileID: 0
+    m_PathID: 0
+  itemQuests: 
+    Array: 
+  playerDataCondition: 
+    TestGroups: 
+      Array: 
+        - data: 
+            Tests: 
+              Array: 
+                - data: 
+                    Type: 1
+                    FieldName: nailUpgrades
+                    BoolValue: 0
+                    NumType: 3
+                    IntValue: 1
+                    FloatValue: 0
+                    StringValue: 
+                    StringType: 0
+
+
+  collectedByDefault: 0
+  requiredType: 1

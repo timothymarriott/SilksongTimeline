@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Poke Swimmer
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: -5661472187816079596
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: -6931264337653965695
+  displayName: 
+    Sheet: Journal
+    Key: NAME_POKE_SWIMMER
+  description: 
+    Sheet: Journal
+    Key: DESC_POKE_SWIMMER
+  notes: 
+    Sheet: Journal
+    Key: NOTE_POKE_SWIMMER
+  killsRequired: 10
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 

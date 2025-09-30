@@ -1,0 +1,16 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 551833387599078806
+  m_Name: Shard Quest Target
+  currencyType: 1
+  givePromptText: 
+    Sheet: UI
+    Key: GIVE_SHARDS_PROMPT
+  questCounterSprite: 
+    m_FileID: 5
+    m_PathID: -3028540012181197191

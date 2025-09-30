@@ -1,0 +1,24 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 1016488106675193702
+  m_Name: Money Reward
+  uiMsgName: 
+    Sheet: 
+    Key: 
+  uiMsgNameAlt: 
+    Sheet: 
+    Key: 
+  icon: 
+    m_FileID: 2
+    m_PathID: 9116981053453076495
+  setItemUpdated: 
+    m_FileID: 0
+    m_PathID: 0
+  showItemGetEffects: 1
+  showUpgradeIcon: 0
+  currencyType: 0

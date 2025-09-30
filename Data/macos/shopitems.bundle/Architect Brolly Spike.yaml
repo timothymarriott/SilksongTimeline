@@ -1,0 +1,85 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -4157305817731198789
+  m_Name: Architect Brolly Spike
+  displayName: 
+    Sheet: Tools
+    Key: BROLLYSPIKE_NAME
+  description: 
+    Sheet: Under
+    Key: ARCHITECT_SHOP_DESC_BROLLYSPIKE
+  descriptionMultiple: 
+    Sheet: 
+    Key: 
+  itemSprite: 
+    m_FileID: 0
+    m_PathID: 0
+  itemSpriteScale: 1
+  purchaseType: 1
+  typeFlags: 0
+  currencyType: 0
+  costReference: 
+    m_FileID: 0
+    m_PathID: 0
+  cost: 230
+  requiredItem: 
+    m_FileID: 4
+    m_PathID: 6670235219019435961
+  requiredItemAmount: 1
+  requiredTools: 0
+  requiredToolsAmount: 0
+  requiredToolsDescription: 
+    Plural: 
+      Sheet: 
+      Key: 
+    Single: 
+      Sheet: 
+      Key: 
+  upgradeFromItem: 
+    m_FileID: 0
+    m_PathID: 0
+  extraAppearConditions: 
+    TestGroups: 
+      Array: 
+        - data: 
+            Tests: 
+              Array: 
+                - data: 
+                    Type: 0
+                    FieldName: hasBrolly
+                    BoolValue: 1
+                    NumType: 0
+                    IntValue: 0
+                    FloatValue: 0
+                    StringValue: 
+                    StringType: 0
+
+
+  questsAppearConditions: 
+    Array: 
+  playerDataBoolName: 
+  savedItem: 
+    m_FileID: 2
+    m_PathID: -3354183509059066925
+  playerDataIntName: 
+  subItems: 
+    Array: 
+  subItemSelectPrompt: 
+    Sheet: 
+    Key: 
+  onPurchase: 
+    m_PersistentCalls: 
+      m_Calls: 
+        Array: 
+  spawnOnPurchaseConditionals: 
+    Array: 
+  setExtraPlayerDataBools: 
+    Array: 
+  setExtraPlayerDataInts: 
+    Array: 
+  eventAfterPurchased: 

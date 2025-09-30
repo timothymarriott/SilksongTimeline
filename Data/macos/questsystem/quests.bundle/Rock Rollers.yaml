@@ -1,0 +1,159 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -1900563213967933156
+  m_Name: Rock Rollers
+  displayName: 
+    Sheet: Quests
+    Key: QUEST_ROCK_ROLLERS_TITLE
+  location: 
+    Sheet: Quests
+    Key: QUEST_ROCK_ROLLERS_LOC
+  targetCount: 0
+  targetCounter: 
+    m_FileID: 0
+    m_PathID: 0
+  targets: 
+    Array: 
+      - data: 
+          Counter: 
+            m_FileID: 6
+            m_PathID: -6763675470725880629
+          Count: 3
+          AltTest: 
+            TestGroups: 
+              Array: 
+          AltSprite: 
+            m_FileID: 0
+            m_PathID: 0
+          ItemName: 
+            Sheet: 
+            Key: 
+          HideInCount: 0
+
+  consumeTargetIfApplicable: 1
+  getTargetCondition: 
+    TestGroups: 
+      Array: 
+  canTurnInAtBoard: 1
+  giveNameOverride: 
+    Sheet: 
+    Key: 
+  invItemAppendDesc: 
+    Sheet: 
+    Key: 
+  customPickupDisplay: 
+    Name: 
+      Sheet: 
+      Key: 
+    Icon: 
+      m_FileID: 0
+      m_PathID: 0
+    IconScale: 1
+  rewardItem: 
+    m_FileID: 6
+    m_PathID: 882219351163759594
+  rewardCount: 1
+  rewardIcon: 
+    m_FileID: 0
+    m_PathID: 0
+  rewardIconType: 0
+  awardAchievementOnComplete: 
+  inventoryDescription: 
+    Sheet: Quests
+    Key: QUEST_ROCK_ROLLERS_DESC_INV
+  descAppendItemList: 0
+  descAppendBehaviour: 0
+  descAppendFormat: 1
+  inventoryCompletableDescription: 
+    Sheet: Quests
+    Key: QUEST_ROCK_ROLLERS_DESC_READY
+  inventoryCompletedDescription: 
+    Sheet: 
+    Key: 
+  descCounterType: 0
+  customDescPrefab: 
+    m_FileID: 0
+    m_PathID: 0
+  progressBarTint: 
+    r: 0.9490197
+    g: 0.6862745
+    b: 0.023529414
+    a: 1
+  listCounterType: 0
+  hideMax: 0
+  hideCountersWhenCompletable: 0
+  counterIconOverride: 
+    m_FileID: 0
+    m_PathID: 0
+  counterIconScale: 1
+  counterIconPadding: 
+    x: 0
+    y: 0
+  overrideFontSize: 
+    IsEnabled: 0
+    Value: 0
+  overrideParagraphSpacing: 
+    IsEnabled: 0
+    Value: 0
+  overrideParagraphSpacingShort: 
+    IsEnabled: 0
+    Value: 0
+  hideDescCounterForLangs: 
+    Array: 
+  wallDescription: 
+    Sheet: Quests
+    Key: QUEST_ROCK_ROLLERS_DESC_WALL
+  playerDataTest: 
+    TestGroups: 
+      Array: 
+        - data: 
+            Tests: 
+              Array: 
+                - data: 
+                    Type: 0
+                    FieldName: visitedGreymoor
+                    BoolValue: 1
+                    NumType: 0
+                    IntValue: 0
+                    FloatValue: 0
+                    StringValue: 
+                    StringType: 0
+
+
+        - data: 
+            Tests: 
+              Array: 
+                - data: 
+                    Type: 0
+                    FieldName: visitedShellwood
+                    BoolValue: 1
+                    NumType: 0
+                    IntValue: 0
+                    FloatValue: 0
+                    StringValue: 
+                    StringType: 0
+
+
+  requiredCompleteQuests: 
+    Array: 
+  requiredUnlockedTools: 
+    Array: 
+  requiredCompleteTotalGroups: 
+    Array: 
+  previousQuestStep: 
+    m_FileID: 0
+    m_PathID: 0
+  markCompleted: 
+    Array: 
+  cancelIfIncomplete: 
+    Array: 
+  hideIfComplete: 
+    Array: 
+  questType: 
+    m_FileID: 3
+    m_PathID: -2767291000107656511

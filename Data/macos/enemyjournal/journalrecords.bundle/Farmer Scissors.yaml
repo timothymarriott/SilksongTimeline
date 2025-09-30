@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Farmer Scissors
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: -801586707365467419
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: -2463688971993063596
+  displayName: 
+    Sheet: Journal
+    Key: NAME_FARMER_SCISSORS
+  description: 
+    Sheet: Journal
+    Key: DESC_FARMER_SCISSORS
+  notes: 
+    Sheet: Journal
+    Key: NOTE_FARMER_SCISSORS
+  killsRequired: 25
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 

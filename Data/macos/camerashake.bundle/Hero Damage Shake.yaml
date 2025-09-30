@@ -1,0 +1,76 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -2320093304348891472
+  m_Name: Hero Damage Shake
+  type: 0
+  decay: 
+    m_Curve: 
+      Array: 
+        - data: 
+            time: 0
+            value: 1
+            inSlope: -3.3742812
+            outSlope: -3.3742812
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0.33333334
+
+        - data: 
+            time: 0.2281223
+            value: 0.23025125
+            inSlope: -1.39682
+            outSlope: -1.39682
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0.05298419
+
+        - data: 
+            time: 0.99902344
+            value: 0.003112793
+            inSlope: -0.0794974
+            outSlope: -0.0794974
+            weightedMode: 0
+            inWeight: 0.06686241
+            outWeight: 0.33333334
+
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 0
+  decayVibrations: 0
+  duration: 0.25
+  endAfterDuration: 0
+  magnitude: 0.5
+  freezeFrames: 0
+  swayX: 
+    m_Curve: 
+      Array: 
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  swayY: 
+    m_Curve: 
+      Array: 
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  useRandomShake: 0
+  worldForceOnStart: 0
+  vibration: 
+    lowFidelityVibration: 0
+    highFidelityVibration: 
+      m_FileID: 2
+      m_PathID: -5634553582559638178
+    gamepadVibration: 
+      m_FileID: 3
+      m_PathID: -1029368137440685670
+    ps5Vibration: 
+      m_FileID: 4
+      m_PathID: -884917702423472636
+    strength: 
+      IsEnabled: 0
+      Value: 0

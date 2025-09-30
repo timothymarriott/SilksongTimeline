@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Shakra
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: 2934287174364213575
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: -2553364418823243419
+  displayName: 
+    Sheet: Journal
+    Key: NAME_SHAKRA
+  description: 
+    Sheet: Journal
+    Key: DESC_SHAKRA
+  notes: 
+    Sheet: Journal
+    Key: NOTE_SHAKRA
+  killsRequired: 1
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 0
+  completeOthers: 
+    Array: 

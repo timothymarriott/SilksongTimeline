@@ -1,0 +1,87 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 940567060850648477
+  m_Name: R Seal Chit
+  popupIconScale: 1
+  useResponses: 
+    Array: 
+  useResponseTextOverride: 
+    Sheet: 
+    Key: 
+  preventUseChaining: 0
+  useSounds: 
+    Clips: 
+      Array: 
+    PitchMin: 0
+    PitchMax: 0
+    Volume: 0
+    vibrations: 
+      Array: 
+  instantUseSounds: 
+    Clips: 
+      Array: 
+    PitchMin: 0
+    PitchMax: 0
+    Volume: 0
+    vibrations: 
+      Array: 
+  alwaysPlayInstantUse: 0
+  skipBenchUseEffect: 0
+  extraUseEffect: 
+    m_FileID: 0
+    m_PathID: 0
+  customInventoryDisplay: 
+    m_FileID: 0
+    m_PathID: 0
+  extraDescriptionSection: 
+    m_FileID: 0
+    m_PathID: 0
+  resetIsSeen: 0
+  isVisibleWithBareInventory: 0
+  isHidden: 0
+  hideInShopCounters: 0
+  useQuestForCap: 
+    m_FileID: 0
+    m_PathID: 0
+  customMaxAmount: 0
+  storyEvent: -1
+  typeName: 
+    Sheet: UI
+    Key: INV_NAME_R_SEAL_CHIT
+  typeDescription: 
+    Sheet: UI
+    Key: INV_DESC_R_SEAL_CHIT
+  appendDescription: 
+    Sheet: UI
+    Key: INV_DESC_RELIC
+  typeIcon: 
+    m_FileID: 4
+    m_PathID: 3098456084539275596
+  iconOverridePrefab: 
+    m_FileID: 0
+    m_PathID: 0
+  relicPlayType: 0
+  rewardAmount: 90
+  relics: 
+    Array: 
+      - data: 
+          m_FileID: 12
+          m_PathID: 4342591791876085126
+
+      - data: 
+          m_FileID: 12
+          m_PathID: 654650201023839861
+
+      - data: 
+          m_FileID: 12
+          m_PathID: -6125305994305441718
+
+      - data: 
+          m_FileID: 12
+          m_PathID: 4710131573457188169
+

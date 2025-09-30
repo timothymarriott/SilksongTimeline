@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Slab Fly Large
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: 1620168531408354042
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: 5114963031414943239
+  displayName: 
+    Sheet: Journal
+    Key: NAME_SLAB_FLY_LARGE
+  description: 
+    Sheet: Journal
+    Key: DESC_SLAB_FLY_LARGE
+  notes: 
+    Sheet: Journal
+    Key: NOTE_SLAB_FLY_LARGE
+  killsRequired: 8
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 

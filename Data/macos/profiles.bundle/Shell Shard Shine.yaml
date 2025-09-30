@@ -1,0 +1,14 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 5580604452729167406
+  m_Name: Shell Shard Shine
+  effectPrefab: 
+    m_FileID: 0
+    m_PathID: -541239876135584286
+  initialSize: 4
+  poolCapacity: 4

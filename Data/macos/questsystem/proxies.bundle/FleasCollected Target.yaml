@@ -1,0 +1,37 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -8897747246068161543
+  m_Name: FleasCollected Target
+  questCounterSprite: 
+    m_FileID: 2
+    m_PathID: -7998956595075286433
+  pdBools: 
+    Array: 
+      - data: 
+          BoolName: CaravanLechSaved
+          AltSprite: 
+            m_FileID: 2
+            m_PathID: -91770813756272039
+
+      - data: 
+          BoolName: MetTroupeHunterWild
+          AltSprite: 
+            m_FileID: 2
+            m_PathID: 451944456681835564
+
+      - data: 
+          BoolName: tamedGiantFlea
+          AltSprite: 
+            m_FileID: 2
+            m_PathID: -2539560975441339070
+
+  orderListPd: FleasCollectedTargetOrder
+  pdFieldTemplate: SavedFlea_
+  getAppendsSceneName: 1
+  linkedAchievementHalf: FLEAS_HALF
+  linkedAchievementFull: 

@@ -1,0 +1,56 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -660555251296855563
+  m_Name: tileMapData
+  tileSize: 
+    x: 1
+    y: 1
+    z: 0
+  tileOrigin: 
+    x: 0
+    y: 0
+    z: 0
+  tileType: 0
+  colorMode: 0
+  sortMethod: 0
+  generateUv2: 0
+  layersFixedZ: 0
+  useSortingLayers: 0
+  tilePrefabs: 
+    Array: 
+      - data: 
+          m_FileID: 0
+          m_PathID: 0
+
+  tileInfo: 
+    Array: 
+      - data: 
+          stringVal: 
+          intVal: 0
+          floatVal: 0
+          enablePrefabOffset: 0
+
+  tileMapLayers: 
+    Array: 
+      - data: 
+          name: Scenemap
+          hash: 1939926937
+          useColor: 1
+          generateCollider: 1
+          z: 0
+          unityLayer: 8
+          sortingLayerName: Tiles
+          sortingOrder: 0
+          skipMeshGeneration: 0
+          physicMaterial: 
+            m_FileID: 0
+            m_PathID: 0
+          physicsMaterial2D: 
+            m_FileID: 2
+            m_PathID: -451088876921132438
+

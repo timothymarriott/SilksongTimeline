@@ -1,0 +1,139 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -1900563213967933156
+  m_Name: Shakra Final Quest
+  displayName: 
+    Sheet: Quests
+    Key: QUEST_SHAKRA_FINAL_TITLE
+  location: 
+    Sheet: Quests
+    Key: QUEST_SHAKRA_FINAL_LOC
+  targetCount: 0
+  targetCounter: 
+    m_FileID: 0
+    m_PathID: 0
+  targets: 
+    Array: 
+  consumeTargetIfApplicable: 0
+  getTargetCondition: 
+    TestGroups: 
+      Array: 
+  canTurnInAtBoard: 0
+  giveNameOverride: 
+    Sheet: 
+    Key: 
+  invItemAppendDesc: 
+    Sheet: 
+    Key: 
+  customPickupDisplay: 
+    Name: 
+      Sheet: 
+      Key: 
+    Icon: 
+      m_FileID: 0
+      m_PathID: 0
+    IconScale: 0
+  rewardItem: 
+    m_FileID: 2
+    m_PathID: -7301541727240129713
+  rewardCount: 1
+  rewardIcon: 
+    m_FileID: 0
+    m_PathID: 0
+  rewardIconType: -1
+  awardAchievementOnComplete: SHAKRA_FINAL_QUEST
+  inventoryDescription: 
+    Sheet: Quests
+    Key: QUEST_SHAKRA_FINAL_DESC_INV
+  descAppendItemList: 0
+  descAppendBehaviour: 0
+  descAppendFormat: 1
+  inventoryCompletableDescription: 
+    Sheet: 
+    Key: 
+  inventoryCompletedDescription: 
+    Sheet: 
+    Key: 
+  descCounterType: 0
+  customDescPrefab: 
+    m_FileID: 0
+    m_PathID: 0
+  progressBarTint: 
+    r: 1
+    g: 1
+    b: 1
+    a: 1
+  listCounterType: 0
+  hideMax: 0
+  hideCountersWhenCompletable: 0
+  counterIconOverride: 
+    m_FileID: 0
+    m_PathID: 0
+  counterIconScale: 1
+  counterIconPadding: 
+    x: 0
+    y: 0
+  overrideFontSize: 
+    IsEnabled: 0
+    Value: 0
+  overrideParagraphSpacing: 
+    IsEnabled: 0
+    Value: 0
+  overrideParagraphSpacingShort: 
+    IsEnabled: 0
+    Value: 0
+  hideDescCounterForLangs: 
+    Array: 
+  wallDescription: 
+    Sheet: Quests
+    Key: QUEST_SHAKRA_FINAL_DESC_WALL
+  playerDataTest: 
+    TestGroups: 
+      Array: 
+        - data: 
+            Tests: 
+              Array: 
+                - data: 
+                    Type: 0
+                    FieldName: ShakraFinalQuestAppear
+                    BoolValue: 1
+                    NumType: 0
+                    IntValue: 0
+                    FloatValue: 0
+                    StringValue: 
+                    StringType: 0
+
+                - data: 
+                    Type: 0
+                    FieldName: hasDoubleJump
+                    BoolValue: 1
+                    NumType: 0
+                    IntValue: 0
+                    FloatValue: 0
+                    StringValue: 
+                    StringType: 0
+
+
+  requiredCompleteQuests: 
+    Array: 
+  requiredUnlockedTools: 
+    Array: 
+  requiredCompleteTotalGroups: 
+    Array: 
+  previousQuestStep: 
+    m_FileID: 0
+    m_PathID: 0
+  markCompleted: 
+    Array: 
+  cancelIfIncomplete: 
+    Array: 
+  hideIfComplete: 
+    Array: 
+  questType: 
+    m_FileID: 3
+    m_PathID: -1657120757048031868

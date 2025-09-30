@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Crowman Dagger Juror
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: 8282315465762320095
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: -454575353426443500
+  displayName: 
+    Sheet: Journal
+    Key: NAME_CROWMAN_DAGGER_JUROR
+  description: 
+    Sheet: Journal
+    Key: DESC_CROWMAN_DAGGER_JUROR
+  notes: 
+    Sheet: Journal
+    Key: NOTE_CROWMAN_DAGGER_JUROR
+  killsRequired: 8
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 

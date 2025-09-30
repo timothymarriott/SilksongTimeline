@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Song Administrator
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: 131923181945143735
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: -8703766280959183687
+  displayName: 
+    Sheet: Journal
+    Key: NAME_SONG_ADMINISTRATOR
+  description: 
+    Sheet: Journal
+    Key: DESC_SONG_ADMINISTRATOR
+  notes: 
+    Sheet: Journal
+    Key: NOTE_SONG_ADMINISTRATOR
+  killsRequired: 15
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 

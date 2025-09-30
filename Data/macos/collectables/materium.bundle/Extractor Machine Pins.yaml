@@ -1,0 +1,32 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -8048972145889296827
+  m_Name: Extractor Machine Pins
+  displayName: 
+    Sheet: Quests
+    Key: ITEM_EXTRACTOR_PINS_NAME
+  description: 
+    Sheet: Quests
+    Key: ITEM_EXTRACTOR_PINS_DESC
+  icon: 
+    m_FileID: 4
+    m_PathID: -8417782019874209082
+  itemQuest: 
+    m_FileID: 0
+    m_PathID: 0
+  itemQuests: 
+    Array: 
+      - data: 
+          m_FileID: 3
+          m_PathID: -3325709343675340778
+
+  playerDataCondition: 
+    TestGroups: 
+      Array: 
+  collectedByDefault: 0
+  requiredType: 1

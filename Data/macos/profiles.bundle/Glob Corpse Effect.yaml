@@ -1,0 +1,68 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 562662966497447383
+  m_Name: Glob Corpse Effect
+  spawnOnStart: 
+    Array: 
+      - data: 
+          m_FileID: 13
+          m_PathID: -4543262821858570808
+
+  stunTime: 0
+  loopingStunEffectPrefab: 
+    m_FileID: 0
+    m_PathID: 0
+  stunEndShake: 
+    camera: 
+      m_FileID: 0
+      m_PathID: 0
+    profile: 
+      m_FileID: 0
+      m_PathID: 0
+    doFreeze: 0
+    vibrate: 1
+  spawnOnStunEnd: 
+    Array: 
+  spawnOnLand: 
+    Array: 
+      - data: 
+          m_FileID: 0
+          m_PathID: 1387659672552225448
+
+  explodeBlood: 
+    Position: 
+      x: 0
+      y: 0
+      z: 0
+    MinCount: 25
+    MaxCount: 30
+    MinSpeed: 5
+    MaxSpeed: 20
+    AngleMin: 0
+    AngleMax: 360
+    SizeMultiplier: 1.5
+  spawnOnExplode: 
+    Array: 
+  elementalEffects: 
+    Array: 
+      - data: 
+          effects: 
+            Array: 
+
+      - data: 
+          effects: 
+            Array: 
+
+      - data: 
+          effects: 
+            Array: 
+
+      - data: 
+          effects: 
+            Array: 
+

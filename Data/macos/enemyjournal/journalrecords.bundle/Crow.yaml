@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Crow
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: 9091330295608943960
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: -8306132294699739700
+  displayName: 
+    Sheet: Journal
+    Key: NAME_CROW
+  description: 
+    Sheet: Journal
+    Key: DESC_CROW
+  notes: 
+    Sheet: Journal
+    Key: NOTE_CROW
+  killsRequired: 25
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 

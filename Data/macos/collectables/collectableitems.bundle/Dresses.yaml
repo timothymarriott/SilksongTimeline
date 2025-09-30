@@ -1,0 +1,315 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 5437228864197494751
+  m_Name: Dresses
+  popupIconScale: 1
+  useResponses: 
+    Array: 
+  useResponseTextOverride: 
+    Sheet: 
+    Key: 
+  preventUseChaining: 0
+  useSounds: 
+    Clips: 
+      Array: 
+    PitchMin: 0
+    PitchMax: 0
+    Volume: 0
+    vibrations: 
+      Array: 
+  instantUseSounds: 
+    Clips: 
+      Array: 
+    PitchMin: 0
+    PitchMax: 0
+    Volume: 0
+    vibrations: 
+      Array: 
+  alwaysPlayInstantUse: 0
+  skipBenchUseEffect: 0
+  extraUseEffect: 
+    m_FileID: 0
+    m_PathID: 0
+  customInventoryDisplay: 
+    m_FileID: 0
+    m_PathID: 0
+  extraDescriptionSection: 
+    m_FileID: 0
+    m_PathID: 0
+  resetIsSeen: 0
+  isVisibleWithBareInventory: 0
+  isHidden: 0
+  hideInShopCounters: 0
+  useQuestForCap: 
+    m_FileID: 0
+    m_PathID: 0
+  customMaxAmount: 0
+  storyEvent: -1
+  overridesCollected: 1
+  states: 
+    Array: 
+      - data: 
+          DisplayName: 
+            Sheet: UI
+            Key: INV_NAME_DRESS_REG
+          Description: 
+            Sheet: UI
+            Key: INV_DESC_DRESS_REG
+          DescriptionExtra: 
+            Sheet: 
+            Key: 
+          Icon: 
+            m_FileID: 4
+            m_PathID: -7026861274972640029
+          Test: 
+            TestGroups: 
+              Array: 
+          HideAppends: 0
+          DisplayButtonPrompt: 0
+          ButtonPromptData: 
+            Array: 
+
+      - data: 
+          DisplayName: 
+            Sheet: UI
+            Key: INV_NAME_DRESS_BROLLY
+          Description: 
+            Sheet: UI
+            Key: INV_DESC_DRESS_BROLLY
+          DescriptionExtra: 
+            Sheet: 
+            Key: 
+          Icon: 
+            m_FileID: 4
+            m_PathID: -9069841029023143888
+          Test: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: hasBrolly
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          HideAppends: 0
+          DisplayButtonPrompt: 1
+          ButtonPromptData: 
+            Array: 
+              - data: 
+                  Action: 0
+                  IsMenuButton: 0
+                  UseText: 
+                    Sheet: Prompts
+                    Key: BUTTON_DESC_HOLD
+                  ResponseText: 
+                    Sheet: Prompts
+                    Key: PROMPT_BROLLY
+                  ConditionText: 
+                    Sheet: 
+                    Key: 
+
+
+      - data: 
+          DisplayName: 
+            Sheet: UI
+            Key: INV_NAME_DRESS_DJ
+          Description: 
+            Sheet: UI
+            Key: INV_DESC_DRESS_DJ
+          DescriptionExtra: 
+            Sheet: 
+            Key: 
+          Icon: 
+            m_FileID: 4
+            m_PathID: -7985128864168356923
+          Test: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: hasDoubleJump
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          HideAppends: 0
+          DisplayButtonPrompt: 1
+          ButtonPromptData: 
+            Array: 
+              - data: 
+                  Action: 0
+                  IsMenuButton: 0
+                  UseText: 
+                    Sheet: 
+                    Key: 
+                  ResponseText: 
+                    Sheet: Prompts
+                    Key: PROMPT_DJ
+                  ConditionText: 
+                    Sheet: 
+                    Key: 
+
+
+      - data: 
+          DisplayName: 
+            Sheet: UI
+            Key: INV_NAME_DRESS_DJ
+          Description: 
+            Sheet: UI
+            Key: INV_DESC_DRESS_DJ
+          DescriptionExtra: 
+            Sheet: 
+            Key: 
+          Icon: 
+            m_FileID: 4
+            m_PathID: -7985128864168356923
+          Test: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: hasDoubleJump
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+                        - data: 
+                            Type: 0
+                            FieldName: hasBrolly
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          HideAppends: 0
+          DisplayButtonPrompt: 1
+          ButtonPromptData: 
+            Array: 
+              - data: 
+                  Action: 0
+                  IsMenuButton: 0
+                  UseText: 
+                    Sheet: 
+                    Key: 
+                  ResponseText: 
+                    Sheet: Prompts
+                    Key: PROMPT_DJ
+                  ConditionText: 
+                    Sheet: 
+                    Key: 
+
+              - data: 
+                  Action: 0
+                  IsMenuButton: 0
+                  UseText: 
+                    Sheet: Prompts
+                    Key: BUTTON_DESC_HOLD
+                  ResponseText: 
+                    Sheet: Prompts
+                    Key: PROMPT_BROLLY
+                  ConditionText: 
+                    Sheet: 
+                    Key: 
+
+
+  appends: 
+    Array: 
+      - data: 
+          Text: 
+            Sheet: UI
+            Key: INV_DESC_DRESS_APP_FLY_FULL
+          Format: 
+          Condition: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 1
+                            FieldName: cloakOdour_slabFly
+                            BoolValue: 1
+                            NumType: 3
+                            IntValue: 50
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+
+      - data: 
+          Text: 
+            Sheet: UI
+            Key: INV_DESC_DRESS_APP_FLY_HALF
+          Format: 
+          Condition: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 1
+                            FieldName: cloakOdour_slabFly
+                            BoolValue: 1
+                            NumType: 2
+                            IntValue: 50
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+                        - data: 
+                            Type: 1
+                            FieldName: cloakOdour_slabFly
+                            BoolValue: 1
+                            NumType: 3
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 1
+                            FieldName: cloakOdour_slabFly
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 50
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+

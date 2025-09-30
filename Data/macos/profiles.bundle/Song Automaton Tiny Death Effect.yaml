@@ -1,0 +1,62 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -8502069571559755432
+  m_Name: Song Automaton Tiny Death Effect
+  blood: 
+    Array: 
+  spawnEffectPrefabs: 
+    Array: 
+      - data: 
+          m_FileID: 2
+          m_PathID: 4774597769138509091
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -7110218499750868453
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -4342219395314242356
+
+  spawnFlings: 
+    Array: 
+  deathSounds: 
+    Array: 
+      - data: 
+          Clip: 
+            m_FileID: 38
+            m_PathID: 3053848892360687164
+          PitchMin: 0.75
+          PitchMax: 1.25
+          Volume: 1
+          vibrationDataAsset: 
+            m_FileID: 0
+            m_PathID: 0
+
+      - data: 
+          Clip: 
+            m_FileID: 38
+            m_PathID: -7386795921612151276
+          PitchMin: 0.75
+          PitchMax: 1.25
+          Volume: 1
+          vibrationDataAsset: 
+            m_FileID: 0
+            m_PathID: 0
+
+      - data: 
+          Clip: 
+            m_FileID: 38
+            m_PathID: 4757322294697420469
+          PitchMin: 0.75
+          PitchMax: 1.25
+          Volume: 1
+          vibrationDataAsset: 
+            m_FileID: 0
+            m_PathID: 0
+

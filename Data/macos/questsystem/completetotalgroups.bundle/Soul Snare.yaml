@@ -1,0 +1,325 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 8509253122865523497
+  m_Name: Soul Snare
+  quests: 
+    Array: 
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: -1917756528823812081
+          Value: 1
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: 5503929028515227642
+          Value: 0
+          IsRequired: 1
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: -5206209079666568512
+          Value: 0
+          IsRequired: 1
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: 6116151629799742282
+          Value: 0
+          IsRequired: 1
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: -5926223188223983342
+          Value: 1
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: 658566111889242805
+          Value: 0
+          IsRequired: 1
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: 5228642555131168666
+          Value: 1
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: -531707305160200319
+          Value: 1
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: -886062839200020497
+          Value: 1
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: -355281086746168780
+          Value: 1
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: -6450495723363271093
+          Value: 1
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: -8356206408856563694
+          Value: 1
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: -1124098517750044196
+          Value: 0
+          IsRequired: 1
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: -3305281104199706438
+          Value: 0
+          IsRequired: 1
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: 5436271482369343428
+          Value: 1
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: 808428641016664228
+          Value: 1
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: 4152972119857279184
+          Value: 1
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: -2485901475998282698
+          Value: 1
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: 6244122124978237853
+          Value: 0
+          IsRequired: 1
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: -1846686017600070849
+          Value: 0
+          IsRequired: 1
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: -4934261308903405562
+          Value: 1
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: -9049416553921304704
+          Value: 0
+          IsRequired: 1
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: 1461031658681444006
+          Value: 1
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: -7439891287564865147
+          Value: 1
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: -4157560969651009116
+          Value: 0.5
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: -342354791179085089
+          Value: 0.5
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: -2907051569753159678
+          Value: 0.5
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: 8432562844417378780
+          Value: 0.5
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: 726807196430410965
+          Value: 0.5
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: -262641460891286645
+          Value: 1
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: -256059201862765161
+          Value: 1
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: -7012944710882136500
+          Value: 1
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: -4360759855998426961
+          Value: 1
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: -6277561054314665564
+          Value: 0
+          IsRequired: 1
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: 1871824708774495456
+          Value: 1
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: 9168377533372277863
+          Value: 1
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: 7785989671102948205
+          Value: 1
+          IsRequired: 0
+
+      - data: 
+          Quest: 
+            m_FileID: 2
+            m_PathID: -560668068478462862
+          Value: 0.5
+          IsRequired: 0
+
+  target: 17
+  additionalTest: 
+    TestGroups: 
+      Array: 
+        - data: 
+            Tests: 
+              Array: 
+                - data: 
+                    Type: 3
+                    FieldName: CaravanTroupeLocation
+                    BoolValue: 0
+                    NumType: 0
+                    IntValue: 3
+                    FloatValue: 0
+                    StringValue: 
+                    StringType: 0
+
+                - data: 
+                    Type: 0
+                    FieldName: hasDoubleJump
+                    BoolValue: 1
+                    NumType: 0
+                    IntValue: 3
+                    FloatValue: 0
+                    StringValue: 
+                    StringType: 0
+
+                - data: 
+                    Type: 0
+                    FieldName: defeatedLaceTower
+                    BoolValue: 1
+                    NumType: 0
+                    IntValue: 3
+                    FloatValue: 0
+                    StringValue: 
+                    StringType: 0
+
+                - data: 
+                    Type: 0
+                    FieldName: BelltownGreeterHouseFullDlg
+                    BoolValue: 1
+                    NumType: 0
+                    IntValue: 3
+                    FloatValue: 0
+                    StringValue: 
+                    StringType: 0
+
+

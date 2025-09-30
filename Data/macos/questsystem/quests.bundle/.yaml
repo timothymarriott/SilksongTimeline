@@ -1,0 +1,44 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 5146799393253974994
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 6502950882736158726
+  m_Name: 
+  spriteRenderer: 
+    m_FileID: 0
+    m_PathID: -2871431544059632686
+  setFlashColour: 1
+  activeState: 
+    Color: 
+      r: 1
+      g: 1
+      b: 1
+      a: 1
+    Sprite: 
+      m_FileID: 11
+      m_PathID: -162546414619040947
+    Material: 
+      m_FileID: 4
+      m_PathID: -5876526978016477274
+  inactiveState: 
+    Color: 
+      r: 0.2205882
+      g: 0.2205882
+      b: 0.2205882
+      a: 1
+    Sprite: 
+      m_FileID: 11
+      m_PathID: -162546414619040947
+    Material: 
+      m_FileID: 5
+      m_PathID: 5908125726416562990
+  inactiveDisable: 1
+  customCondition: 
+    TestGroups: 
+      Array: 
+  orItemCondition: 
+    m_FileID: 0
+    m_PathID: 0

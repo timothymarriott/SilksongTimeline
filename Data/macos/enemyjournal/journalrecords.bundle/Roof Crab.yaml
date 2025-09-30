@@ -1,0 +1,31 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Roof Crab
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: 3495612498774201512
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: -3515609085459916736
+  displayName: 
+    Sheet: Journal
+    Key: NAME_ROOF_CRAB
+  description: 
+    Sheet: Journal
+    Key: DESC_ROOF_CRAB
+  notes: 
+    Sheet: Journal
+    Key: NOTE_ROOF_CRAB
+  killsRequired: 1
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 

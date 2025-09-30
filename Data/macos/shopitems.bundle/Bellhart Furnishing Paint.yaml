@@ -1,0 +1,185 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -4157305817731198789
+  m_Name: Bellhart Furnishing Paint
+  displayName: 
+    Sheet: Belltown
+    Key: SHOP_ITEM_FURNISHING_PAINT_NAME
+  description: 
+    Sheet: Belltown
+    Key: SHOP_ITEM_FURNISHING_PAINT_DESC
+  descriptionMultiple: 
+    Sheet: 
+    Key: 
+  itemSprite: 
+    m_FileID: 6
+    m_PathID: 8185478838510639125
+  itemSpriteScale: 1
+  purchaseType: 0
+  typeFlags: 8
+  currencyType: 0
+  costReference: 
+    m_FileID: 0
+    m_PathID: 0
+  cost: 520
+  requiredItem: 
+    m_FileID: 0
+    m_PathID: 0
+  requiredItemAmount: 1
+  requiredTools: 0
+  requiredToolsAmount: 0
+  requiredToolsDescription: 
+    Plural: 
+      Sheet: 
+      Key: 
+    Single: 
+      Sheet: 
+      Key: 
+  upgradeFromItem: 
+    m_FileID: 0
+    m_PathID: 0
+  extraAppearConditions: 
+    TestGroups: 
+      Array: 
+        - data: 
+            Tests: 
+              Array: 
+                - data: 
+                    Type: 0
+                    FieldName: BelltownHouseVisited
+                    BoolValue: 1
+                    NumType: 0
+                    IntValue: 2
+                    FloatValue: 0
+                    StringValue: 
+                    StringType: 0
+
+
+  questsAppearConditions: 
+    Array: 
+  playerDataBoolName: 
+  savedItem: 
+    m_FileID: 0
+    m_PathID: 0
+  playerDataIntName: BelltownHouseColour
+  subItems: 
+    Array: 
+      - data: 
+          Value: 1
+          Icon: 
+            m_FileID: 6
+            m_PathID: -1701870257283740244
+          PurchaseIcon: 
+            m_FileID: 6
+            m_PathID: -7001440439190816361
+          Condition: 
+            TestGroups: 
+              Array: 
+
+      - data: 
+          Value: 2
+          Icon: 
+            m_FileID: 6
+            m_PathID: -1969130785685157903
+          PurchaseIcon: 
+            m_FileID: 6
+            m_PathID: -4578563105968053044
+          Condition: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 3
+                            FieldName: permadeathMode
+                            BoolValue: 0
+                            NumType: 1
+                            IntValue: 1
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+
+      - data: 
+          Value: 6
+          Icon: 
+            m_FileID: 6
+            m_PathID: -188392696946985092
+          PurchaseIcon: 
+            m_FileID: 6
+            m_PathID: 592127510886015711
+          Condition: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 3
+                            FieldName: permadeathMode
+                            BoolValue: 0
+                            NumType: 0
+                            IntValue: 1
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+
+      - data: 
+          Value: 3
+          Icon: 
+            m_FileID: 6
+            m_PathID: -31733900740934587
+          PurchaseIcon: 
+            m_FileID: 6
+            m_PathID: 5186961976372042960
+          Condition: 
+            TestGroups: 
+              Array: 
+
+      - data: 
+          Value: 4
+          Icon: 
+            m_FileID: 6
+            m_PathID: -6621466748393407541
+          PurchaseIcon: 
+            m_FileID: 6
+            m_PathID: -845571430516559295
+          Condition: 
+            TestGroups: 
+              Array: 
+
+      - data: 
+          Value: 5
+          Icon: 
+            m_FileID: 6
+            m_PathID: -3643342604354066694
+          PurchaseIcon: 
+            m_FileID: 6
+            m_PathID: 3865815653100556274
+          Condition: 
+            TestGroups: 
+              Array: 
+
+  subItemSelectPrompt: 
+    Sheet: UI
+    Key: SHOP_SELECT_PAINT
+  onPurchase: 
+    m_PersistentCalls: 
+      m_Calls: 
+        Array: 
+  spawnOnPurchaseConditionals: 
+    Array: 
+  setExtraPlayerDataBools: 
+    Array: 
+  setExtraPlayerDataInts: 
+    Array: 
+  eventAfterPurchased: PURCHASED PAINT

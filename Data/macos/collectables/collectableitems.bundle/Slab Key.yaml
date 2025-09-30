@@ -1,0 +1,421 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 5437228864197494751
+  m_Name: Slab Key
+  popupIconScale: 1
+  useResponses: 
+    Array: 
+  useResponseTextOverride: 
+    Sheet: 
+    Key: 
+  preventUseChaining: 0
+  useSounds: 
+    Clips: 
+      Array: 
+    PitchMin: 0
+    PitchMax: 0
+    Volume: 0
+    vibrations: 
+      Array: 
+  instantUseSounds: 
+    Clips: 
+      Array: 
+    PitchMin: 0
+    PitchMax: 0
+    Volume: 0
+    vibrations: 
+      Array: 
+  alwaysPlayInstantUse: 0
+  skipBenchUseEffect: 0
+  extraUseEffect: 
+    m_FileID: 0
+    m_PathID: 0
+  customInventoryDisplay: 
+    m_FileID: 0
+    m_PathID: 0
+  extraDescriptionSection: 
+    m_FileID: 0
+    m_PathID: 0
+  resetIsSeen: 1
+  isVisibleWithBareInventory: 1
+  isHidden: 0
+  hideInShopCounters: 0
+  useQuestForCap: 
+    m_FileID: 0
+    m_PathID: 0
+  customMaxAmount: 0
+  storyEvent: -1
+  overridesCollected: 1
+  states: 
+    Array: 
+      - data: 
+          DisplayName: 
+            Sheet: UI
+            Key: INV_NAME_SLAB_KEY_A
+          Description: 
+            Sheet: UI
+            Key: INV_DESC_SLAB_KEYRING_SINGLE
+          DescriptionExtra: 
+            Sheet: 
+            Key: 
+          Icon: 
+            m_FileID: 4
+            m_PathID: 1087995152019231067
+          Test: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: HasSlabKeyA
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          HideAppends: 1
+          DisplayButtonPrompt: 0
+          ButtonPromptData: 
+            Array: 
+
+      - data: 
+          DisplayName: 
+            Sheet: UI
+            Key: INV_NAME_SLAB_KEY_B
+          Description: 
+            Sheet: 
+            Key: 
+          DescriptionExtra: 
+            Sheet: 
+            Key: 
+          Icon: 
+            m_FileID: 4
+            m_PathID: -2780318009776735139
+          Test: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: HasSlabKeyB
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          HideAppends: 1
+          DisplayButtonPrompt: 0
+          ButtonPromptData: 
+            Array: 
+
+      - data: 
+          DisplayName: 
+            Sheet: UI
+            Key: INV_NAME_SLAB_KEY_C
+          Description: 
+            Sheet: UI
+            Key: INV_DESC_SLAB_KEYRING_SINGLE_SWAMP
+          DescriptionExtra: 
+            Sheet: 
+            Key: 
+          Icon: 
+            m_FileID: 4
+            m_PathID: -7512211123772346376
+          Test: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: HasSlabKeyC
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          HideAppends: 1
+          DisplayButtonPrompt: 0
+          ButtonPromptData: 
+            Array: 
+
+      - data: 
+          DisplayName: 
+            Sheet: UI
+            Key: INV_NAME_SLAB_KEYRING
+          Description: 
+            Sheet: UI
+            Key: INV_DESC_SLAB_KEYRING
+          DescriptionExtra: 
+            Sheet: 
+            Key: 
+          Icon: 
+            m_FileID: 4
+            m_PathID: -4503070208919882437
+          Test: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: HasSlabKeyA
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+                        - data: 
+                            Type: 0
+                            FieldName: HasSlabKeyB
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          HideAppends: 0
+          DisplayButtonPrompt: 0
+          ButtonPromptData: 
+            Array: 
+
+      - data: 
+          DisplayName: 
+            Sheet: UI
+            Key: INV_NAME_SLAB_KEYRING
+          Description: 
+            Sheet: UI
+            Key: INV_DESC_SLAB_KEYRING
+          DescriptionExtra: 
+            Sheet: 
+            Key: 
+          Icon: 
+            m_FileID: 4
+            m_PathID: -3972052147689968520
+          Test: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: HasSlabKeyB
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+                        - data: 
+                            Type: 0
+                            FieldName: HasSlabKeyC
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          HideAppends: 0
+          DisplayButtonPrompt: 0
+          ButtonPromptData: 
+            Array: 
+
+      - data: 
+          DisplayName: 
+            Sheet: UI
+            Key: INV_NAME_SLAB_KEYRING
+          Description: 
+            Sheet: UI
+            Key: INV_DESC_SLAB_KEYRING
+          DescriptionExtra: 
+            Sheet: 
+            Key: 
+          Icon: 
+            m_FileID: 4
+            m_PathID: 1683375104459838492
+          Test: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: HasSlabKeyA
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+                        - data: 
+                            Type: 0
+                            FieldName: HasSlabKeyC
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          HideAppends: 0
+          DisplayButtonPrompt: 0
+          ButtonPromptData: 
+            Array: 
+
+      - data: 
+          DisplayName: 
+            Sheet: UI
+            Key: INV_NAME_SLAB_KEYRING
+          Description: 
+            Sheet: UI
+            Key: INV_DESC_SLAB_KEYRING
+          DescriptionExtra: 
+            Sheet: 
+            Key: 
+          Icon: 
+            m_FileID: 4
+            m_PathID: -6680113855750406441
+          Test: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: HasSlabKeyA
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+                        - data: 
+                            Type: 0
+                            FieldName: HasSlabKeyB
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+                        - data: 
+                            Type: 0
+                            FieldName: HasSlabKeyC
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+          HideAppends: 0
+          DisplayButtonPrompt: 0
+          ButtonPromptData: 
+            Array: 
+
+  appends: 
+    Array: 
+      - data: 
+          Text: 
+            Sheet: UI
+            Key: INV_NAME_SLAB_KEY_A
+          Format: - {0}
+          Condition: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: HasSlabKeyA
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+
+      - data: 
+          Text: 
+            Sheet: UI
+            Key: INV_NAME_SLAB_KEY_B
+          Format: - {0}
+          Condition: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: HasSlabKeyB
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+
+      - data: 
+          Text: 
+            Sheet: UI
+            Key: INV_NAME_SLAB_KEY_C
+          Format: - {0}
+          Condition: 
+            TestGroups: 
+              Array: 
+                - data: 
+                    Tests: 
+                      Array: 
+                        - data: 
+                            Type: 0
+                            FieldName: HasSlabKeyC
+                            BoolValue: 1
+                            NumType: 0
+                            IntValue: 0
+                            FloatValue: 0
+                            StringValue: 
+                            StringType: 0
+
+
+

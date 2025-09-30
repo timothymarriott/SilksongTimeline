@@ -1,0 +1,51 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 5601036679496862171
+  m_Name: City Merchant Stock
+  shopItems: 
+    Array: 
+      - data: 
+          m_FileID: 0
+          m_PathID: -1576702973222089858
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 5854168298955448049
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 8315145459712935948
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 4875411353802144014
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -3704902424693952336
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -4941169592617576772
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -3630724768137909432
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -3335647952527299967
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -7102887418702430692
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 4663810147373437957
+

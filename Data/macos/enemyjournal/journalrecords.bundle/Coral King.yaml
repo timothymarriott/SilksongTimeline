@@ -1,0 +1,79 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: -5031702204402465428
+  m_Name: Coral King
+  iconSprite: 
+    m_FileID: 2
+    m_PathID: 6356590104145371652
+  enemySprite: 
+    m_FileID: 3
+    m_PathID: -2350608479163276739
+  displayName: 
+    Sheet: Journal
+    Key: NAME_CORAL_KING
+  description: 
+    Sheet: Journal
+    Key: DESC_CORAL_KING
+  notes: 
+    Sheet: Journal
+    Key: NOTE_CORAL_KING
+  killsRequired: 1
+  isAlwaysUnlocked: 0
+  recordType: 0
+  isRequiredForCompletion: 0
+  requiredType: 1
+  completeOthers: 
+    Array: 
+      - data: 
+          m_FileID: 0
+          m_PathID: -313375594932438325
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -1202524109802885077
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -763843919571195858
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 7400539104218247591
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 8650114901559782782
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 6456985828275814076
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -3597406532987975281
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -6208573723770454917
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -7569275760835131901
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -2984885256468901460
+
+      - data: 
+          m_FileID: 0
+          m_PathID: -8357343259130818542
+
+      - data: 
+          m_FileID: 0
+          m_PathID: 2396794125197404760
+

@@ -1,0 +1,19 @@
+Base: 
+  m_GameObject: 
+    m_FileID: 0
+    m_PathID: 0
+  m_Enabled: 1
+  m_Script: 
+    m_FileID: 1
+    m_PathID: 854526907520116076
+  m_Name: Pilgrim Great Gate
+  data: 
+    template: 
+      Sheet: Song
+      Key: PILGRIM_GREATGATE_
+    configOverride: 
+      m_FileID: 0
+      m_PathID: 0
+    alternatives: 
+      Array: 
+    doNotPlay: 0
