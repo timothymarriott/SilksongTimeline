@@ -66,6 +66,7 @@ UI_MSG_TITLE_EVAHEAL: 风灵谣
 ASCEND: 上升
 SLAB_LOCK_B: 带有“异端”标记的锁。
 UI_MSG_HCOMBO_1_DESC: 通过连续攻击敌人积累凝聚力。<br>进入凝聚状态后，织针攻击将更加致命。
+PLAY_GAME: 继续游戏
 UI_MSG_HCOMBO_1_NAME: 猎人
 PROMPT_INTERACT: 互动
 GET_DESC_HEART_HUNTER: 跳动稳健有力。

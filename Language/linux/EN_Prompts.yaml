@@ -66,6 +66,7 @@ UI_MSG_TITLE_EVAHEAL: Sylphsong
 ASCEND: ASCEND
 SLAB_LOCK_B: A lock with the mark of ‘Heretic’.
 UI_MSG_HCOMBO_1_DESC: Strike enemies repeatedly to build focus.<br>Once focused, needle attacks will become deadlier.
+PLAY_GAME: PLAY
 UI_MSG_HCOMBO_1_NAME: Hunter
 PROMPT_INTERACT: Interact
 GET_DESC_HEART_HUNTER: It beats steady and strong.

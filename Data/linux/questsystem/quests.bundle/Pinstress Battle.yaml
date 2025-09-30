@@ -42,6 +42,7 @@ Base:
     m_FileID: 2
     m_PathID: -1128306112934301227
   rewardCount: 1
+  rewardCountAct3: 0
   rewardIcon: 
     m_FileID: 0
     m_PathID: 0
@@ -95,6 +96,8 @@ Base:
   playerDataTest: 
     TestGroups: 
       Array: 
+  persistentBoolTests: 
+    Array: 
   requiredCompleteQuests: 
     Array: 
   requiredUnlockedTools: 

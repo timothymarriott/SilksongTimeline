@@ -66,6 +66,7 @@ UI_MSG_TITLE_EVAHEAL: 실프의 노래
 ASCEND: 오르기
 SLAB_LOCK_B: '이단' 표식이 있는 자물쇠.
 UI_MSG_HCOMBO_1_DESC: 적을 반복해서 타격하여 집중을 쌓아, 바늘 공격을 더 치명적으로 만듭니다.<br>추가 타격으로 집중을 강화하고, 치명성을 증가시킵니다.
+PLAY_GAME: 놀이하기
 UI_MSG_HCOMBO_1_NAME: 사냥꾼
 PROMPT_INTERACT: 상호작용
 GET_DESC_HEART_HUNTER: 꾸준하고 강하게 뜁니다.
