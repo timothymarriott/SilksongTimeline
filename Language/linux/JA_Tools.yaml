@@ -2,7 +2,7 @@ EQUIP_BENCH_MSG_CURSED_TOOL: 今は道具を装備できない
 SYRINGE_LIFEBLOOD_DESC: プラスミウムが入った、<br>槍形のフラスコ。<br><br>中の液体を注入することで、<br>通常の限界を超えた体力を<br>得ることができる。
 QUICKBIND_DESC: 外科施術用のピンを<br>用いた装具で、<br>白色の棟にて発見された。<br><br>かつてはムシの殻の内部に<br>シルクを無理やり注入する<br>ために使われていた。<br><br>力を紡ぐ速度が上昇する。
 EQUIP_BENCH_MSG_TRANSFORM: ベンチで休息した際に道具を変成できる
-THIEF_CLAW_DESC: 鉤爪のついた道具。<br>ムシや亡殻から品を強奪する<br>ために作られた。<br><br>敵に向かって投げることで、<br>追加ダメージを与えながら<br>ロザリーや殻の破片を<br>盗むことができる。
+THIEF_CLAW_DESC: 鉤爪のついた道具。<br>ムシや亡殻から品を強奪する<br>ために作られた。<br><br>敵に銛を投げることで、<br>追加ダメージを与えながら<br>ロザリーや殻の破片を<br>盗むことができる。
 BARBED_WIRE_DESC: 自らが適切に罰せられて<br>いないと感じる者たちが<br>身につける、辛苦の腕輪。<br><br>受けるダメージが増加する<br>代わりに、針によって与える<br>ダメージも増加する。
 UI_BUTTON_EQUIP: 道具を装備
 DAZZLE_BIND_UPG_NAME: ２つの爪鏡
