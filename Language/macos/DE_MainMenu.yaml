@@ -83,6 +83,7 @@ MAIN_ACHIEVEMENTS: Erfolge
 UI_MENU_STYLE_CRADLE: Wiege
 OPEN_CONTROLLER: Controller empfohlen
 OPTIONS_CONTROLLER: Controller
+VIDEO_DITHERING: 
 BUTTON_EMPTY: -
 GAME_BACKER_NAMES: Helfernamen
 PLAYER_VOICE_OPTION_DESC: Höre die Stimme des Helden während der Erkundung und während des Kampfes.
@@ -106,6 +107,7 @@ MOH_HIGH: Hoch
 MODAL_CONNECT_CONTROLLER_PROMPT: Verbinde einen Controller, um fortzufahren
 MODE_SELECT: Modus auswählen
 UI_MENU_STYLE_STEEL: Stahl
+VIDEO_DITHERING_DESC: 
 MODAL_PROGRESS: Fortschritt wird gespeichert
 VIDEO_RESOLUTION: Auflösung
 CTRL_NO_ACTIVE_DESC: Drücke zur Aktivierung einen Knopf auf dem Controller oder schließe einen neuen Controller an
@@ -161,6 +163,7 @@ DESC_NATIVE_ACHIEVEMENTS: Zeigt eine Benachrichtigung im Spiel an, wenn Du einen
 PROFILE_CORRUPTED: Speicherstand beschädigt
 BUTTON_QCAST: Fertigkeit/Werkzeug
 MOH_REDUCED: Verringert
+VIDEO_ADVANCED: 
 NAV_NO: Nein
 PAUSE_MAIN_EXHIBITION: Neu starten
 UI_MENU_ACHIEVEMENTS_ALT: Taten

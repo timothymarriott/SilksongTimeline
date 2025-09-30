@@ -83,6 +83,7 @@ MAIN_ACHIEVEMENTS: Obiettivi
 UI_MENU_STYLE_CRADLE: Culla
 OPEN_CONTROLLER: Si consiglia l’uso di un controller
 OPTIONS_CONTROLLER: Controller
+VIDEO_DITHERING: 
 BUTTON_EMPTY: -
 GAME_BACKER_NAMES: Riconoscimenti backer
 PLAYER_VOICE_OPTION_DESC: Ascolta la voce dell’eroina durante l’esplorazione e i combattimenti.
@@ -106,6 +107,7 @@ MOH_HIGH: Alta
 MODAL_CONNECT_CONTROLLER_PROMPT: Connetti un controller per continuare
 MODE_SELECT: Modalità
 UI_MENU_STYLE_STEEL: Acciaio
+VIDEO_DITHERING_DESC: 
 MODAL_PROGRESS: I progressi del gioco verranno salvati
 VIDEO_RESOLUTION: Risoluzione
 CTRL_NO_ACTIVE_DESC: Premi un pulsante del controller o connetti un altro controller per attivarlo
@@ -161,6 +163,7 @@ DESC_NATIVE_ACHIEVEMENTS: Mostra i messaggi in gioco quando ottieni un obiettivo
 PROFILE_CORRUPTED: Salvataggio danneggiato
 BUTTON_QCAST: Abilità / Strumento
 MOH_REDUCED: Ridotto
+VIDEO_ADVANCED: 
 NAV_NO: No
 PAUSE_MAIN_EXHIBITION: Riavvia
 UI_MENU_ACHIEVEMENTS_ALT: Missioni

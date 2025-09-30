@@ -83,6 +83,7 @@ MAIN_ACHIEVEMENTS: Logros
 UI_MENU_STYLE_CRADLE: Cuna
 OPEN_CONTROLLER: Se recomienda usar un mando
 OPTIONS_CONTROLLER: Mando
+VIDEO_DITHERING: 
 BUTTON_EMPTY: -
 GAME_BACKER_NAMES: Créditos de patrocinadores
 PLAYER_VOICE_OPTION_DESC: Escucha la voz de la heroína durante la exploración y el combate.
@@ -106,6 +107,7 @@ MOH_HIGH: Alto
 MODAL_CONNECT_CONTROLLER_PROMPT: Conecta un mando para continuar
 MODE_SELECT: Selección de modo
 UI_MENU_STYLE_STEEL: Acero
+VIDEO_DITHERING_DESC: 
 MODAL_PROGRESS: Se guardará el progreso
 VIDEO_RESOLUTION: Resolución
 CTRL_NO_ACTIVE_DESC: Pulsa un botón del mando o conecta otro mando para activarlo
@@ -161,6 +163,7 @@ DESC_NATIVE_ACHIEVEMENTS: Mostrar mensajes en el juego al desbloquear un logro.
 PROFILE_CORRUPTED: No se pueden leer los datos
 BUTTON_QCAST: Habilidad/herramienta
 MOH_REDUCED: Reducida
+VIDEO_ADVANCED: 
 NAV_NO: No
 PAUSE_MAIN_EXHIBITION: Reiniciar
 UI_MENU_ACHIEVEMENTS_ALT: Hazañas
