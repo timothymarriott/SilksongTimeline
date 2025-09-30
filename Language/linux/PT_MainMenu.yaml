@@ -83,6 +83,7 @@ MAIN_ACHIEVEMENTS: Conquistas
 UI_MENU_STYLE_CRADLE: Berço
 OPEN_CONTROLLER: Controle Recomendado
 OPTIONS_CONTROLLER: Controle
+VIDEO_DITHERING: 
 BUTTON_EMPTY: -
 GAME_BACKER_NAMES: Créditos dos apoiadores:
 PLAYER_VOICE_OPTION_DESC: Ouve a voz da heroína durante exploração e combate.
@@ -106,6 +107,7 @@ MOH_HIGH: Alto
 MODAL_CONNECT_CONTROLLER_PROMPT: Ligue um controle para continuar
 MODE_SELECT: Selecione o Modo
 UI_MENU_STYLE_STEEL: Aço
+VIDEO_DITHERING_DESC: 
 MODAL_PROGRESS: O progresso será salvo
 VIDEO_RESOLUTION: Resolução:
 CTRL_NO_ACTIVE_DESC: Pressione um botão no controle ou conecte um novo controle
@@ -161,6 +163,7 @@ DESC_NATIVE_ACHIEVEMENTS: Mostrar mensagens dentro do jogo quando desbloquear um
 PROFILE_CORRUPTED: Arquivo Corrompido
 BUTTON_QCAST: Habilidade/Ferramenta
 MOH_REDUCED: Reduzido
+VIDEO_ADVANCED: 
 NAV_NO: Não
 PAUSE_MAIN_EXHIBITION: Reiniciar
 UI_MENU_ACHIEVEMENTS_ALT: Missões
